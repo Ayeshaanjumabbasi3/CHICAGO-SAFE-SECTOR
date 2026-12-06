@@ -1,0 +1,25 @@
+{
+  "model_version": "2f95faa238a2-if150-v1",
+  "model_sha256": "25f00abada049b0523dd5c9d0e0ab76634458afcd859e30f043d6bbe1242e6cc",
+  "feature_order": [
+    "count",
+    "expected",
+    "residual",
+    "mad",
+    "change"
+  ],
+  "contract": "prior12-median-mad-count-v1",
+  "dataset_sha256": "2f95faa238a2d640b86c70c36f6b5e67ec99cdb75e98d375f05275e388e7ef46",
+  "created_at_utc": "2026-12-03T15:06:35.613701+00:00",
+  "train_end": "2024-10-07",
+  "validation_start": "2024-10-21",
+  "validation_end": "2025-10-13",
+  "threshold": 0.5478865276772883,
+  "contamination_assumption": 0.03,
+  "review_capacity_assumption": 0.03,
+  "seed": 42,
+  "n_estimators": 150,
+  "train_n": 342,
+  "validation_n": 52,
+  "test_n": 52
+}

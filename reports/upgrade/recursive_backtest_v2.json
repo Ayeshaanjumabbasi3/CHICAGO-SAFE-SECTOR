@@ -1,0 +1,30 @@
+{
+  "daily": {
+    "cadence": "daily",
+    "origin": "2025-02-04",
+    "holdout_periods": 365,
+    "model_mae": 33.598550769616836,
+    "model_rmse": 41.47387378353761,
+    "seasonal_baseline_mae": 34.62191780821918,
+    "seasonal_baseline_rmse": 44.08481862134302,
+    "calibrated_error_band_coverage": 0.673972602739726,
+    "mean_interval_width": 83.16824713984806,
+    "wape": 0.16087882445964927,
+    "mixture_weight": 1.0,
+    "method": "Production fit recipe on pre-test prefix; internal chronological validation only; recursive baseline and model; evaluated only within supported horizon"
+  },
+  "weekly": {
+    "cadence": "weekly",
+    "origin": "2025-01-27",
+    "holdout_periods": 52,
+    "model_mae": 198.82283286155084,
+    "model_rmse": 216.53308490225558,
+    "seasonal_baseline_mae": 211.65384615384616,
+    "seasonal_baseline_rmse": 239.80408670412604,
+    "calibrated_error_band_coverage": 0.38461538461538464,
+    "mean_interval_width": 358.76993038998137,
+    "wape": 0.13593293682190755,
+    "mixture_weight": 0.75,
+    "method": "Production fit recipe on pre-test prefix; internal chronological validation only; recursive baseline and model; evaluated only within supported horizon"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "future_default": true,
+  "target_week": "2026-12-14",
+  "snapshot": "8320c1f265ffe716",
+  "model_version": "de1347cc73bbdc9d",
+  "mode_roundtrip_preserves_selection": true,
+  "exceptions": 0,
+  "mobile_width": 390
+}

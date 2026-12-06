@@ -1,0 +1,26 @@
+{
+  "temperature": 1.05,
+  "classes": [
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "model_version": "e90ac58cee-T1.050",
+  "classifier_sha256": "9654362b6bc44cc94595c1c8d37b021dbbdea86b3e020dcf126e7641294d80cf",
+  "feature_order": [
+    "p_low",
+    "p_med",
+    "p_high"
+  ],
+  "model_sha256": "48ea896333edddbcbbdf2e3794d2859f740e4ce80c0ca76881f7433c86d6d8ca",
+  "created_at_utc": "2026-12-04T03:58:18.132377+00:00",
+  "calibration_start": "2025-10-20",
+  "calibration_end": "2025-10-20",
+  "calibration_n": 817,
+  "calibration_weeks": 1,
+  "validation_predictions_sha256": "23d888e9c9ea6e18f6378832e5164af55bbfc7d93b85ab6effeb3a9d929e71b9",
+  "test_predictions_sha256": "aa8c16ff9274b1efc2c693da7a344388d9f2661059fb4eaca95a451b39512660",
+  "calibration_predictions_sha256": "e90ac58ceed87aafbcc44957b8440f46997ecfc765ce63aab3211129b0c2bddb",
+  "calibration_source": "reserved gap origins after validation and before test",
+  "caveat": "Classifier selection used the original full validation period. To avoid reusing it, temperature fits only the previously excluded post-validation/pre-test gap week. This is 817 spatially correlated cells from one week, so effective sample size and temporal representativeness are limited. No test labels select temperature; research only."
+}

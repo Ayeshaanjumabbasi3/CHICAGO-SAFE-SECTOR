@@ -1,0 +1,36 @@
+{
+  "champion": {
+    "model_version": "de1347cc73bbdc9d",
+    "path": "models/upgrade/weekly_direct_v3.joblib",
+    "sha256": "93c9ee8929f779888810d6f551569453aff04ef7e00876c396aece545a09df2c"
+  },
+  "challengers": [
+    {
+      "name": "calendar",
+      "path": "models/upgrade/context_experiment_calendar.joblib",
+      "sha256": "f1e2e033dd48dabef785fb28e4426e662801434d462f90cd711c45f74e5f8dbc",
+      "features": [
+        "origin_count",
+        "lag_1",
+        "lag_4",
+        "lag_12",
+        "mean_4",
+        "std_4",
+        "mean_12",
+        "std_12",
+        "trend_4_minus_12",
+        "horizon",
+        "target_week_sin",
+        "target_week_cos",
+        "month",
+        "season",
+        "iso_week",
+        "holiday_count"
+      ],
+      "approved": false,
+      "evaluation": "Existing historical holdout reused for exploratory comparison; new untouched later evaluation required.",
+      "human_approval": null
+    }
+  ],
+  "policy": "No automated replacement. Offline training, later untouched evaluation and recorded human approval required."
+}

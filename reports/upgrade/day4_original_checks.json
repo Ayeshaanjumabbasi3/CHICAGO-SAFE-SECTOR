@@ -1,0 +1,56 @@
+[
+  {
+    "check": "check_phase2.py",
+    "exit_code": 0,
+    "log": "reports/upgrade/day4_check_phase2_retry.log",
+    "initial_failure": "Isolated check copy lacked root-level splits.py; corrected copy and reran.",
+    "initial_attempt_seconds": 4.000521639998624,
+    "seconds": null
+  },
+  {
+    "check": "check_phase3.py",
+    "exit_code": 0,
+    "log": "reports/upgrade/day4_check_phase3_retry.log",
+    "initial_failure": "Missing geopandas; installed declared requirements-dev dependencies and reran.",
+    "initial_attempt_seconds": 3.7886552599993593,
+    "seconds": null
+  },
+  {
+    "check": "check_phase4.py",
+    "exit_code": 0,
+    "seconds": 13.850000431997614,
+    "log": "reports/upgrade/day4_check_phase4.log"
+  },
+  {
+    "check": "check_phase5.py",
+    "exit_code": 0,
+    "log": "reports/upgrade/day4_check_phase5_retry.log",
+    "initial_failure": "Isolated check copy lacked root-level splits.py; corrected copy and reran.",
+    "initial_attempt_seconds": 3.606220501998905,
+    "seconds": null
+  },
+  {
+    "check": "check_phase6.py",
+    "exit_code": 0,
+    "seconds": 12.242879725999956,
+    "log": "reports/upgrade/day4_check_phase6.log"
+  },
+  {
+    "check": "check_phase7.py",
+    "exit_code": 0,
+    "seconds": 16.563662836997537,
+    "log": "reports/upgrade/day4_check_phase7.log"
+  },
+  {
+    "check": "check_phase8.py",
+    "exit_code": 0,
+    "log": "reports/upgrade/day4_check_phase8.log",
+    "seconds": null
+  },
+  {
+    "check": "check_phase9.py",
+    "exit_code": 0,
+    "log": "reports/upgrade/day4_check_phase9.log",
+    "seconds": null
+  }
+]

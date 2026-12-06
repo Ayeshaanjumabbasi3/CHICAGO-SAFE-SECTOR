@@ -1,0 +1,61 @@
+{
+  "classification_rows": 85785,
+  "classification_origin_min": "2024-10-21",
+  "classification_origin_max": "2026-10-26",
+  "classification_target_max": "2026-11-02",
+  "aggregate_origin": "2026-11-09",
+  "snapshot": {
+    "source": "City of Chicago Socrata ijzp-q8t2",
+    "source_mode": "socrata_incremental",
+    "latest_observation_date": "2026-11-15",
+    "latest_week_start": "2026-11-09",
+    "forecast_origin_week": "2026-11-09",
+    "fetched_at_utc": "2026-12-05T06:57:25.457118+00:00",
+    "reporting_delay_days_assumption": 14,
+    "incoming_rows": 12866,
+    "valid_violent_records": 4151,
+    "inserted_records": 0,
+    "updated_records": 0,
+    "duplicate_records": 4151,
+    "outside_fixed_grid": 0,
+    "fixed_cell_universe": 817,
+    "coverage_version": "fixed_h3_r8_817_v1",
+    "snapshot_id": "8320c1f265ffe716",
+    "last_successful_sync_utc": "2026-12-05T06:57:25.457118+00:00",
+    "target_definition": "weekly counts of geocoded violent incidents in fixed H3 r8 cell universe",
+    "incident_categories": [
+      "ASSAULT",
+      "BATTERY",
+      "CRIM SEXUAL ASSAULT",
+      "CRIMINAL SEXUAL ASSAULT",
+      "HOMICIDE",
+      "ROBBERY",
+      "WEAPONS VIOLATION"
+    ],
+    "notes": "Only complete Monday-Sunday weeks are eligible. A zero is used only for a complete successfully queried week with no included incidents."
+  },
+  "model_version": "de1347cc73bbdc9d",
+  "window_at_audit_time": {
+    "earliest_supported_date": "2026-12-07",
+    "latest_supported_date": "2027-01-10",
+    "latest_supported_week_start": "2027-01-04",
+    "available": true,
+    "forecast_origin": "2026-11-09",
+    "current_chicago_date": "2026-12-05"
+  },
+  "selected_dec15": {
+    "origin": "2026-11-09",
+    "target_week": "2026-12-14",
+    "target_end": "2026-12-20",
+    "horizon": 5,
+    "estimate": 1219.1925534890527,
+    "lower": 1014.9427514460731,
+    "upper": 1423.4423555320323,
+    "seasonal_naive": 1232.0,
+    "last_value_baseline": 1270.0,
+    "model_version": "de1347cc73bbdc9d",
+    "forecast_status": "future",
+    "issued_at_utc": "2026-12-05T12:00:00+00:00",
+    "selected_date": "2026-12-15"
+  }
+}

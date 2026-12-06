@@ -1,0 +1,2853 @@
+{
+  "generated_at_utc": "2026-12-04T11:53:55.401379+00:00",
+  "datasets": [
+    {
+      "path": "data/processed/app_roads.parquet",
+      "source": "Derived project data/evaluation artifact; see producing module",
+      "classification": "derived from real observations",
+      "rows": 20193,
+      "columns": 1,
+      "column_names": [
+        "path"
+      ],
+      "start": null,
+      "end": null,
+      "missing_counts": {
+        "path": 0
+      },
+      "missing_percent": {
+        "path": 0.0
+      }
+    },
+    {
+      "path": "data/processed/app_table.parquet",
+      "source": "Derived project data/evaluation artifact; see producing module",
+      "classification": "derived from real observations",
+      "rows": 85785,
+      "columns": 36,
+      "column_names": [
+        "cell",
+        "week_start",
+        "split",
+        "cluster",
+        "count",
+        "level",
+        "next_level",
+        "next_count",
+        "cnt_1w",
+        "cnt_prev",
+        "sum_4w",
+        "sum_12w",
+        "trend",
+        "level_1w",
+        "nbr_cnt_1w",
+        "nbr_sum_4w",
+        "city_cnt_1w",
+        "woy_sin",
+        "woy_cos",
+        "pop_density",
+        "n_school",
+        "n_hospital",
+        "n_bar",
+        "n_industrial",
+        "road_km",
+        "industrial_hops",
+        "cl_0",
+        "cl_1",
+        "cl_2",
+        "cl_3",
+        "cl_4",
+        "cl_5",
+        "lag_1w",
+        "lag_4w",
+        "lag_12w",
+        "mean_4w"
+      ],
+      "start": "2024-10-21 00:00:00",
+      "end": "2026-10-26 00:00:00",
+      "missing_counts": {
+        "cell": 0,
+        "week_start": 0,
+        "split": 0,
+        "cluster": 0,
+        "count": 0,
+        "level": 0,
+        "next_level": 817,
+        "next_count": 817,
+        "cnt_1w": 0,
+        "cnt_prev": 0,
+        "sum_4w": 0,
+        "sum_12w": 0,
+        "trend": 0,
+        "level_1w": 0,
+        "nbr_cnt_1w": 0,
+        "nbr_sum_4w": 0,
+        "city_cnt_1w": 0,
+        "woy_sin": 0,
+        "woy_cos": 0,
+        "pop_density": 0,
+        "n_school": 0,
+        "n_hospital": 0,
+        "n_bar": 0,
+        "n_industrial": 0,
+        "road_km": 0,
+        "industrial_hops": 0,
+        "cl_0": 0,
+        "cl_1": 0,
+        "cl_2": 0,
+        "cl_3": 0,
+        "cl_4": 0,
+        "cl_5": 0,
+        "lag_1w": 0,
+        "lag_4w": 0,
+        "lag_12w": 0,
+        "mean_4w": 0
+      },
+      "missing_percent": {
+        "cell": 0.0,
+        "week_start": 0.0,
+        "split": 0.0,
+        "cluster": 0.0,
+        "count": 0.0,
+        "level": 0.0,
+        "next_level": 0.9523809523809523,
+        "next_count": 0.9523809523809523,
+        "cnt_1w": 0.0,
+        "cnt_prev": 0.0,
+        "sum_4w": 0.0,
+        "sum_12w": 0.0,
+        "trend": 0.0,
+        "level_1w": 0.0,
+        "nbr_cnt_1w": 0.0,
+        "nbr_sum_4w": 0.0,
+        "city_cnt_1w": 0.0,
+        "woy_sin": 0.0,
+        "woy_cos": 0.0,
+        "pop_density": 0.0,
+        "n_school": 0.0,
+        "n_hospital": 0.0,
+        "n_bar": 0.0,
+        "n_industrial": 0.0,
+        "road_km": 0.0,
+        "industrial_hops": 0.0,
+        "cl_0": 0.0,
+        "cl_1": 0.0,
+        "cl_2": 0.0,
+        "cl_3": 0.0,
+        "cl_4": 0.0,
+        "cl_5": 0.0,
+        "lag_1w": 0.0,
+        "lag_4w": 0.0,
+        "lag_12w": 0.0,
+        "mean_4w": 0.0
+      }
+    },
+    {
+      "path": "data/processed/cell_static.parquet",
+      "source": "OSM/ACS/boundary derived fixed-cell features",
+      "classification": "derived from real observations",
+      "rows": 817,
+      "columns": 11,
+      "column_names": [
+        "cell",
+        "lat",
+        "lng",
+        "community_area",
+        "pop_density",
+        "n_school",
+        "n_hospital",
+        "n_bar",
+        "n_industrial",
+        "road_km",
+        "industrial_hops"
+      ],
+      "start": null,
+      "end": null,
+      "missing_counts": {
+        "cell": 0,
+        "lat": 0,
+        "lng": 0,
+        "community_area": 0,
+        "pop_density": 0,
+        "n_school": 0,
+        "n_hospital": 0,
+        "n_bar": 0,
+        "n_industrial": 0,
+        "road_km": 0,
+        "industrial_hops": 0
+      },
+      "missing_percent": {
+        "cell": 0.0,
+        "lat": 0.0,
+        "lng": 0.0,
+        "community_area": 0.0,
+        "pop_density": 0.0,
+        "n_school": 0.0,
+        "n_hospital": 0.0,
+        "n_bar": 0.0,
+        "n_industrial": 0.0,
+        "road_km": 0.0,
+        "industrial_hops": 0.0
+      }
+    },
+    {
+      "path": "data/processed/cells.parquet",
+      "source": "Derived project data/evaluation artifact; see producing module",
+      "classification": "derived from real observations",
+      "rows": 817,
+      "columns": 3,
+      "column_names": [
+        "cell",
+        "lat",
+        "lng"
+      ],
+      "start": null,
+      "end": null,
+      "missing_counts": {
+        "cell": 0,
+        "lat": 0,
+        "lng": 0
+      },
+      "missing_percent": {
+        "cell": 0.0,
+        "lat": 0.0,
+        "lng": 0.0
+      }
+    },
+    {
+      "path": "data/processed/clusters.parquet",
+      "source": "Derived project data/evaluation artifact; see producing module",
+      "classification": "derived from real observations",
+      "rows": 817,
+      "columns": 2,
+      "column_names": [
+        "cell",
+        "cluster"
+      ],
+      "start": null,
+      "end": null,
+      "missing_counts": {
+        "cell": 0,
+        "cluster": 0
+      },
+      "missing_percent": {
+        "cell": 0.0,
+        "cluster": 0.0
+      }
+    },
+    {
+      "path": "data/processed/crimes_clean.parquet",
+      "source": "Filtered City of Chicago records",
+      "classification": "derived from real observations",
+      "rows": 728577,
+      "columns": 12,
+      "column_names": [
+        "id",
+        "date",
+        "primary_type",
+        "arrest",
+        "domestic",
+        "community_area",
+        "latitude",
+        "longitude",
+        "week_start",
+        "month",
+        "day",
+        "hour"
+      ],
+      "start": "2018-01-01 00:00:00",
+      "end": "2026-11-01 23:57:00",
+      "missing_counts": {
+        "id": 0,
+        "date": 0,
+        "primary_type": 0,
+        "arrest": 0,
+        "domestic": 0,
+        "community_area": 47,
+        "latitude": 0,
+        "longitude": 0,
+        "week_start": 0,
+        "month": 0,
+        "day": 0,
+        "hour": 0
+      },
+      "missing_percent": {
+        "id": 0.0,
+        "date": 0.0,
+        "primary_type": 0.0,
+        "arrest": 0.0,
+        "domestic": 0.0,
+        "community_area": 0.006450931061507569,
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "week_start": 0.0,
+        "month": 0.0,
+        "day": 0.0,
+        "hour": 0.0
+      }
+    },
+    {
+      "path": "data/processed/model_table.parquet",
+      "source": "Derived project data/evaluation artifact; see producing module",
+      "classification": "derived from real observations",
+      "rows": 365199,
+      "columns": 32,
+      "column_names": [
+        "cell",
+        "week_start",
+        "split",
+        "cluster",
+        "count",
+        "level",
+        "next_level",
+        "next_count",
+        "cnt_1w",
+        "cnt_prev",
+        "sum_4w",
+        "sum_12w",
+        "trend",
+        "level_1w",
+        "nbr_cnt_1w",
+        "nbr_sum_4w",
+        "city_cnt_1w",
+        "woy_sin",
+        "woy_cos",
+        "pop_density",
+        "n_school",
+        "n_hospital",
+        "n_bar",
+        "n_industrial",
+        "road_km",
+        "industrial_hops",
+        "cl_0",
+        "cl_1",
+        "cl_2",
+        "cl_3",
+        "cl_4",
+        "cl_5"
+      ],
+      "start": "2018-03-26 00:00:00",
+      "end": "2026-10-26 00:00:00",
+      "missing_counts": {
+        "cell": 0,
+        "week_start": 0,
+        "split": 0,
+        "cluster": 0,
+        "count": 0,
+        "level": 0,
+        "next_level": 817,
+        "next_count": 817,
+        "cnt_1w": 0,
+        "cnt_prev": 0,
+        "sum_4w": 0,
+        "sum_12w": 0,
+        "trend": 0,
+        "level_1w": 0,
+        "nbr_cnt_1w": 0,
+        "nbr_sum_4w": 0,
+        "city_cnt_1w": 0,
+        "woy_sin": 0,
+        "woy_cos": 0,
+        "pop_density": 0,
+        "n_school": 0,
+        "n_hospital": 0,
+        "n_bar": 0,
+        "n_industrial": 0,
+        "road_km": 0,
+        "industrial_hops": 0,
+        "cl_0": 0,
+        "cl_1": 0,
+        "cl_2": 0,
+        "cl_3": 0,
+        "cl_4": 0,
+        "cl_5": 0
+      },
+      "missing_percent": {
+        "cell": 0.0,
+        "week_start": 0.0,
+        "split": 0.0,
+        "cluster": 0.0,
+        "count": 0.0,
+        "level": 0.0,
+        "next_level": 0.22371364653243847,
+        "next_count": 0.22371364653243847,
+        "cnt_1w": 0.0,
+        "cnt_prev": 0.0,
+        "sum_4w": 0.0,
+        "sum_12w": 0.0,
+        "trend": 0.0,
+        "level_1w": 0.0,
+        "nbr_cnt_1w": 0.0,
+        "nbr_sum_4w": 0.0,
+        "city_cnt_1w": 0.0,
+        "woy_sin": 0.0,
+        "woy_cos": 0.0,
+        "pop_density": 0.0,
+        "n_school": 0.0,
+        "n_hospital": 0.0,
+        "n_bar": 0.0,
+        "n_industrial": 0.0,
+        "road_km": 0.0,
+        "industrial_hops": 0.0,
+        "cl_0": 0.0,
+        "cl_1": 0.0,
+        "cl_2": 0.0,
+        "cl_3": 0.0,
+        "cl_4": 0.0,
+        "cl_5": 0.0
+      }
+    },
+    {
+      "path": "data/processed/panel.parquet",
+      "source": "Derived fixed-grid Chicago incident counts",
+      "classification": "derived from real observations",
+      "rows": 376637,
+      "columns": 8,
+      "column_names": [
+        "cell",
+        "week_start",
+        "count",
+        "pct",
+        "level",
+        "next_level",
+        "next_count",
+        "split"
+      ],
+      "start": "2018-01-01 00:00:00",
+      "end": "2026-10-26 00:00:00",
+      "missing_counts": {
+        "cell": 0,
+        "week_start": 0,
+        "count": 0,
+        "pct": 0,
+        "level": 0,
+        "next_level": 817,
+        "next_count": 817,
+        "split": 0
+      },
+      "missing_percent": {
+        "cell": 0.0,
+        "week_start": 0.0,
+        "count": 0.0,
+        "pct": 0.0,
+        "level": 0.0,
+        "next_level": 0.21691973969631237,
+        "next_count": 0.21691973969631237,
+        "split": 0.0
+      }
+    },
+    {
+      "path": "data/raw/acs_community_areas.csv",
+      "source": "US Census ACS; project supplied aggregate community file",
+      "classification": "real source",
+      "rows": 77,
+      "columns": 3,
+      "column_names": [
+        "acs_year",
+        "community_area",
+        "total_population"
+      ],
+      "start": null,
+      "end": null,
+      "missing_counts": {
+        "acs_year": 0,
+        "community_area": 0,
+        "total_population": 0
+      },
+      "missing_percent": {
+        "acs_year": 0.0,
+        "community_area": 0.0,
+        "total_population": 0.0
+      }
+    },
+    {
+      "path": "data/raw/crimes_raw.csv",
+      "source": "City of Chicago Socrata ijzp-q8t2; supplied downloaded records",
+      "classification": "real source",
+      "rows": 2161612,
+      "columns": 8,
+      "column_names": [
+        "id",
+        "date",
+        "primary_type",
+        "arrest",
+        "domestic",
+        "community_area",
+        "latitude",
+        "longitude"
+      ],
+      "start": "2018-01-01 00:00:00",
+      "end": "2026-11-15 23:55:00",
+      "missing_counts": {
+        "id": 0,
+        "date": 0,
+        "primary_type": 0,
+        "arrest": 0,
+        "domestic": 0,
+        "community_area": 175,
+        "latitude": 34437,
+        "longitude": 34437
+      },
+      "missing_percent": {
+        "id": 0.0,
+        "date": 0.0,
+        "primary_type": 0.0,
+        "arrest": 0.0,
+        "domestic": 0.0,
+        "community_area": 0.008095809978849119,
+        "latitude": 1.5931166185235832,
+        "longitude": 1.5931166185235832
+      }
+    },
+    {
+      "path": "data/upgrade/context_weekly.parquet",
+      "source": "Programmatic US federal holiday calendar (OPM rules)",
+      "classification": "deterministic calendar",
+      "rows": 471,
+      "columns": 5,
+      "column_names": [
+        "week_start",
+        "month",
+        "season",
+        "iso_week",
+        "holiday_count"
+      ],
+      "start": "2018-01-01 00:00:00",
+      "end": "2027-01-04 00:00:00",
+      "missing_counts": {
+        "week_start": 0,
+        "month": 0,
+        "season": 0,
+        "iso_week": 0,
+        "holiday_count": 0
+      },
+      "missing_percent": {
+        "week_start": 0.0,
+        "month": 0.0,
+        "season": 0.0,
+        "iso_week": 0.0,
+        "holiday_count": 0.0
+      }
+    },
+    {
+      "path": "data/upgrade/daily_counts.parquet",
+      "source": "Derived project data/evaluation artifact; see producing module",
+      "classification": "derived from real observations",
+      "rows": 3241,
+      "columns": 2,
+      "column_names": [
+        "date",
+        "count"
+      ],
+      "start": "2018-01-01 00:00:00",
+      "end": "2026-11-15 00:00:00",
+      "missing_counts": {
+        "date": 0,
+        "count": 0
+      },
+      "missing_percent": {
+        "date": 0.0,
+        "count": 0.0
+      }
+    },
+    {
+      "path": "data/upgrade/incident_ledger.parquet",
+      "source": "Chicago source; original cleaned incidents plus incremental sync",
+      "classification": "derived from real observations",
+      "rows": 731061,
+      "columns": 5,
+      "column_names": [
+        "id",
+        "date",
+        "cell",
+        "primary_type",
+        "week_start"
+      ],
+      "start": "2018-01-01 00:00:00",
+      "end": "2026-11-15 23:55:00",
+      "missing_counts": {
+        "id": 0,
+        "date": 0,
+        "cell": 0,
+        "primary_type": 0,
+        "week_start": 0
+      },
+      "missing_percent": {
+        "id": 0.0,
+        "date": 0.0,
+        "cell": 0.0,
+        "primary_type": 0.0,
+        "week_start": 0.0
+      }
+    },
+    {
+      "path": "data/upgrade/intents.csv",
+      "source": "Original synthetic language examples, not crime data",
+      "classification": "synthetic language",
+      "rows": 140,
+      "columns": 5,
+      "column_names": [
+        "text",
+        "intent",
+        "family",
+        "split",
+        "provenance"
+      ],
+      "start": null,
+      "end": null,
+      "missing_counts": {
+        "text": 0,
+        "intent": 0,
+        "family": 0,
+        "split": 0,
+        "provenance": 0
+      },
+      "missing_percent": {
+        "text": 0.0,
+        "intent": 0.0,
+        "family": 0.0,
+        "split": 0.0,
+        "provenance": 0.0
+      }
+    },
+    {
+      "path": "data/upgrade/snapshots/weekly_counts_73b5e3b9d8b2595b.parquet",
+      "source": "Derived fixed-grid Chicago incident counts",
+      "classification": "derived from real observations",
+      "rows": 463,
+      "columns": 5,
+      "column_names": [
+        "week_start",
+        "count",
+        "coverage_version",
+        "snapshot_id",
+        "available_at"
+      ],
+      "start": "2018-01-01 00:00:00",
+      "end": "2026-11-09 00:00:00",
+      "missing_counts": {
+        "week_start": 0,
+        "count": 0,
+        "coverage_version": 0,
+        "snapshot_id": 0,
+        "available_at": 0
+      },
+      "missing_percent": {
+        "week_start": 0.0,
+        "count": 0.0,
+        "coverage_version": 0.0,
+        "snapshot_id": 0.0,
+        "available_at": 0.0
+      }
+    },
+    {
+      "path": "data/upgrade/snapshots/weekly_counts_c7db6ea9bebf4847.parquet",
+      "source": "Derived fixed-grid Chicago incident counts",
+      "classification": "derived from real observations",
+      "rows": 463,
+      "columns": 5,
+      "column_names": [
+        "week_start",
+        "count",
+        "coverage_version",
+        "snapshot_id",
+        "available_at"
+      ],
+      "start": "2018-01-01 00:00:00",
+      "end": "2026-11-09 00:00:00",
+      "missing_counts": {
+        "week_start": 0,
+        "count": 0,
+        "coverage_version": 0,
+        "snapshot_id": 0,
+        "available_at": 0
+      },
+      "missing_percent": {
+        "week_start": 0.0,
+        "count": 0.0,
+        "coverage_version": 0.0,
+        "snapshot_id": 0.0,
+        "available_at": 0.0
+      }
+    },
+    {
+      "path": "data/upgrade/snapshots/weekly_counts_ef83bf0a7f08d698.parquet",
+      "source": "Derived fixed-grid Chicago incident counts",
+      "classification": "derived from real observations",
+      "rows": 461,
+      "columns": 5,
+      "column_names": [
+        "week_start",
+        "count",
+        "coverage_version",
+        "snapshot_id",
+        "available_at"
+      ],
+      "start": "2018-01-01 00:00:00",
+      "end": "2026-10-26 00:00:00",
+      "missing_counts": {
+        "week_start": 0,
+        "count": 0,
+        "coverage_version": 0,
+        "snapshot_id": 0,
+        "available_at": 0
+      },
+      "missing_percent": {
+        "week_start": 0.0,
+        "count": 0.0,
+        "coverage_version": 0.0,
+        "snapshot_id": 0.0,
+        "available_at": 0.0
+      }
+    },
+    {
+      "path": "data/upgrade/weekly_counts.parquet",
+      "source": "Derived fixed-grid Chicago incident counts",
+      "classification": "derived from real observations",
+      "rows": 463,
+      "columns": 5,
+      "column_names": [
+        "week_start",
+        "count",
+        "coverage_version",
+        "snapshot_id",
+        "available_at"
+      ],
+      "start": "2018-01-01 00:00:00",
+      "end": "2026-11-09 00:00:00",
+      "missing_counts": {
+        "week_start": 0,
+        "count": 0,
+        "coverage_version": 0,
+        "snapshot_id": 0,
+        "available_at": 0
+      },
+      "missing_percent": {
+        "week_start": 0.0,
+        "count": 0.0,
+        "coverage_version": 0.0,
+        "snapshot_id": 0.0,
+        "available_at": 0.0
+      }
+    },
+    {
+      "path": "reports/predictions_test.parquet",
+      "source": "Derived project data/evaluation artifact; see producing module",
+      "classification": "derived from real observations",
+      "rows": 42484,
+      "columns": 9,
+      "column_names": [
+        "cell",
+        "week_start",
+        "cluster",
+        "level_1w",
+        "next_level",
+        "pred",
+        "p_low",
+        "p_med",
+        "p_high"
+      ],
+      "start": "2025-10-27 00:00:00",
+      "end": "2026-10-19 00:00:00",
+      "missing_counts": {
+        "cell": 0,
+        "week_start": 0,
+        "cluster": 0,
+        "level_1w": 0,
+        "next_level": 0,
+        "pred": 0,
+        "p_low": 0,
+        "p_med": 0,
+        "p_high": 0
+      },
+      "missing_percent": {
+        "cell": 0.0,
+        "week_start": 0.0,
+        "cluster": 0.0,
+        "level_1w": 0.0,
+        "next_level": 0.0,
+        "pred": 0.0,
+        "p_low": 0.0,
+        "p_med": 0.0,
+        "p_high": 0.0
+      }
+    },
+    {
+      "path": "reports/predictions_val.parquet",
+      "source": "Derived project data/evaluation artifact; see producing module",
+      "classification": "derived from real observations",
+      "rows": 42484,
+      "columns": 10,
+      "column_names": [
+        "cell",
+        "week_start",
+        "cluster",
+        "level_1w",
+        "next_level",
+        "pred",
+        "p_low",
+        "p_med",
+        "p_high",
+        "logistic_pred"
+      ],
+      "start": "2024-10-21 00:00:00",
+      "end": "2025-10-13 00:00:00",
+      "missing_counts": {
+        "cell": 0,
+        "week_start": 0,
+        "cluster": 0,
+        "level_1w": 0,
+        "next_level": 0,
+        "pred": 0,
+        "p_low": 0,
+        "p_med": 0,
+        "p_high": 0,
+        "logistic_pred": 0
+      },
+      "missing_percent": {
+        "cell": 0.0,
+        "week_start": 0.0,
+        "cluster": 0.0,
+        "level_1w": 0.0,
+        "next_level": 0.0,
+        "pred": 0.0,
+        "p_low": 0.0,
+        "p_med": 0.0,
+        "p_high": 0.0,
+        "logistic_pred": 0.0
+      }
+    },
+    {
+      "path": "reports/upgrade/anomaly_scores.parquet",
+      "source": "Derived fitted anomaly model scores of observed Chicago counts",
+      "classification": "derived from real observations",
+      "rows": 451,
+      "columns": 14,
+      "column_names": [
+        "week_start",
+        "count",
+        "expected",
+        "residual",
+        "mad",
+        "change",
+        "robust_z",
+        "expected_lower",
+        "expected_upper",
+        "score",
+        "is_anomaly",
+        "robust_z_flag",
+        "explanation",
+        "model_version"
+      ],
+      "start": "2018-03-26 00:00:00",
+      "end": "2026-11-09 00:00:00",
+      "missing_counts": {
+        "week_start": 0,
+        "count": 0,
+        "expected": 0,
+        "residual": 0,
+        "mad": 0,
+        "change": 0,
+        "robust_z": 0,
+        "expected_lower": 0,
+        "expected_upper": 0,
+        "score": 0,
+        "is_anomaly": 0,
+        "robust_z_flag": 0,
+        "explanation": 0,
+        "model_version": 0
+      },
+      "missing_percent": {
+        "week_start": 0.0,
+        "count": 0.0,
+        "expected": 0.0,
+        "residual": 0.0,
+        "mad": 0.0,
+        "change": 0.0,
+        "robust_z": 0.0,
+        "expected_lower": 0.0,
+        "expected_upper": 0.0,
+        "score": 0.0,
+        "is_anomaly": 0.0,
+        "robust_z_flag": 0.0,
+        "explanation": 0.0,
+        "model_version": 0.0
+      }
+    },
+    {
+      "path": "reports/upgrade/archive_pre_audit/context_predictions.parquet",
+      "source": "Derived project data/evaluation artifact; see producing module",
+      "classification": "derived from real observations",
+      "rows": 832,
+      "columns": 6,
+      "column_names": [
+        "variant",
+        "horizon",
+        "origin",
+        "target",
+        "actual",
+        "pred"
+      ],
+      "start": "2025-10-27 00:00:00",
+      "end": "2026-10-19 00:00:00",
+      "missing_counts": {
+        "variant": 0,
+        "horizon": 0,
+        "origin": 0,
+        "target": 0,
+        "actual": 0,
+        "pred": 0
+      },
+      "missing_percent": {
+        "variant": 0.0,
+        "horizon": 0.0,
+        "origin": 0.0,
+        "target": 0.0,
+        "actual": 0.0,
+        "pred": 0.0
+      }
+    },
+    {
+      "path": "reports/upgrade/calibrated_test_probabilities.parquet",
+      "source": "Derived project data/evaluation artifact; see producing module",
+      "classification": "derived from real observations",
+      "rows": 42484,
+      "columns": 6,
+      "column_names": [
+        "cell",
+        "week_start",
+        "next_level",
+        "p_low",
+        "p_med",
+        "p_high"
+      ],
+      "start": "2025-10-27 00:00:00",
+      "end": "2026-10-19 00:00:00",
+      "missing_counts": {
+        "cell": 0,
+        "week_start": 0,
+        "next_level": 0,
+        "p_low": 0,
+        "p_med": 0,
+        "p_high": 0
+      },
+      "missing_percent": {
+        "cell": 0.0,
+        "week_start": 0.0,
+        "next_level": 0.0,
+        "p_low": 0.0,
+        "p_med": 0.0,
+        "p_high": 0.0
+      }
+    },
+    {
+      "path": "reports/upgrade/calibration_gap_predictions.parquet",
+      "source": "Derived project data/evaluation artifact; see producing module",
+      "classification": "derived from real observations",
+      "rows": 817,
+      "columns": 6,
+      "column_names": [
+        "cell",
+        "week_start",
+        "next_level",
+        "p_low",
+        "p_med",
+        "p_high"
+      ],
+      "start": "2025-10-20 00:00:00",
+      "end": "2025-10-20 00:00:00",
+      "missing_counts": {
+        "cell": 0,
+        "week_start": 0,
+        "next_level": 0,
+        "p_low": 0,
+        "p_med": 0,
+        "p_high": 0
+      },
+      "missing_percent": {
+        "cell": 0.0,
+        "week_start": 0.0,
+        "next_level": 0.0,
+        "p_low": 0.0,
+        "p_med": 0.0,
+        "p_high": 0.0
+      }
+    },
+    {
+      "path": "reports/upgrade/context_predictions.parquet",
+      "source": "Derived project data/evaluation artifact; see producing module",
+      "classification": "derived from real observations",
+      "rows": 760,
+      "columns": 6,
+      "column_names": [
+        "variant",
+        "horizon",
+        "origin",
+        "target",
+        "actual",
+        "pred"
+      ],
+      "start": "2025-11-03 00:00:00",
+      "end": "2026-10-19 00:00:00",
+      "missing_counts": {
+        "variant": 0,
+        "horizon": 0,
+        "origin": 0,
+        "target": 0,
+        "actual": 0,
+        "pred": 0
+      },
+      "missing_percent": {
+        "variant": 0.0,
+        "horizon": 0.0,
+        "origin": 0.0,
+        "target": 0.0,
+        "actual": 0.0,
+        "pred": 0.0
+      }
+    },
+    {
+      "path": "reports/upgrade/predictions_test.parquet",
+      "source": "Derived project data/evaluation artifact; see producing module",
+      "classification": "derived from real observations",
+      "rows": 416,
+      "columns": 9,
+      "column_names": [
+        "origin",
+        "target",
+        "horizon",
+        "actual",
+        "pred",
+        "lower",
+        "upper",
+        "last_value",
+        "seasonal_naive"
+      ],
+      "start": "2025-10-27 00:00:00",
+      "end": "2026-10-19 00:00:00",
+      "missing_counts": {
+        "origin": 0,
+        "target": 0,
+        "horizon": 0,
+        "actual": 0,
+        "pred": 0,
+        "lower": 0,
+        "upper": 0,
+        "last_value": 0,
+        "seasonal_naive": 0
+      },
+      "missing_percent": {
+        "origin": 0.0,
+        "target": 0.0,
+        "horizon": 0.0,
+        "actual": 0.0,
+        "pred": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "last_value": 0.0,
+        "seasonal_naive": 0.0
+      }
+    },
+    {
+      "path": "reports/upgrade/predictions_test_v2.parquet",
+      "source": "Derived project data/evaluation artifact; see producing module",
+      "classification": "derived from real observations",
+      "rows": 416,
+      "columns": 10,
+      "column_names": [
+        "origin",
+        "target_week",
+        "horizon",
+        "actual",
+        "pred",
+        "lower",
+        "upper",
+        "last_value",
+        "seasonal_naive",
+        "model_version"
+      ],
+      "start": "2025-10-27 00:00:00",
+      "end": "2026-10-19 00:00:00",
+      "missing_counts": {
+        "origin": 0,
+        "target_week": 0,
+        "horizon": 0,
+        "actual": 0,
+        "pred": 0,
+        "lower": 0,
+        "upper": 0,
+        "last_value": 0,
+        "seasonal_naive": 0,
+        "model_version": 0
+      },
+      "missing_percent": {
+        "origin": 0.0,
+        "target_week": 0.0,
+        "horizon": 0.0,
+        "actual": 0.0,
+        "pred": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "last_value": 0.0,
+        "seasonal_naive": 0.0,
+        "model_version": 0.0
+      }
+    },
+    {
+      "path": "reports/upgrade/predictions_test_v3.parquet",
+      "source": "Derived project data/evaluation artifact; see producing module",
+      "classification": "derived from real observations",
+      "rows": 380,
+      "columns": 10,
+      "column_names": [
+        "origin",
+        "target_week",
+        "horizon",
+        "actual",
+        "pred",
+        "lower",
+        "upper",
+        "last_value",
+        "seasonal_naive",
+        "model_version"
+      ],
+      "start": "2025-11-03 00:00:00",
+      "end": "2026-10-19 00:00:00",
+      "missing_counts": {
+        "origin": 0,
+        "target_week": 0,
+        "horizon": 0,
+        "actual": 0,
+        "pred": 0,
+        "lower": 0,
+        "upper": 0,
+        "last_value": 0,
+        "seasonal_naive": 0,
+        "model_version": 0
+      },
+      "missing_percent": {
+        "origin": 0.0,
+        "target_week": 0.0,
+        "horizon": 0.0,
+        "actual": 0.0,
+        "pred": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "last_value": 0.0,
+        "seasonal_naive": 0.0,
+        "model_version": 0.0
+      }
+    },
+    {
+      "path": "reports/upgrade/recursive_aggregate_test.parquet",
+      "source": "Derived project data/evaluation artifact; see producing module",
+      "classification": "derived from real observations",
+      "rows": 101,
+      "columns": 8,
+      "column_names": [
+        "mode",
+        "start",
+        "end",
+        "actual",
+        "pred",
+        "baseline",
+        "lower",
+        "upper"
+      ],
+      "start": null,
+      "end": null,
+      "missing_counts": {
+        "mode": 0,
+        "start": 0,
+        "end": 0,
+        "actual": 0,
+        "pred": 0,
+        "baseline": 0,
+        "lower": 0,
+        "upper": 0
+      },
+      "missing_percent": {
+        "mode": 0.0,
+        "start": 0.0,
+        "end": 0.0,
+        "actual": 0.0,
+        "pred": 0.0,
+        "baseline": 0.0,
+        "lower": 0.0,
+        "upper": 0.0
+      }
+    },
+    {
+      "path": "reports/upgrade/recursive_daily_test.parquet",
+      "source": "Derived project data/evaluation artifact; see producing module",
+      "classification": "derived from real observations",
+      "rows": 365,
+      "columns": 6,
+      "column_names": [
+        "target",
+        "actual",
+        "pred",
+        "baseline",
+        "lower",
+        "upper"
+      ],
+      "start": "2025-02-05 00:00:00",
+      "end": "2026-02-04 00:00:00",
+      "missing_counts": {
+        "target": 0,
+        "actual": 0,
+        "pred": 0,
+        "baseline": 0,
+        "lower": 0,
+        "upper": 0
+      },
+      "missing_percent": {
+        "target": 0.0,
+        "actual": 0.0,
+        "pred": 0.0,
+        "baseline": 0.0,
+        "lower": 0.0,
+        "upper": 0.0
+      }
+    },
+    {
+      "path": "reports/upgrade/recursive_weekly_test.parquet",
+      "source": "Derived project data/evaluation artifact; see producing module",
+      "classification": "derived from real observations",
+      "rows": 52,
+      "columns": 6,
+      "column_names": [
+        "target",
+        "actual",
+        "pred",
+        "baseline",
+        "lower",
+        "upper"
+      ],
+      "start": "2025-02-03 00:00:00",
+      "end": "2026-01-26 00:00:00",
+      "missing_counts": {
+        "target": 0,
+        "actual": 0,
+        "pred": 0,
+        "baseline": 0,
+        "lower": 0,
+        "upper": 0
+      },
+      "missing_percent": {
+        "target": 0.0,
+        "actual": 0.0,
+        "pred": 0.0,
+        "baseline": 0.0,
+        "lower": 0.0,
+        "upper": 0.0
+      }
+    },
+    {
+      "path": "data/raw/chicago_city_boundary.geojson",
+      "source": "City of Chicago city boundary",
+      "classification": "real source geometry",
+      "rows": 1,
+      "columns": 4,
+      "column_names": [
+        "name",
+        "objectid",
+        "shape_area",
+        "shape_len"
+      ],
+      "start": null,
+      "end": null,
+      "missing_counts": "Geometry/properties; dates not supplied"
+    },
+    {
+      "path": "data/raw/community_areas.geojson",
+      "source": "City of Chicago community area boundaries",
+      "classification": "real source geometry",
+      "rows": 77,
+      "columns": 5,
+      "column_names": [
+        "area_num_1",
+        "area_numbe",
+        "community",
+        "shape_area",
+        "shape_len"
+      ],
+      "start": null,
+      "end": null,
+      "missing_counts": "Geometry/properties; dates not supplied"
+    }
+  ],
+  "models": [
+    {
+      "path": "models/kmeans.joblib",
+      "load_status": "PASS",
+      "sha256": "3db4867b73d301a2fd659b4aa3ffa50510301dd3f048f39d0aeed21c2269a835",
+      "structure": {
+        "scaler": "StandardScaler",
+        "kmeans": "KMeans",
+        "features": "list"
+      },
+      "metadata": {
+        "input_feature_names": [
+          "pop_density",
+          "n_school",
+          "n_hospital",
+          "n_bar",
+          "n_industrial",
+          "road_km",
+          "industrial_hops"
+        ],
+        "training_date_status": "Not recorded; do not infer from modification time"
+      },
+      "state": "active"
+    },
+    {
+      "path": "models/lgbm.joblib",
+      "load_status": "PASS",
+      "sha256": "9654362b6bc44cc94595c1c8d37b021dbbdea86b3e020dcf126e7641294d80cf",
+      "structure": "LGBMClassifier",
+      "metadata": {
+        "baseline_last_week_level": {
+          "macro_f1": 0.5612,
+          "accuracy": 0.5721,
+          "recall": {
+            "Low": 0.66,
+            "Medium": 0.3872,
+            "High": 0.636
+          },
+          "precision": {
+            "Low": 0.6609,
+            "Medium": 0.385,
+            "High": 0.6384
+          },
+          "support": {
+            "Low": 16233,
+            "Medium": 12475,
+            "High": 13776
+          },
+          "ordinal_mae": 0.4942,
+          "severe_error_rate": 0.0663,
+          "confusion_matrix_rows_true_cols_pred": [
+            [
+              10714,
+              4094,
+              1425
+            ],
+            [
+              4106,
+              4830,
+              3539
+            ],
+            [
+              1391,
+              3623,
+              8762
+            ]
+          ]
+        },
+        "logistic_regression": {
+          "macro_f1": 0.6246,
+          "accuracy": 0.6473,
+          "recall": {
+            "Low": 0.8016,
+            "Medium": 0.3738,
+            "High": 0.7133
+          },
+          "precision": {
+            "Low": 0.6878,
+            "Medium": 0.4669,
+            "High": 0.7236
+          },
+          "support": {
+            "Low": 16233,
+            "Medium": 12475,
+            "High": 13776
+          },
+          "ordinal_mae": 0.3961,
+          "severe_error_rate": 0.0435,
+          "confusion_matrix_rows_true_cols_pred": [
+            [
+              13012,
+              2464,
+              757
+            ],
+            [
+              4816,
+              4663,
+              2996
+            ],
+            [
+              1089,
+              2861,
+              9826
+            ]
+          ]
+        },
+        "lightgbm": {
+          "macro_f1": 0.6412,
+          "accuracy": 0.6553,
+          "recall": {
+            "Low": 0.7455,
+            "Medium": 0.4416,
+            "High": 0.7426
+          },
+          "precision": {
+            "Low": 0.7331,
+            "Medium": 0.4763,
+            "High": 0.71
+          },
+          "support": {
+            "Low": 16233,
+            "Medium": 12475,
+            "High": 13776
+          },
+          "ordinal_mae": 0.3828,
+          "severe_error_rate": 0.0381,
+          "confusion_matrix_rows_true_cols_pred": [
+            [
+              12102,
+              3216,
+              915
+            ],
+            [
+              3702,
+              5509,
+              3264
+            ],
+            [
+              705,
+              2841,
+              10230
+            ]
+          ]
+        },
+        "lightgbm_tuning_log": [
+          {
+            "num_leaves": 15,
+            "learning_rate": 0.03,
+            "class_weight": null,
+            "best_iteration": 999,
+            "val_macro_f1": 0.6391280675123462
+          },
+          {
+            "num_leaves": 15,
+            "learning_rate": 0.06,
+            "class_weight": null,
+            "best_iteration": 337,
+            "val_macro_f1": 0.6381694768960048
+          },
+          {
+            "num_leaves": 31,
+            "learning_rate": 0.03,
+            "class_weight": null,
+            "best_iteration": 733,
+            "val_macro_f1": 0.6404094985180545
+          },
+          {
+            "num_leaves": 31,
+            "learning_rate": 0.06,
+            "class_weight": null,
+            "best_iteration": 321,
+            "val_macro_f1": 0.638813779775986
+          },
+          {
+            "num_leaves": 63,
+            "learning_rate": 0.03,
+            "class_weight": null,
+            "best_iteration": 366,
+            "val_macro_f1": 0.6400885863755718
+          },
+          {
+            "num_leaves": 63,
+            "learning_rate": 0.06,
+            "class_weight": null,
+            "best_iteration": 229,
+            "val_macro_f1": 0.641150818783463
+          }
+        ],
+        "selected_lightgbm": {
+          "num_leaves": 63,
+          "learning_rate": 0.06,
+          "class_weight": null,
+          "best_iteration": 229,
+          "val_macro_f1": 0.641150818783463
+        },
+        "train_rows": 279414,
+        "validation_rows": 42484,
+        "provenance": {
+          "table_sha256": "52fb29978ee122fe34670d4084296429e02f37ecfbcfdc26e64e7f523bb0b88e",
+          "features_sha256": "dc1eee61c55a1453ea8c6590638245e3ad930c897332108d4f77c86999ee2801",
+          "model_sha256": "9654362b6bc44cc94595c1c8d37b021dbbdea86b3e020dcf126e7641294d80cf"
+        },
+        "input_feature_names": [
+          "cnt_1w",
+          "cnt_prev",
+          "sum_4w",
+          "sum_12w",
+          "trend",
+          "level_1w",
+          "nbr_cnt_1w",
+          "nbr_sum_4w",
+          "city_cnt_1w",
+          "woy_sin",
+          "woy_cos",
+          "pop_density",
+          "n_school",
+          "n_hospital",
+          "n_bar",
+          "n_industrial",
+          "road_km",
+          "industrial_hops",
+          "cl_0",
+          "cl_1",
+          "cl_2",
+          "cl_3",
+          "cl_4",
+          "cl_5"
+        ],
+        "training_date_status": "Not recorded; do not infer from modification time"
+      },
+      "state": "active"
+    },
+    {
+      "path": "models/upgrade/anomaly_detector.joblib",
+      "load_status": "PASS",
+      "sha256": "25f00abada049b0523dd5c9d0e0ab76634458afcd859e30f043d6bbe1242e6cc",
+      "structure": {
+        "scaler": "StandardScaler",
+        "detector": "IsolationForest",
+        "threshold": "float",
+        "model_version": "str",
+        "feature_order": "list",
+        "contract": "str"
+      },
+      "metadata": {
+        "model_version": "2f95faa238a2-if150-v1",
+        "model_sha256": "25f00abada049b0523dd5c9d0e0ab76634458afcd859e30f043d6bbe1242e6cc",
+        "feature_order": [
+          "count",
+          "expected",
+          "residual",
+          "mad",
+          "change"
+        ],
+        "contract": "prior12-median-mad-count-v1",
+        "dataset_sha256": "2f95faa238a2d640b86c70c36f6b5e67ec99cdb75e98d375f05275e388e7ef46",
+        "created_at_utc": "2026-12-03T15:06:35.613701+00:00",
+        "train_end": "2024-10-07",
+        "validation_start": "2024-10-21",
+        "validation_end": "2025-10-13",
+        "threshold": 0.5478865276772883,
+        "contamination_assumption": 0.03,
+        "review_capacity_assumption": 0.03,
+        "seed": 42,
+        "n_estimators": 150,
+        "train_n": 342,
+        "validation_n": 52,
+        "test_n": 52,
+        "input_feature_names": [
+          "count",
+          "expected",
+          "residual",
+          "mad",
+          "change"
+        ],
+        "training_date_status": "2026-12-03T15:06:35.613701+00:00"
+      },
+      "state": "active"
+    },
+    {
+      "path": "models/upgrade/context_experiment_calendar.joblib",
+      "load_status": "PASS",
+      "sha256": "f1e2e033dd48dabef785fb28e4426e662801434d462f90cd711c45f74e5f8dbc",
+      "structure": {
+        "model": "LGBMRegressor",
+        "feature_order": "list",
+        "experimental": "bool"
+      },
+      "metadata": {
+        "input_feature_names": [
+          "origin_count",
+          "lag_1",
+          "lag_4",
+          "lag_12",
+          "mean_4",
+          "std_4",
+          "mean_12",
+          "std_12",
+          "trend_4_minus_12",
+          "horizon",
+          "target_week_sin",
+          "target_week_cos",
+          "month",
+          "season",
+          "iso_week",
+          "holiday_count"
+        ],
+        "training_date_status": "Not recorded; do not infer from modification time",
+        "training_dataset": "weekly_counts.parquet + context_weekly.parquet",
+        "training_timestamp": "2026-12-04T03:51:29.348262+00:00",
+        "splits": {
+          "train": {
+            "start": "2018-03-26",
+            "end": "2024-10-07"
+          },
+          "val": {
+            "start": "2024-10-21",
+            "end": "2025-10-13"
+          },
+          "test": {
+            "start": "2025-10-27",
+            "end": "2026-10-19"
+          }
+        },
+        "evaluation_artifact": "reports/upgrade/context_ablation.json"
+      },
+      "state": "experimental"
+    },
+    {
+      "path": "models/upgrade/context_experiment_existing.joblib",
+      "load_status": "PASS",
+      "sha256": "4993650939ba555c90a8f5ef191ceb8dd2b9ae01563c48e468f1a938be6bed3a",
+      "structure": {
+        "model": "LGBMRegressor",
+        "feature_order": "list",
+        "experimental": "bool"
+      },
+      "metadata": {
+        "input_feature_names": [
+          "origin_count",
+          "lag_1",
+          "lag_4",
+          "lag_12",
+          "mean_4",
+          "std_4",
+          "mean_12",
+          "std_12",
+          "trend_4_minus_12",
+          "horizon",
+          "target_week_sin",
+          "target_week_cos"
+        ],
+        "training_date_status": "Not recorded; do not infer from modification time",
+        "training_dataset": "weekly_counts.parquet + context_weekly.parquet",
+        "training_timestamp": "2026-12-04T03:51:29.348262+00:00",
+        "splits": {
+          "train": {
+            "start": "2018-03-26",
+            "end": "2024-10-07"
+          },
+          "val": {
+            "start": "2024-10-21",
+            "end": "2025-10-13"
+          },
+          "test": {
+            "start": "2025-10-27",
+            "end": "2026-10-19"
+          }
+        },
+        "evaluation_artifact": "reports/upgrade/context_ablation.json"
+      },
+      "state": "experimental"
+    },
+    {
+      "path": "models/upgrade/intent_model.joblib",
+      "load_status": "PASS",
+      "sha256": "236fc064c63205a9087c5883c36a42145eb155029977e2006254dd8e07e4d225",
+      "structure": {
+        "pipeline": "Pipeline",
+        "threshold": "float",
+        "intents": "list",
+        "model_version": "str"
+      },
+      "metadata": {
+        "model_version": "431277e5f80af819",
+        "model_sha256": "236fc064c63205a9087c5883c36a42145eb155029977e2006254dd8e07e4d225",
+        "dataset_sha256": "431277e5f80af81974b8e1746da3736bfcf77ed6f1421f2a9aa76a162834b84b",
+        "seed": 42,
+        "sklearn_version": "1.9.1",
+        "trained_at_utc": "2026-12-03T14:29:52.495400+00:00",
+        "settings": {
+          "C": 1.0,
+          "class_weight": null,
+          "dual": false,
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "l1_ratio": 0.0,
+          "max_iter": 1000,
+          "n_jobs": null,
+          "penalty": "deprecated",
+          "random_state": 42,
+          "solver": "lbfgs",
+          "tol": 0.0001,
+          "verbose": 0,
+          "warm_start": false
+        },
+        "feature_order": "serialized TF-IDF vocabulary",
+        "training_scope": "original language examples only; no incident records",
+        "threshold": 0.28000000000000014,
+        "input_feature_names": [
+          "TF-IDF unigram/bigram vocabulary in pipeline"
+        ],
+        "training_date_status": "Not recorded; do not infer from modification time",
+        "training_dataset": "data/upgrade/intents.csv",
+        "split_sizes": {
+          "train": 84,
+          "validation": 28,
+          "test": 28
+        },
+        "evaluation_artifact": "reports/upgrade/intent_evaluation.json"
+      },
+      "state": "active"
+    },
+    {
+      "path": "models/upgrade/recursive_daily.joblib",
+      "load_status": "PASS",
+      "sha256": "7349595e6cb5a22deefe7719bbda3e63fda37bb301275da957d3894c84a3baa3",
+      "structure": {
+        "model_tuple": "tuple",
+        "contract": "str",
+        "cadence": "str",
+        "trained_through": "str"
+      },
+      "metadata": {
+        "contract": "recursive-seasonal-consistent-v2",
+        "cadence": "daily",
+        "trained_through": "2026-11-15",
+        "model_sha256": "7349595e6cb5a22deefe7719bbda3e63fda37bb301275da957d3894c84a3baa3",
+        "dataset_sha256": "1a9786854f7065ab2ee09adcf90734def360bf679176c733fb4c3eca3704a24c",
+        "created_at_utc": "2026-12-03T15:15:35.540487+00:00",
+        "model_version": "7349595e6cb5a22d",
+        "feature_count": 12,
+        "target": "next aggregate observed period count",
+        "n_observations": 3241,
+        "note": "Legacy recursive research model; aggregate interval sqrt scaling is heuristic, not calibrated joint coverage.",
+        "input_feature_names": [
+          "lag_1",
+          "lag_7",
+          "lag_14",
+          "lag_28",
+          "lag_364",
+          "mean_7",
+          "mean_28",
+          "mean_91",
+          "mean_364",
+          "target_day_of_week",
+          "target_season_sin",
+          "target_season_cos"
+        ],
+        "training_date_status": "2026-12-03T15:15:35.540487+00:00"
+      },
+      "state": "active"
+    },
+    {
+      "path": "models/upgrade/recursive_weekly.joblib",
+      "load_status": "PASS",
+      "sha256": "066ab222328d8186ccd8d89c2c1f28ecf4b2ed94ef1047e60a1ccd8271254c71",
+      "structure": {
+        "model_tuple": "tuple",
+        "contract": "str",
+        "cadence": "str",
+        "trained_through": "str"
+      },
+      "metadata": {
+        "contract": "recursive-seasonal-consistent-v2",
+        "cadence": "weekly",
+        "trained_through": "2026-11-09",
+        "model_sha256": "066ab222328d8186ccd8d89c2c1f28ecf4b2ed94ef1047e60a1ccd8271254c71",
+        "dataset_sha256": "1a9786854f7065ab2ee09adcf90734def360bf679176c733fb4c3eca3704a24c",
+        "created_at_utc": "2026-12-03T15:15:41.242414+00:00",
+        "model_version": "066ab222328d8186",
+        "feature_count": 11,
+        "target": "next aggregate observed period count",
+        "n_observations": 463,
+        "note": "Legacy recursive research model; aggregate interval sqrt scaling is heuristic, not calibrated joint coverage.",
+        "input_feature_names": [
+          "lag_1",
+          "lag_4",
+          "lag_12",
+          "lag_52",
+          "mean_4",
+          "mean_12",
+          "mean_26",
+          "mean_52",
+          "target_day_of_week",
+          "target_season_sin",
+          "target_season_cos"
+        ],
+        "training_date_status": "2026-12-03T15:15:41.242414+00:00"
+      },
+      "state": "active"
+    },
+    {
+      "path": "models/upgrade/temperature_scaler.joblib",
+      "load_status": "PASS",
+      "sha256": "48ea896333edddbcbbdf2e3794d2859f740e4ce80c0ca76881f7433c86d6d8ca",
+      "structure": {
+        "temperature": "float",
+        "classes": "list",
+        "model_version": "str",
+        "classifier_sha256": "str",
+        "feature_order": "list"
+      },
+      "metadata": {
+        "temperature": 1.05,
+        "classes": [
+          "Low",
+          "Medium",
+          "High"
+        ],
+        "model_version": "e90ac58cee-T1.050",
+        "classifier_sha256": "9654362b6bc44cc94595c1c8d37b021dbbdea86b3e020dcf126e7641294d80cf",
+        "feature_order": [
+          "p_low",
+          "p_med",
+          "p_high"
+        ],
+        "model_sha256": "48ea896333edddbcbbdf2e3794d2859f740e4ce80c0ca76881f7433c86d6d8ca",
+        "created_at_utc": "2026-12-04T03:58:18.132377+00:00",
+        "calibration_start": "2025-10-20",
+        "calibration_end": "2025-10-20",
+        "calibration_n": 817,
+        "calibration_weeks": 1,
+        "validation_predictions_sha256": "23d888e9c9ea6e18f6378832e5164af55bbfc7d93b85ab6effeb3a9d929e71b9",
+        "test_predictions_sha256": "aa8c16ff9274b1efc2c693da7a344388d9f2661059fb4eaca95a451b39512660",
+        "calibration_predictions_sha256": "e90ac58ceed87aafbcc44957b8440f46997ecfc765ce63aab3211129b0c2bddb",
+        "calibration_source": "reserved gap origins after validation and before test",
+        "caveat": "Classifier selection used the original full validation period. To avoid reusing it, temperature fits only the previously excluded post-validation/pre-test gap week. This is 817 spatially correlated cells from one week, so effective sample size and temporal representativeness are limited. No test labels select temperature; research only.",
+        "input_feature_names": [
+          "p_low",
+          "p_med",
+          "p_high"
+        ],
+        "training_date_status": "2026-12-04T03:58:18.132377+00:00"
+      },
+      "state": "active"
+    },
+    {
+      "path": "models/upgrade/weekly_direct_v1.joblib",
+      "load_status": "PASS",
+      "sha256": "1761d17fbcd1bf64951b83ab5e0ef6dcc468e3cd07fff360ca245df57b4fc23b",
+      "structure": {
+        "model": "LGBMRegressor",
+        "feature_order": "list",
+        "max_horizon": "int",
+        "residual_radii": "dict",
+        "params": "dict",
+        "model_selection_train_cutoff": "str",
+        "trained_through": "str",
+        "training_method": "str",
+        "seed": "int",
+        "model_version": "str"
+      },
+      "metadata": {
+        "feature_order": [
+          "origin_count",
+          "lag_1",
+          "lag_4",
+          "lag_12",
+          "mean_4",
+          "std_4",
+          "mean_12",
+          "std_12",
+          "trend_4_minus_12",
+          "horizon",
+          "target_week_sin",
+          "target_week_cos"
+        ],
+        "max_horizon": 8,
+        "residual_radii": {
+          "1": 213.6686004074138,
+          "2": 204.92670619601267,
+          "3": 218.73735167751715,
+          "4": 202.20215200835173,
+          "5": 203.63982172300007,
+          "6": 187.14226754097058,
+          "7": 215.93439776570312,
+          "8": 215.24630586266562
+        },
+        "params": {
+          "num_leaves": 7,
+          "learning_rate": 0.03,
+          "n_estimators": 300,
+          "min_child_samples": 15
+        },
+        "model_selection_train_cutoff": "2024-10-07",
+        "trained_through": "2025-10-13",
+        "training_method": "pooled_direct_multi_horizon_lightgbm",
+        "seed": 42,
+        "model_version": "51d6c79ff1c062bb",
+        "model_sha256": "1761d17fbcd1bf64951b83ab5e0ef6dcc468e3cd07fff360ca245df57b4fc23b",
+        "created_at_utc": "2026-12-03T05:20:45.622142+00:00",
+        "dataset": "data/upgrade/weekly_counts.parquet",
+        "dataset_sha256": "70a435fe7a646eab045bfb369d18d60a690de92af3d560bf3719f9485c250af0",
+        "series_start": "2018-01-01",
+        "data_cutoff_week": "2026-11-09",
+        "train_weeks": 342,
+        "validation_weeks": 52,
+        "test_weeks": 52,
+        "purged_cross_split_targets": true,
+        "input_feature_names": [
+          "origin_count",
+          "lag_1",
+          "lag_4",
+          "lag_12",
+          "mean_4",
+          "std_4",
+          "mean_12",
+          "std_12",
+          "trend_4_minus_12",
+          "horizon",
+          "target_week_sin",
+          "target_week_cos"
+        ],
+        "training_date_status": "2026-12-03T05:20:45.622142+00:00"
+      },
+      "state": "obsolete; retained locally, not used for current inference"
+    },
+    {
+      "path": "models/upgrade/weekly_direct_v2.joblib",
+      "load_status": "PASS",
+      "sha256": "edad8ddce4d8cefb53cf800eef24db44dc87c68aeb671e6270273e598d0834c9",
+      "structure": {
+        "model": "LGBMRegressor",
+        "feature_order": "list",
+        "max_horizon": "int",
+        "residual_radii": "dict",
+        "params": "dict",
+        "model_selection_train_cutoff": "str",
+        "trained_through": "str",
+        "training_method": "str",
+        "seed": "int",
+        "model_version": "str",
+        "feature_contract": "str",
+        "target_definition": "str"
+      },
+      "metadata": {
+        "feature_order": [
+          "origin_count",
+          "lag_1",
+          "lag_4",
+          "lag_12",
+          "mean_4",
+          "std_4",
+          "mean_12",
+          "std_12",
+          "trend_4_minus_12",
+          "horizon",
+          "target_week_sin",
+          "target_week_cos"
+        ],
+        "max_horizon": 8,
+        "residual_radii": {
+          "1": 219.36489665366503,
+          "2": 195.24684450721816,
+          "3": 210.8081799994111,
+          "4": 204.4114790673459,
+          "5": 199.75534606383508,
+          "6": 186.59903677457487,
+          "7": 206.98648467322073,
+          "8": 216.15139966982952
+        },
+        "params": {
+          "num_leaves": 7,
+          "learning_rate": 0.05,
+          "n_estimators": 300,
+          "min_child_samples": 15
+        },
+        "model_selection_train_cutoff": "2024-10-07",
+        "trained_through": "2025-10-13",
+        "training_method": "pooled_direct_multi_horizon_lightgbm",
+        "seed": 42,
+        "model_version": "27716c47ea7cf221",
+        "feature_contract": "weekly-origin-count-plus-preceding-lags-1-4-12-v2",
+        "target_definition": "citywide fixed-grid weekly incident count at origin+h",
+        "model_sha256": "edad8ddce4d8cefb53cf800eef24db44dc87c68aeb671e6270273e598d0834c9",
+        "created_at_utc": "2026-12-03T08:13:25.063875+00:00",
+        "dataset": "data/upgrade/weekly_counts.parquet",
+        "dataset_sha256": "b3412a0f165bcf5b8b5ebae00d41bfd4170387fd5c8c8bfb7d6ff2ced2f22e80",
+        "series_start": "2018-01-01",
+        "data_cutoff_week": "2026-11-09",
+        "train_weeks": 342,
+        "validation_weeks": 52,
+        "test_weeks": 52,
+        "purged_cross_split_targets": true,
+        "split_target_ranges": {
+          "train": {
+            "start": "2018-03-26",
+            "end": "2024-10-07"
+          },
+          "val": {
+            "start": "2024-10-21",
+            "end": "2025-10-13"
+          },
+          "test": {
+            "start": "2025-10-27",
+            "end": "2026-10-19"
+          }
+        },
+        "input_feature_names": [
+          "origin_count",
+          "lag_1",
+          "lag_4",
+          "lag_12",
+          "mean_4",
+          "std_4",
+          "mean_12",
+          "std_12",
+          "trend_4_minus_12",
+          "horizon",
+          "target_week_sin",
+          "target_week_cos"
+        ],
+        "training_date_status": "2026-12-03T08:13:25.063875+00:00"
+      },
+      "state": "obsolete; retained locally, not used for current inference"
+    },
+    {
+      "path": "models/upgrade/weekly_direct_v3.joblib",
+      "load_status": "PASS",
+      "sha256": "93c9ee8929f779888810d6f551569453aff04ef7e00876c396aece545a09df2c",
+      "structure": {
+        "model": "LGBMRegressor",
+        "feature_order": "list",
+        "max_horizon": "int",
+        "residual_radii": "dict",
+        "params": "dict",
+        "model_selection_train_cutoff": "str",
+        "trained_through": "str",
+        "training_method": "str",
+        "seed": "int",
+        "model_version": "str",
+        "feature_contract": "str",
+        "target_definition": "str"
+      },
+      "metadata": {
+        "feature_order": [
+          "origin_count",
+          "lag_1",
+          "lag_4",
+          "lag_12",
+          "mean_4",
+          "std_4",
+          "mean_12",
+          "std_12",
+          "trend_4_minus_12",
+          "horizon",
+          "target_week_sin",
+          "target_week_cos"
+        ],
+        "max_horizon": 8,
+        "residual_radii": {
+          "1": 219.36489665366503,
+          "2": 195.24684450721816,
+          "3": 210.8081799994111,
+          "4": 214.7127786669423,
+          "5": 204.24980204297958,
+          "6": 188.38476986684168,
+          "7": 221.67053418385194,
+          "8": 216.15139966982952
+        },
+        "params": {
+          "num_leaves": 7,
+          "learning_rate": 0.05,
+          "n_estimators": 300,
+          "min_child_samples": 15
+        },
+        "model_selection_train_cutoff": "2024-10-07",
+        "trained_through": "2025-10-13",
+        "training_method": "pooled_direct_multi_horizon_lightgbm",
+        "seed": 42,
+        "model_version": "de1347cc73bbdc9d",
+        "feature_contract": "weekly-origin-count-plus-preceding-lags-1-4-12-purged-origins-v3",
+        "target_definition": "citywide fixed-grid weekly incident count at origin+h",
+        "model_sha256": "93c9ee8929f779888810d6f551569453aff04ef7e00876c396aece545a09df2c",
+        "created_at_utc": "2026-12-04T03:51:04.396088+00:00",
+        "dataset": "data/upgrade/weekly_counts.parquet",
+        "dataset_sha256": "2f95faa238a2d640b86c70c36f6b5e67ec99cdb75e98d375f05275e388e7ef46",
+        "series_start": "2018-01-01",
+        "data_cutoff_week": "2026-11-09",
+        "train_weeks": 342,
+        "validation_weeks": 52,
+        "test_weeks": 52,
+        "purged_cross_split_targets": true,
+        "split_target_ranges": {
+          "train": {
+            "start": "2018-03-26",
+            "end": "2024-10-07"
+          },
+          "val": {
+            "start": "2024-10-21",
+            "end": "2025-10-13"
+          },
+          "test": {
+            "start": "2025-10-27",
+            "end": "2026-10-19"
+          }
+        },
+        "input_feature_names": [
+          "origin_count",
+          "lag_1",
+          "lag_4",
+          "lag_12",
+          "mean_4",
+          "std_4",
+          "mean_12",
+          "std_12",
+          "trend_4_minus_12",
+          "horizon",
+          "target_week_sin",
+          "target_week_cos"
+        ],
+        "training_date_status": "2026-12-04T03:51:04.396088+00:00"
+      },
+      "state": "active"
+    }
+  ],
+  "documentation": [
+    {
+      "path": "docs/00_Safe_Sector_Project_Statement.md",
+      "lines": 294,
+      "sha256": "b0976f8ed6649c61f1f92ecfe64dcd892184a87899d16d02b57713f4d6af7126",
+      "headings": [
+        "# Safe Sector",
+        "### Spatio-Temporal Violent Crime Risk Forecasting and Patrol Allocation",
+        "## 1. Project Overview",
+        "### 1.1 Problem, users and objectives",
+        "### Pipeline (Figure 1)",
+        "## 2. The City Model",
+        "## 3. The Data",
+        "### 3.1 What has been extracted and cleaned",
+        "### 3.2 Time-based train, validation and test split",
+        "### 3.3 Data limitations (discuss in the report)",
+        "## 4. The Five Components",
+        "### Component 1: Data Engineering and Preprocessing",
+        "### Component 2: Grid Construction and Feature Engineering",
+        "### Component 3: Unsupervised Learning, Neighbourhood Clustering",
+        "### Component 4: Supervised Learning, Risk Classification",
+        "### Component 5: Decision Layer and Graph Integration, Patrol Allocation",
+        "## 5. System Integration",
+        "## 6. The Streamlit Application",
+        "## 7. Deliverables and Timeline",
+        "### 7.1 Key dates",
+        "### 7.2 Work plan, 25 November to 6 December",
+        "### 7.3 Work breakdown",
+        "## 8. Evaluation Rubric (Path A, 135 marks)",
+        "## 9. Scope, Ethics and Limitations",
+        "## 10. Guidance on Using AI Tools",
+        "## 11. Quick Reference"
+      ]
+    },
+    {
+      "path": "docs/COMPLETE_FEATURE_NAVIGATION_GUIDE.md",
+      "lines": 38,
+      "sha256": "b9c9108e5abe1e1ab5b8023664b33c91c7f5d5a108234e31081ac352c53453cc",
+      "headings": [
+        "# Complete feature navigation guide"
+      ]
+    },
+    {
+      "path": "docs/CityMind_Implementation_Plan/00_Master_Implementation.md",
+      "lines": 69,
+      "sha256": "51eb92e94cacca3600b3febd0f6c1920461780269a96ce33d55ed1d416a6e47e",
+      "headings": [
+        "# Safe Sector / CityMind \u2014 four-day upgrade",
+        "## Existing baseline and non-negotiable constraints",
+        "## Setup and shared contracts",
+        "## Schedule and dependencies",
+        "# Day 1 \u2014 Data and forecasting (8\u201310 hours)",
+        "## 1. Incremental data synchronization (2 hours)",
+        "## 2. Multi-horizon forecasting (3 hours)",
+        "## 3. Numerical forecasting and uncertainty (2 hours)",
+        "# Day 2 \u2014 Verification, calibration, anomaly detection and drift (8\u201310 hours)",
+        "## 4. Forecast ledger and verification (2.5 hours)",
+        "## 5. Probability calibration (1.5 hours)",
+        "## 6. Anomaly detection (2 hours)",
+        "## 7. Model drift (2 hours)",
+        "# Day 3 \u2014 Context, NLP and resource simulation (8\u201310 hours)",
+        "## 8. Contextual data (3 hours)",
+        "## 9. NLP analytics assistant (2.5 hours)",
+        "## 10. Community resource simulation (2.5 hours)",
+        "# Day 4 \u2014 Reports, UI integration, QA and demo (8\u201310 hours)",
+        "## 11. Automated reports (2 hours)",
+        "## 12. Integrate without redesign (2 hours)",
+        "## 13. Testing and delivery (3 hours)",
+        "## 14. Demo and viva (1 hour)"
+      ]
+    },
+    {
+      "path": "docs/CityMind_Implementation_Plan/01_Day1_Forecasting.md",
+      "lines": 18,
+      "sha256": "33f8ee768350c5998a21e00dbb4faf59d4573f9a6ca415b64db4fec28fafda2a",
+      "headings": [
+        "# Safe Sector / CityMind \u2014 four-day upgrade",
+        "## Existing baseline and non-negotiable constraints",
+        "## Setup and shared contracts",
+        "# Day 1 \u2014 Data and forecasting (8\u201310 hours)",
+        "## 1. Incremental data synchronization (2 hours)",
+        "## 2. Multi-horizon forecasting (3 hours)",
+        "## 3. Numerical forecasting and uncertainty (2 hours)"
+      ]
+    },
+    {
+      "path": "docs/CityMind_Implementation_Plan/02_Day2_Verification.md",
+      "lines": 21,
+      "sha256": "06f67a25401bd57dad8e95f3d10b639eebf7ca990b0db94617c96dc0dae6b3e5",
+      "headings": [
+        "# Safe Sector / CityMind \u2014 four-day upgrade",
+        "## Existing baseline and non-negotiable constraints",
+        "## Setup and shared contracts",
+        "# Day 2 \u2014 Verification, calibration, anomaly detection and drift (8\u201310 hours)",
+        "## 4. Forecast ledger and verification (2.5 hours)",
+        "## 5. Probability calibration (1.5 hours)",
+        "## 6. Anomaly detection (2 hours)",
+        "## 7. Model drift (2 hours)"
+      ]
+    },
+    {
+      "path": "docs/CityMind_Implementation_Plan/03_Day3_Advanced_Features.md",
+      "lines": 18,
+      "sha256": "85b69caefb727fb57fbf842293913bd70f819d92a5ab8bbac68af89063290a5f",
+      "headings": [
+        "# Safe Sector / CityMind \u2014 four-day upgrade",
+        "## Existing baseline and non-negotiable constraints",
+        "## Setup and shared contracts",
+        "# Day 3 \u2014 Context, NLP and resource simulation (8\u201310 hours)",
+        "## 8. Contextual data (3 hours)",
+        "## 9. NLP analytics assistant (2.5 hours)",
+        "## 10. Community resource simulation (2.5 hours)"
+      ]
+    },
+    {
+      "path": "docs/CityMind_Implementation_Plan/04_Day4_Integration.md",
+      "lines": 21,
+      "sha256": "57b2723da576fd40f90ea00ed0ff4fe20f2cf55c5f8a902d323dd86454a85dce",
+      "headings": [
+        "# Safe Sector / CityMind \u2014 four-day upgrade",
+        "## Existing baseline and non-negotiable constraints",
+        "## Setup and shared contracts",
+        "# Day 4 \u2014 Reports, UI integration, QA and demo (8\u201310 hours)",
+        "## 11. Automated reports (2 hours)",
+        "## 12. Integrate without redesign (2 hours)",
+        "## 13. Testing and delivery (3 hours)",
+        "## 14. Demo and viva (1 hour)"
+      ]
+    },
+    {
+      "path": "docs/DAY_1_2_3_FINAL_AUDIT_REPORT.md",
+      "lines": 3674,
+      "sha256": "c73f215dd4406006fd433a53b223eefe102f9a64187b305328680d6516a66fcd",
+      "headings": [
+        "# Days 1\u20133 final audit and correction report",
+        "## A. Executive summary",
+        "## B. Complete requirement traceability matrix",
+        "## C. Phase-specific results and corrections",
+        "### Direct citywide model: actual held-out results",
+        "### Legacy recursive and aggregate evaluation",
+        "### Calibration, monitoring and NLP",
+        "### Contextual ablation",
+        "## D. AI and classical algorithm inventory",
+        "## E. Dataset inventory",
+        "## F. Model artifact inventory",
+        "## G. Cross-phase integration results",
+        "## H. Hardcoding and cache audit",
+        "## I. UI audit",
+        "## J. Actual automated execution",
+        "## K. Known limitations and remaining actions",
+        "## L. Final readiness decision and changed files",
+        "## Appendix: full clause-by-clause evidence",
+        "### D1-001 \u2014 NOT APPLICABLE",
+        "### D1-002 \u2014 PASS",
+        "### D1-003 \u2014 PASS",
+        "### D1-004 \u2014 PASS",
+        "### D1-005 \u2014 PASS",
+        "### D1-006 \u2014 PASS",
+        "### D1-007 \u2014 PASS",
+        "### D1-008 \u2014 PASS",
+        "### D1-009 \u2014 PASS",
+        "### D1-010 \u2014 PASS",
+        "### D1-011 \u2014 PASS",
+        "### D1-012 \u2014 PASS",
+        "### D1-013 \u2014 PASS",
+        "### D1-014 \u2014 PASS",
+        "### D1-015 \u2014 PASS",
+        "### D1-016 \u2014 PASS",
+        "### D1-017 \u2014 PASS",
+        "### D1-018 \u2014 PASS",
+        "### D1-019 \u2014 PASS",
+        "### D1-020 \u2014 PASS",
+        "### D1-021 \u2014 PASS",
+        "### D1-022 \u2014 PASS",
+        "### D1-023 \u2014 PASS",
+        "### D1-024 \u2014 PASS",
+        "### D1-025 \u2014 PASS",
+        "### D1-026 \u2014 NOT APPLICABLE",
+        "### D1-027 \u2014 PASS",
+        "### D1-028 \u2014 PASS",
+        "### D1-029 \u2014 PASS",
+        "### D1-030 \u2014 PASS",
+        "### D1-031 \u2014 PASS",
+        "### D1-032 \u2014 PASS",
+        "### D1-033 \u2014 PASS",
+        "### D1-034 \u2014 NOT APPLICABLE",
+        "### D1-035 \u2014 PASS",
+        "### D1-036 \u2014 PASS",
+        "### D1-037 \u2014 PASS",
+        "### D1-038 \u2014 PASS",
+        "### D1-039 \u2014 PASS",
+        "### D1-040 \u2014 PASS",
+        "### D1-041 \u2014 PASS",
+        "### D1-042 \u2014 PASS",
+        "### D1-043 \u2014 PASS",
+        "### D1-044 \u2014 PASS",
+        "### D1-045 \u2014 PASS",
+        "### D1-046 \u2014 PASS",
+        "### D1-047 \u2014 PASS",
+        "### D1-048 \u2014 PASS",
+        "### D1-049 \u2014 PASS",
+        "### D1-050 \u2014 PASS",
+        "### D1-051 \u2014 PASS",
+        "### D1-052 \u2014 NOT APPLICABLE",
+        "### D1-053 \u2014 PASS",
+        "### D1-054 \u2014 PASS",
+        "### D1-055 \u2014 PASS",
+        "### D1-056 \u2014 PASS",
+        "### D1-057 \u2014 PASS",
+        "### D1-058 \u2014 PASS",
+        "### D1-059 \u2014 PASS",
+        "### D1-060 \u2014 PASS",
+        "### D1-061 \u2014 PASS",
+        "### D1-062 \u2014 PASS",
+        "### D1-063 \u2014 PASS",
+        "### D1-064 \u2014 PASS",
+        "### D1-065 \u2014 PASS",
+        "### D1-066 \u2014 PASS",
+        "### D1-067 \u2014 PASS",
+        "### D2-001 \u2014 PASS",
+        "### D2-002 \u2014 PASS",
+        "### D2-003 \u2014 PASS",
+        "### D2-004 \u2014 PASS",
+        "### D2-005 \u2014 PASS",
+        "### D2-006 \u2014 PASS",
+        "### D2-007 \u2014 PASS",
+        "### D2-008 \u2014 PASS",
+        "### D2-009 \u2014 PASS",
+        "### D2-010 \u2014 PASS",
+        "### D2-011 \u2014 PASS",
+        "### D2-012 \u2014 PASS",
+        "### D2-013 \u2014 PASS",
+        "### D2-014 \u2014 PASS",
+        "### D2-015 \u2014 PASS",
+        "### D2-016 \u2014 PASS",
+        "### D2-017 \u2014 PASS",
+        "### D2-018 \u2014 PASS",
+        "### D2-019 \u2014 PASS",
+        "### D2-020 \u2014 PASS",
+        "### D2-021 \u2014 PASS",
+        "### D2-022 \u2014 PASS",
+        "### D2-023 \u2014 PASS",
+        "### D2-024 \u2014 PASS",
+        "### D2-025 \u2014 PASS",
+        "### D2-026 \u2014 PASS",
+        "### D2-027 \u2014 PASS",
+        "### D2-028 \u2014 PASS",
+        "### D2-029 \u2014 PASS",
+        "### D2-030 \u2014 PASS",
+        "### D2-031 \u2014 PASS",
+        "### D2-032 \u2014 PASS",
+        "### D2-033 \u2014 PASS",
+        "### D2-034 \u2014 PASS",
+        "### D2-035 \u2014 PASS",
+        "### D2-036 \u2014 PASS",
+        "### D2-037 \u2014 PASS",
+        "### D2-038 \u2014 PASS",
+        "### D2-039 \u2014 PASS",
+        "### D2-040 \u2014 PASS",
+        "### D2-041 \u2014 PASS",
+        "### D2-042 \u2014 PASS",
+        "### D2-043 \u2014 PASS",
+        "### D2-044 \u2014 UNVERIFIED",
+        "### D2-045 \u2014 PASS",
+        "### D2-046 \u2014 PASS",
+        "### D2-047 \u2014 PASS",
+        "### D2-048 \u2014 PASS",
+        "### D2-049 \u2014 PASS",
+        "### D2-050 \u2014 PASS",
+        "### D2-051 \u2014 PASS",
+        "### D2-052 \u2014 PASS",
+        "### D2-053 \u2014 PASS",
+        "### D2-054 \u2014 PASS",
+        "### D2-055 \u2014 PASS",
+        "### D2-056 \u2014 PASS",
+        "### D2-057 \u2014 PASS",
+        "### D2-058 \u2014 PASS",
+        "### D2-059 \u2014 PASS",
+        "### D2-060 \u2014 PASS",
+        "### D2-061 \u2014 PASS",
+        "### D2-062 \u2014 PASS",
+        "### D3-001 \u2014 PASS",
+        "### D3-002 \u2014 PASS",
+        "### D3-003 \u2014 PASS",
+        "### D3-004 \u2014 PASS",
+        "### D3-005 \u2014 PASS",
+        "### D3-006 \u2014 PASS",
+        "### D3-007 \u2014 NOT APPLICABLE",
+        "### D3-008 \u2014 PASS",
+        "### D3-009 \u2014 PASS",
+        "### D3-010 \u2014 PASS",
+        "### D3-011 \u2014 PASS",
+        "### D3-012 \u2014 PASS",
+        "### D3-013 \u2014 PASS",
+        "### D3-014 \u2014 PASS",
+        "### D3-015 \u2014 PASS",
+        "### D3-016 \u2014 PASS",
+        "### D3-017 \u2014 PASS",
+        "### D3-018 \u2014 PASS",
+        "### D3-019 \u2014 PASS",
+        "### D3-020 \u2014 PASS",
+        "### D3-021 \u2014 PASS",
+        "### D3-022 \u2014 PASS",
+        "### D3-023 \u2014 NOT APPLICABLE",
+        "### D3-024 \u2014 PASS",
+        "### D3-025 \u2014 PASS",
+        "### D3-026 \u2014 PASS",
+        "### D3-027 \u2014 PASS",
+        "### D3-028 \u2014 PASS",
+        "### D3-029 \u2014 PASS",
+        "### D3-030 \u2014 PASS",
+        "### D3-031 \u2014 PASS",
+        "### D3-032 \u2014 PASS",
+        "### D3-033 \u2014 PASS",
+        "### D3-034 \u2014 PASS",
+        "### D3-035 \u2014 PASS",
+        "### D3-036 \u2014 PASS",
+        "### D3-037 \u2014 PASS",
+        "### D3-038 \u2014 PASS",
+        "### D3-039 \u2014 PASS",
+        "### D3-040 \u2014 PASS",
+        "### D3-041 \u2014 PASS",
+        "### D3-042 \u2014 PASS",
+        "### D3-043 \u2014 PASS",
+        "### D3-044 \u2014 PASS",
+        "### D3-045 \u2014 PASS",
+        "### D3-046 \u2014 PASS",
+        "### D3-047 \u2014 PASS",
+        "### D3-048 \u2014 NOT APPLICABLE",
+        "### D3-049 \u2014 PASS",
+        "### D3-050 \u2014 PASS",
+        "### INT-A \u2014 PASS",
+        "### INT-B \u2014 PASS",
+        "### INT-C \u2014 PASS",
+        "### INT-D \u2014 PASS",
+        "### INT-E \u2014 PASS",
+        "### INT-F \u2014 PASS",
+        "### INT-G \u2014 PASS",
+        "### INT-H \u2014 PASS",
+        "### SH-01 \u2014 PASS",
+        "### SH-02 \u2014 PASS",
+        "### SH-03 \u2014 PASS",
+        "### SH-04 \u2014 PASS",
+        "### SH-05 \u2014 PASS",
+        "### SH-06 \u2014 PASS",
+        "### SH-07 \u2014 PASS",
+        "### SH-08 \u2014 PASS",
+        "### SH-09 \u2014 PASS",
+        "### SH-10 \u2014 NOT APPLICABLE",
+        "### SH-11 \u2014 NOT APPLICABLE",
+        "### SH-12 \u2014 UNVERIFIED"
+      ]
+    },
+    {
+      "path": "docs/DAY_1_2_3_SIMPLE_UI_VERIFICATION.md",
+      "lines": 384,
+      "sha256": "3293801c2de5c1008677e50bf988fe67dd05979d813f8d4f50a0e426b58310d3",
+      "headings": [
+        "# Simple Days 1\u20133 UI verification",
+        "## Start the app",
+        "## 1. Day 1 \u2014 Overview",
+        "## 2. Day 1 \u2014 Overview",
+        "## 3. Day 1 \u2014 Overview",
+        "## 4. Day 1 \u2014 Overview",
+        "## 5. Day 1 \u2014 Overview",
+        "## 6. Day 1 \u2014 Overview",
+        "## 7. Day 1 \u2014 Overview",
+        "## 8. Day 1 \u2014 Overview",
+        "## 9. Day 1 \u2014 Predict a Cell",
+        "## 10. Day 1 \u2014 Predict a Cell",
+        "## 11. Day 1 \u2014 Overview",
+        "## 12. Day 1 \u2014 Predict a Cell",
+        "## 13. Day 1 \u2014 Predict a Cell",
+        "## 14. Day 1 \u2014 Predict a Cell",
+        "## 15. Day 1 \u2014 Predict a Cell",
+        "## 16. Day 2 \u2014 Overview",
+        "## 17. Day 2 \u2014 Model Evaluation",
+        "## 18. Day 2 \u2014 Model Evaluation",
+        "## 19. Day 2 \u2014 Model Evaluation",
+        "## 20. Day 2 \u2014 Model Evaluation",
+        "## 21. Day 2 \u2014 Overview",
+        "## 22. Day 2 \u2014 Model Evaluation",
+        "## 23. Day 3 \u2014 Overview",
+        "## 24. Day 3 \u2014 Model Evaluation",
+        "## 25. Day 3 \u2014 Model Evaluation",
+        "## 26. Day 3 \u2014 How It Works",
+        "## 27. Day 3 \u2014 How It Works",
+        "## 28. Day 3 \u2014 Simulation",
+        "## 29. Day 3 \u2014 Simulation",
+        "## 30. Day 3 \u2014 Simulation",
+        "## 31. Integration \u2014 Overview \u2192 Model Evaluation",
+        "## 32. Integration \u2014 Overview \u2192 How It Works",
+        "## 33. Original functionality \u2014 all seven pages",
+        "## 34. Original functionality \u2014 Predict a Cell",
+        "## 35. Original functionality \u2014 Patrol Allocation / Simulation",
+        "## How to check that numbers are calculated, not typed into the UI"
+      ]
+    },
+    {
+      "path": "docs/FEATURE_IMPLEMENTATION_STATUS.md",
+      "lines": 40,
+      "sha256": "da2d09317b99b9ac689db31f4914e10e4c46e1ba47fdd618939147a9a26152aa",
+      "headings": [
+        "# Feature implementation status"
+      ]
+    },
+    {
+      "path": "docs/FUTURE_FORECASTING.md",
+      "lines": 19,
+      "sha256": "8d384d55bfadf3e33b2a4f5ac3b02e368864f08425b6173dd2011dff2cbc40a5",
+      "headings": [
+        "# Future crime volume forecasting",
+        "## Why the existing forecast ended in November",
+        "## New inference path",
+        "## Chronological evaluation"
+      ]
+    },
+    {
+      "path": "docs/PHASE_01_Data_Done.md",
+      "lines": 80,
+      "sha256": "942df7c49aacde18ecd94768ef2860aaf3674e7046df1a38f55c44db81cb737b",
+      "headings": [
+        "# Phase 1: Data Engineering (DONE, 25 Nov)",
+        "## Rebuild from an empty workspace",
+        "## Files",
+        "## Reference snapshot",
+        "## Time split (from `verify_data.py`)",
+        "## Setup checks before Phase 2",
+        "## Gate to enter Phase 2"
+      ]
+    },
+    {
+      "path": "docs/PHASE_02_Grid_Weekly_Panel.md",
+      "lines": 251,
+      "sha256": "19843b44e9332094bda54d40d25419aaccdcb8c8c2360c7c9d00092244bdc89c",
+      "headings": [
+        "# Phase 2: H3 Grid, Weekly Panel and Risk Labels",
+        "## Run the implemented phase",
+        "## What you build",
+        "### Documented tie rule (put this in the report)",
+        "## Step 1: Create `src/config.py`",
+        "## Step 2: Create `src/geo.py`",
+        "## Step 3: Create `src/grid.py`",
+        "## Step 4: Run it",
+        "## Step 5: Gate check, create `checks/check_phase2.py`",
+        "# label really is the next week's level of the same cell",
+        "## Be ready to explain (viva)",
+        "## Report text to save",
+        "## Common errors"
+      ]
+    },
+    {
+      "path": "docs/PHASE_03_Static_Features_OSM_ACS.md",
+      "lines": 247,
+      "sha256": "be6e928d8d4debfafd7563f42f8f9f78a459d3c916f01e5f3444faff94daeb3a",
+      "headings": [
+        "# Phase 3: Static Cell Features (OpenStreetMap + ACS + Community Areas)",
+        "## Run the implemented phase",
+        "## What you build",
+        "## Original design notes",
+        "### Step 1: Download the boundary and ACS tables",
+        "## Step 2: Create `src/static.py`",
+        "## Step 3: Run it",
+        "## Step 4: Gate check, create `checks/check_phase3.py`",
+        "## Be ready to explain (viva)",
+        "## Report text to save",
+        "## Common errors"
+      ]
+    },
+    {
+      "path": "docs/PHASE_04_KMeans_Clustering.md",
+      "lines": 161,
+      "sha256": "5c01cf424a8949bfe498587e540e5647179d9267b0103401d6fa00f616c24580",
+      "headings": [
+        "# Phase 4: Unsupervised Learning, K-Means Neighbourhood Clusters",
+        "## Run the implemented phase",
+        "## What you build",
+        "## Step 1: Create `src/cluster.py`",
+        "## Step 2: Run it and read the result",
+        "## Step 3: Gate check, create `checks/check_phase4.py`",
+        "# prediction-time consistency: re-assigning with the saved model gives the same ids",
+        "## Be ready to explain (viva)",
+        "## Report text to save",
+        "## Common errors"
+      ]
+    },
+    {
+      "path": "docs/PHASE_05_Feature_Table.md",
+      "lines": 192,
+      "sha256": "1295d05e54cc1800db08320ff7b57e39996e60c00ca0a775f5c50a958b38c080",
+      "headings": [
+        "# Phase 5: Feature Engineering and the Model Table",
+        "## Run the implemented phase",
+        "## The forecasting setup (learn this sentence for the viva)",
+        "## Features (all look backward only)",
+        "## Step 1: Create `src/features.py`",
+        "## Step 2: Run it",
+        "## Step 3: Gate check, create `checks/check_phase5.py`",
+        "# split order is strictly chronological",
+        "# no-future test on three val/test weeks",
+        "# the label really is next week's level",
+        "## Be ready to explain (viva)",
+        "## Report text to save",
+        "## Common errors"
+      ]
+    },
+    {
+      "path": "docs/PHASE_06_Train_Evaluate_Classifier.md",
+      "lines": 243,
+      "sha256": "7b3d8b5b3e4693e0053b48814bc5873037a2cbb6b592cb2f8ec19a97a11f400d",
+      "headings": [
+        "# Phase 6: Supervised Learning, Train and Evaluate the Risk Classifier",
+        "## Run the implemented phase",
+        "## Plan",
+        "## Step 1: Create `src/train.py`",
+        "## Step 2: Validation run (tune and choose)",
+        "## Step 3: Final run (test, once)",
+        "## Step 4: Gate check, create `checks/check_phase6.py`",
+        "## Be ready to explain (viva)",
+        "## Report text to save",
+        "## Common errors"
+      ]
+    },
+    {
+      "path": "docs/PHASE_07_Shared_Graph_Patrol_Allocation.md",
+      "lines": 326,
+      "sha256": "056c063d1a05fedf8c027774c31f8172f2981d027678210efe8dadf5f97dc5ed",
+      "headings": [
+        "# Phase 7: Shared City Graph and Patrol Allocation",
+        "## Run the implemented phase",
+        "## What you build",
+        "## Step 1: Create `src/city_graph.py`",
+        "## Step 2: Create `src/patrol.py`",
+        "## Step 3: Demo on one real test week, create `src/demo_week.py`",
+        "## Step 4: Gate check, create `checks/check_phase7.py`",
+        "# 1. levels and costs live in the one graph",
+        "# 2. changing a multiplier is visible immediately",
+        "# 3. greedy beats random placement and local search never makes it worse",
+        "# 4. boundaries",
+        "# 5. Dijkstra: zero cost at a patrol cell, higher multipliers never lower the cost",
+        "## Be ready to explain (viva)",
+        "## Report text to save",
+        "## Common errors"
+      ]
+    },
+    {
+      "path": "docs/PHASE_08_Simulation_and_Explainability.md",
+      "lines": 232,
+      "sha256": "2b778592ecb25e2fa188ca0837f16b272ce34d281f246ae74ef816ef9845fbe2",
+      "headings": [
+        "# Phase 8: Weekly Simulation, Event Log and Explainability (SHAP-style)",
+        "## Run the implemented phase",
+        "## What you build",
+        "## Step 1: Create `src/simulate.py`",
+        "## Step 2: Create `src/explain.py`",
+        "## Step 3: Gate check, create `checks/check_phase8.py`",
+        "# 1. simulation on 3 test weeks plus the live-forecast week (no labels yet)",
+        "# 2. the plan is stored in the shared graph, and a changed multiplier is seen at once",
+        "# 3. explanations add up to the raw model score (TreeSHAP property)",
+        "# 4. same input, same output",
+        "## Be ready to explain (viva)",
+        "## Report text to save",
+        "## Common errors"
+      ]
+    },
+    {
+      "path": "docs/PHASE_09_Streamlit_App_and_Deployment.md",
+      "lines": 474,
+      "sha256": "7141df7fc83399fc5ebd86ac404d7ed08cc7249675f047711dc30279f7da5834",
+      "headings": [
+        "# Phase 9: Streamlit Application and Deployment",
+        "## Run the implemented phase",
+        "## UI redesign (glass design system)",
+        "## What the app must do (from the statement)",
+        "## Step 1: Small data for the app, create `src/make_app_data.py`",
+        "## Step 2: Input validation, create `src/validation.py`",
+        "## Step 3: The app, create `app.py` in the project root",
+        "# ---------------- sidebar ----------------",
+        "# ---------------- pages ----------------",
+        "## Step 4: Run it locally",
+        "## Step 5: Requirements and deployment",
+        "## Gate check for Phase 9",
+        "## Be ready to explain (viva)",
+        "## Common errors"
+      ]
+    },
+    {
+      "path": "docs/PHASE_10_Testing_Report_Viva.md",
+      "lines": 289,
+      "sha256": "ac774a7ce9ff9be989e168323a8018acfc53c8a1e569e4579c491f928b1508e1",
+      "headings": [
+        "# Phase 10: Testing, Evidence, Report, Slides and Viva Preparation",
+        "## Local implementation and evidence",
+        "## Part A: Automated tests (4 Dec)",
+        "### `tests/test_validation.py`",
+        "### `tests/test_graph_patrol.py`",
+        "### `tests/test_model.py`",
+        "## Part B: Manual testing in the app (screenshots)",
+        "## Part C: Report outline (5 Dec), one section per rubric row",
+        "## Part D: Viva preparation (every member must pass)",
+        "## Part E: Live-modification drills (practise each; time yourself)",
+        "## Part F: Final checklist (6 Dec)",
+        "## Common problems"
+      ]
+    },
+    {
+      "path": "docs/PHASE_1_FINAL_VERIFICATION.md",
+      "lines": 120,
+      "sha256": "9d856795a1413a586bdb358ac477f15f0dc67643c44a1e10d9d70f6556927846",
+      "headings": [
+        "# CityMind Phase 1 \u2014 Final Verification",
+        "## Overall finding",
+        "## Requirement audit",
+        "## Actual data and model",
+        "## Held-out results",
+        "## Executed checks",
+        "## Remaining work / blockers",
+        "## Commands",
+        "## Phase 1 gate"
+      ]
+    },
+    {
+      "path": "docs/PHASE_1_IMPLEMENTATION_REPORT.md",
+      "lines": 198,
+      "sha256": "3fa307a7ccd9247dc8ac180682a24d1db704228967c49456b2119969c0156f99",
+      "headings": [
+        "# Phase 1 \u2014 Advanced Forecasting Implementation Report",
+        "## 1. Result",
+        "## 2. Requirement-by-requirement audit",
+        "## 3. Actual dataset and freshness",
+        "## 4. Trained model and leakage checks",
+        "## 5. Chronological test results",
+        "## 6. Dynamic window and supported examples",
+        "## 7. UI and synchronization corrections",
+        "## 8. Tests and validation actually run",
+        "## 9. Limitations and unresolved Phase 1 requirements",
+        "## 10. Commands",
+        "# Refresh the latest complete eligible weeks from the Chicago portal",
+        "# Validate a live sync without publishing",
+        "# Use the local fixed-grid panel and mark it offline",
+        "# Train, chronologically evaluate, and save the weekly model",
+        "# Generate the eighth-week forecast from the active latest data origin",
+        "# Run all project tests and launch the app",
+        "## 11. Acceptance checklist"
+      ]
+    },
+    {
+      "path": "docs/PHASE_1_SIMPLE_UI_CHECKLIST.md",
+      "lines": 135,
+      "sha256": "8522cdbce471208875863325e9e5e145d8a5b754c5ceb7fa979015186b0800bf",
+      "headings": [
+        "# Phase 1 \u2014 Simple UI Check List",
+        "## Before you start",
+        "## Check the data card",
+        "## Check a future weekly forecast",
+        "## Check the supported dates",
+        "## Check the four forecast filters",
+        "## Check the older model's performance warning",
+        "## Check two dates in the same week",
+        "## Check the model comparison",
+        "## Check Refresh Dataset",
+        "## Important limits"
+      ]
+    },
+    {
+      "path": "docs/PHASE_2_IMPLEMENTATION_REPORT.md",
+      "lines": 26,
+      "sha256": "0879e66a11f8bf4ac79e11b9d71bc1f030a542c649a6479b45e922b3f0392e2b",
+      "headings": [
+        "# Phase 2 implementation status",
+        "## First implemented Phase 2 feature",
+        "## Pending Day 2 requirements"
+      ]
+    },
+    {
+      "path": "docs/PHASE_3_IMPLEMENTATION_REPORT.md",
+      "lines": 173,
+      "sha256": "c772d478daa0be25e416d5e4831f9e9eec4c60332635e3c2db2e6729740bd820",
+      "headings": [
+        "# Phase 3 \u2014 Day 3 implementation report",
+        "## Audit and preservation",
+        "## Requirements and status",
+        "## Contextual data and availability",
+        "## Actual ablation results",
+        "## NLP training and measured results",
+        "## CSP specification and actual example",
+        "## UI additions and graceful states",
+        "## Files and reused components",
+        "## Executed checks",
+        "## Commands (from ai/)",
+        "## Acceptance and Phase 4 dependencies"
+      ]
+    },
+    {
+      "path": "docs/PHASE_3_SIMPLE_UI_CHECKLIST.md",
+      "lines": 193,
+      "sha256": "12796718f4e5cd2515e0dfafc130acc1e05cdeaf416f83baa64cc8bc018e15ac",
+      "headings": [
+        "# Phase 3 \u2014 simple manual UI checklist",
+        "## 1. Find the contextual data",
+        "## 2. Check the selected week's calendar",
+        "## 3. Check weather honestly",
+        "## 4. Compare the experimental models",
+        "## 5. Ask about model accuracy",
+        "## 6. Ask for an actual forecast",
+        "## 7. Ask about freshness",
+        "## 8. Ask about anomalies and unsupported topics",
+        "## 9. Inspect the NLP evaluation",
+        "## 10. Run a feasible fictional resource example",
+        "## 11. Check an impossible request",
+        "## 12. Change priorities and check the baseline",
+        "## 13. Check the original application"
+      ]
+    },
+    {
+      "path": "docs/README_Phases.md",
+      "lines": 62,
+      "sha256": "a4ce32f28a9afb36e82e38ccedeced559865a324ce9fc6462655aaf4b373a708",
+      "headings": [
+        "# Safe Sector: Phase Guide (start here)",
+        "## Dependency chain",
+        "## Final folder structure",
+        "## Rules for working through the phases",
+        "## Status of the original examples"
+      ]
+    }
+  ],
+  "osm_binary": {
+    "path": "data/raw/chicago.osm.pbf",
+    "bytes": 103404599,
+    "record_count": 13452901,
+    "note": "Counted actual PBF with osmium4.3.2; raw extract excluded from offline submission, derived features included.",
+    "element_counts": {
+      "nodes": 11336099,
+      "ways": 2098967,
+      "relations": 17835
+    }
+  },
+  "runtime_dependencies": {
+    "reportlab": "5.1.3",
+    "pypdf": "7.2.0 (development)",
+    "playwright": "1.65.3 (development)",
+    "geopandas": "1.2.0",
+    "osmium": "4.3.2",
+    "matplotlib": "3.11.2"
+  }
+}

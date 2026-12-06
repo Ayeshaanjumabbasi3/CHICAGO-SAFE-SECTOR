@@ -1,0 +1,2 @@
+﻿report_id,report_dataset_snapshot_id,origin,target_week,target_end,horizon,estimate,lower,upper,seasonal_naive,last_value_baseline,model_version,forecast_status,issued_at_utc,selected_date,nominal_interval_level,dataset_snapshot_id
+bfb6e504dddc45cdba191c262fd4b9e5,c7db6ea9bebf4847,2026-11-09,2026-12-07,2026-12-13,4,1267.2826510192397,1052.5698723522974,1481.995429686182,1224.0,1269.0,de1347cc73bbdc9d,future,2026-12-04T12:10:24.085046+00:00,2026-12-07,0.9,c7db6ea9bebf4847

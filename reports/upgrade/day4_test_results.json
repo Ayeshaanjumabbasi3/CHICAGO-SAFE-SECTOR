@@ -1,0 +1,11 @@
+{
+  "collected": 175,
+  "passed": 175,
+  "failed": 0,
+  "skipped": 0,
+  "skip_reasons": [],
+  "warnings": 32,
+  "seconds": 153.38,
+  "command": ".venv/bin/python -m pytest -q",
+  "original_phase_checks_passed": 8
+}

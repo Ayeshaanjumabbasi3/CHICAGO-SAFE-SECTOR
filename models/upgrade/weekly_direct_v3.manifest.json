@@ -1,0 +1,64 @@
+{
+  "feature_order": [
+    "origin_count",
+    "lag_1",
+    "lag_4",
+    "lag_12",
+    "mean_4",
+    "std_4",
+    "mean_12",
+    "std_12",
+    "trend_4_minus_12",
+    "horizon",
+    "target_week_sin",
+    "target_week_cos"
+  ],
+  "max_horizon": 8,
+  "residual_radii": {
+    "1": 219.36489665366503,
+    "2": 195.24684450721816,
+    "3": 210.8081799994111,
+    "4": 214.7127786669423,
+    "5": 204.24980204297958,
+    "6": 188.38476986684168,
+    "7": 221.67053418385194,
+    "8": 216.15139966982952
+  },
+  "params": {
+    "num_leaves": 7,
+    "learning_rate": 0.05,
+    "n_estimators": 300,
+    "min_child_samples": 15
+  },
+  "model_selection_train_cutoff": "2024-10-07",
+  "trained_through": "2025-10-13",
+  "training_method": "pooled_direct_multi_horizon_lightgbm",
+  "seed": 42,
+  "model_version": "de1347cc73bbdc9d",
+  "feature_contract": "weekly-origin-count-plus-preceding-lags-1-4-12-purged-origins-v3",
+  "target_definition": "citywide fixed-grid weekly incident count at origin+h",
+  "model_sha256": "93c9ee8929f779888810d6f551569453aff04ef7e00876c396aece545a09df2c",
+  "created_at_utc": "2026-12-04T03:51:04.396088+00:00",
+  "dataset": "data/upgrade/weekly_counts.parquet",
+  "dataset_sha256": "2f95faa238a2d640b86c70c36f6b5e67ec99cdb75e98d375f05275e388e7ef46",
+  "series_start": "2018-01-01",
+  "data_cutoff_week": "2026-11-09",
+  "train_weeks": 342,
+  "validation_weeks": 52,
+  "test_weeks": 52,
+  "purged_cross_split_targets": true,
+  "split_target_ranges": {
+    "train": {
+      "start": "2018-03-26",
+      "end": "2024-10-07"
+    },
+    "val": {
+      "start": "2024-10-21",
+      "end": "2025-10-13"
+    },
+    "test": {
+      "start": "2025-10-27",
+      "end": "2026-10-19"
+    }
+  }
+}

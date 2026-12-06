@@ -1,0 +1,11 @@
+{
+  "forecast_warm_seconds": 0.017212430997460615,
+  "nlp_load_and_inference_seconds": 0.04533975500089582,
+  "csp_seconds": 0.09793502699903911,
+  "report_capture_seconds": 4.414046928999596,
+  "pdf_render_seconds": 2.8878495740027574,
+  "apptest_cold_start_seconds": 13.664853144000517,
+  "app_exceptions": 0,
+  "training_runtime": "Unavailable in trustworthy timing logs; valid models were not retrained just to measure time.",
+  "method": "Single wall-clock observations on current machine with other audit processes active; not a throughput benchmark."
+}

@@ -1,0 +1,792 @@
+{
+  "model_version": "e90ac58cee-T1.050",
+  "temperature": 1.05,
+  "raw": {
+    "n": 42484,
+    "brier": 0.4417948175726914,
+    "log_loss": 0.7399902406157355,
+    "ece": 0.006035222159623445,
+    "accuracy": 0.652834008097166,
+    "reliability": [
+      {
+        "bin_lower": 0.0,
+        "bin_upper": 0.1,
+        "n": 0,
+        "accuracy": null,
+        "confidence": null
+      },
+      {
+        "bin_lower": 0.1,
+        "bin_upper": 0.2,
+        "n": 0,
+        "accuracy": null,
+        "confidence": null
+      },
+      {
+        "bin_lower": 0.2,
+        "bin_upper": 0.3,
+        "n": 0,
+        "accuracy": null,
+        "confidence": null
+      },
+      {
+        "bin_lower": 0.3,
+        "bin_upper": 0.4,
+        "n": 1765,
+        "accuracy": 0.37620396600566575,
+        "confidence": 0.37546184177128566
+      },
+      {
+        "bin_lower": 0.4,
+        "bin_upper": 0.5,
+        "n": 8587,
+        "accuracy": 0.457552113660184,
+        "confidence": 0.4599845232560365
+      },
+      {
+        "bin_lower": 0.5,
+        "bin_upper": 0.6,
+        "n": 10275,
+        "accuracy": 0.5257420924574209,
+        "confidence": 0.5417657212366765
+      },
+      {
+        "bin_lower": 0.6,
+        "bin_upper": 0.7,
+        "n": 5262,
+        "accuracy": 0.6514633219308248,
+        "confidence": 0.6486465819868831
+      },
+      {
+        "bin_lower": 0.7,
+        "bin_upper": 0.8,
+        "n": 4564,
+        "accuracy": 0.7440841367221736,
+        "confidence": 0.7486483968044331
+      },
+      {
+        "bin_lower": 0.8,
+        "bin_upper": 0.9,
+        "n": 4983,
+        "accuracy": 0.847682119205298,
+        "confidence": 0.8524790808915501
+      },
+      {
+        "bin_lower": 0.9,
+        "bin_upper": 1.0,
+        "n": 7048,
+        "accuracy": 0.9494892167990919,
+        "confidence": 0.9480697483873047
+      }
+    ]
+  },
+  "calibrated": {
+    "n": 42484,
+    "brier": 0.44179766140448173,
+    "log_loss": 0.7400630792899716,
+    "ece": 0.008109292278410628,
+    "accuracy": 0.652834008097166,
+    "reliability": [
+      {
+        "bin_lower": 0.0,
+        "bin_upper": 0.1,
+        "n": 0,
+        "accuracy": null,
+        "confidence": null
+      },
+      {
+        "bin_lower": 0.1,
+        "bin_upper": 0.2,
+        "n": 0,
+        "accuracy": null,
+        "confidence": null
+      },
+      {
+        "bin_lower": 0.2,
+        "bin_upper": 0.3,
+        "n": 0,
+        "accuracy": null,
+        "confidence": null
+      },
+      {
+        "bin_lower": 0.3,
+        "bin_upper": 0.4,
+        "n": 1894,
+        "accuracy": 0.37328405491024286,
+        "confidence": 0.3752008301587864
+      },
+      {
+        "bin_lower": 0.4,
+        "bin_upper": 0.5,
+        "n": 9351,
+        "accuracy": 0.46358678216233556,
+        "confidence": 0.4597026507572361
+      },
+      {
+        "bin_lower": 0.5,
+        "bin_upper": 0.6,
+        "n": 9995,
+        "accuracy": 0.5317658829414708,
+        "confidence": 0.5403285663128796
+      },
+      {
+        "bin_lower": 0.6,
+        "bin_upper": 0.7,
+        "n": 5270,
+        "accuracy": 0.6609108159392789,
+        "confidence": 0.648752720085261
+      },
+      {
+        "bin_lower": 0.7,
+        "bin_upper": 0.8,
+        "n": 4533,
+        "accuracy": 0.7610853739245532,
+        "confidence": 0.748536925720838
+      },
+      {
+        "bin_lower": 0.8,
+        "bin_upper": 0.9,
+        "n": 5032,
+        "accuracy": 0.8598966613672496,
+        "confidence": 0.8522572609058371
+      },
+      {
+        "bin_lower": 0.9,
+        "bin_upper": 1.0,
+        "n": 6409,
+        "accuracy": 0.9545951006397254,
+        "confidence": 0.9452982487456709
+      }
+    ]
+  },
+  "validation_grid": [
+    {
+      "temperature": 0.25,
+      "log_loss": 1.3215150562152926
+    },
+    {
+      "temperature": 0.275,
+      "log_loss": 1.2320119155771023
+    },
+    {
+      "temperature": 0.3,
+      "log_loss": 1.159205594779034
+    },
+    {
+      "temperature": 0.325,
+      "log_loss": 1.0991692506231798
+    },
+    {
+      "temperature": 0.35,
+      "log_loss": 1.0491050075021284
+    },
+    {
+      "temperature": 0.375,
+      "log_loss": 1.0069665773768857
+    },
+    {
+      "temperature": 0.4,
+      "log_loss": 0.9712235447248485
+    },
+    {
+      "temperature": 0.42500000000000004,
+      "log_loss": 0.940708972014246
+    },
+    {
+      "temperature": 0.45,
+      "log_loss": 0.914517910345964
+    },
+    {
+      "temperature": 0.475,
+      "log_loss": 0.8919380479449491
+    },
+    {
+      "temperature": 0.5,
+      "log_loss": 0.8724012363098282
+    },
+    {
+      "temperature": 0.525,
+      "log_loss": 0.855448924068624
+    },
+    {
+      "temperature": 0.55,
+      "log_loss": 0.8407070640090948
+    },
+    {
+      "temperature": 0.575,
+      "log_loss": 0.8278676021994479
+    },
+    {
+      "temperature": 0.6000000000000001,
+      "log_loss": 0.8166746228194457
+    },
+    {
+      "temperature": 0.625,
+      "log_loss": 0.806913839714749
+    },
+    {
+      "temperature": 0.65,
+      "log_loss": 0.798404529307408
+    },
+    {
+      "temperature": 0.675,
+      "log_loss": 0.7909932684937099
+    },
+    {
+      "temperature": 0.7,
+      "log_loss": 0.7845490236057847
+    },
+    {
+      "temperature": 0.7250000000000001,
+      "log_loss": 0.778959262249897
+    },
+    {
+      "temperature": 0.75,
+      "log_loss": 0.7741268477692578
+    },
+    {
+      "temperature": 0.775,
+      "log_loss": 0.7699675384135877
+    },
+    {
+      "temperature": 0.8,
+      "log_loss": 0.7664079580400024
+    },
+    {
+      "temperature": 0.8250000000000001,
+      "log_loss": 0.7633839376593438
+    },
+    {
+      "temperature": 0.8500000000000001,
+      "log_loss": 0.7608391509903955
+    },
+    {
+      "temperature": 0.875,
+      "log_loss": 0.7587239848673518
+    },
+    {
+      "temperature": 0.9,
+      "log_loss": 0.7569945985819864
+    },
+    {
+      "temperature": 0.925,
+      "log_loss": 0.755612136238018
+    },
+    {
+      "temperature": 0.9500000000000001,
+      "log_loss": 0.7545420638078846
+    },
+    {
+      "temperature": 0.9750000000000001,
+      "log_loss": 0.7537536084259142
+    },
+    {
+      "temperature": 1.0,
+      "log_loss": 0.753219281971563
+    },
+    {
+      "temperature": 1.025,
+      "log_loss": 0.7529144745169752
+    },
+    {
+      "temperature": 1.05,
+      "log_loss": 0.7528171059740977
+    },
+    {
+      "temperature": 1.0750000000000002,
+      "log_loss": 0.7529073264558245
+    },
+    {
+      "temperature": 1.1,
+      "log_loss": 0.753167257596331
+    },
+    {
+      "temperature": 1.125,
+      "log_loss": 0.753580768458258
+    },
+    {
+      "temperature": 1.15,
+      "log_loss": 0.7541332807649779
+    },
+    {
+      "temperature": 1.175,
+      "log_loss": 0.7548115990930545
+    },
+    {
+      "temperature": 1.2000000000000002,
+      "log_loss": 0.7556037623880435
+    },
+    {
+      "temperature": 1.225,
+      "log_loss": 0.7564989137606044
+    },
+    {
+      "temperature": 1.25,
+      "log_loss": 0.7574871860065588
+    },
+    {
+      "temperature": 1.2750000000000001,
+      "log_loss": 0.7585596006951142
+    },
+    {
+      "temperature": 1.3,
+      "log_loss": 0.7597079790006378
+    },
+    {
+      "temperature": 1.325,
+      "log_loss": 0.7609248627282532
+    },
+    {
+      "temperature": 1.35,
+      "log_loss": 0.7622034442126044
+    },
+    {
+      "temperature": 1.375,
+      "log_loss": 0.7635375039607407
+    },
+    {
+      "temperature": 1.4000000000000001,
+      "log_loss": 0.7649213550709237
+    },
+    {
+      "temperature": 1.425,
+      "log_loss": 0.7663497935946582
+    },
+    {
+      "temperature": 1.4500000000000002,
+      "log_loss": 0.767818054123763
+    },
+    {
+      "temperature": 1.475,
+      "log_loss": 0.7693217699813882
+    },
+    {
+      "temperature": 1.5,
+      "log_loss": 0.7708569374784631
+    },
+    {
+      "temperature": 1.5250000000000001,
+      "log_loss": 0.7724198837674857
+    },
+    {
+      "temperature": 1.55,
+      "log_loss": 0.7740072378858078
+    },
+    {
+      "temperature": 1.5750000000000002,
+      "log_loss": 0.7756159046322347
+    },
+    {
+      "temperature": 1.6,
+      "log_loss": 0.7772430409651947
+    },
+    {
+      "temperature": 1.625,
+      "log_loss": 0.7788860346490314
+    },
+    {
+      "temperature": 1.6500000000000001,
+      "log_loss": 0.7805424849080719
+    },
+    {
+      "temperature": 1.675,
+      "log_loss": 0.7822101848767998
+    },
+    {
+      "temperature": 1.7000000000000002,
+      "log_loss": 0.7838871056593474
+    },
+    {
+      "temperature": 1.725,
+      "log_loss": 0.7855713818331836
+    },
+    {
+      "temperature": 1.75,
+      "log_loss": 0.7872612982507531
+    },
+    {
+      "temperature": 1.7750000000000001,
+      "log_loss": 0.7889552780093195
+    },
+    {
+      "temperature": 1.8,
+      "log_loss": 0.7906518714737114
+    },
+    {
+      "temperature": 1.8250000000000002,
+      "log_loss": 0.7923497462493276
+    },
+    {
+      "temperature": 1.85,
+      "log_loss": 0.7940476780138979
+    },
+    {
+      "temperature": 1.875,
+      "log_loss": 0.7957445421262846
+    },
+    {
+      "temperature": 1.9000000000000001,
+      "log_loss": 0.7974393059392568
+    },
+    {
+      "temperature": 1.925,
+      "log_loss": 0.7991310217507925
+    },
+    {
+      "temperature": 1.9500000000000002,
+      "log_loss": 0.8008188203352246
+    },
+    {
+      "temperature": 1.975,
+      "log_loss": 0.8025019050015233
+    },
+    {
+      "temperature": 2.0,
+      "log_loss": 0.8041795461313233
+    },
+    {
+      "temperature": 2.0250000000000004,
+      "log_loss": 0.8058510761540157
+    },
+    {
+      "temperature": 2.05,
+      "log_loss": 0.8075158849204428
+    },
+    {
+      "temperature": 2.075,
+      "log_loss": 0.8091734154404598
+    },
+    {
+      "temperature": 2.1,
+      "log_loss": 0.8108231599529903
+    },
+    {
+      "temperature": 2.125,
+      "log_loss": 0.8124646563001788
+    },
+    {
+      "temperature": 2.1500000000000004,
+      "log_loss": 0.8140974845799264
+    },
+    {
+      "temperature": 2.175,
+      "log_loss": 0.8157212640534903
+    },
+    {
+      "temperature": 2.2,
+      "log_loss": 0.8173356502869842
+    },
+    {
+      "temperature": 2.225,
+      "log_loss": 0.818940332507544
+    },
+    {
+      "temperature": 2.25,
+      "log_loss": 0.8205350311566676
+    },
+    {
+      "temperature": 2.275,
+      "log_loss": 0.8221194956248051
+    },
+    {
+      "temperature": 2.3000000000000003,
+      "log_loss": 0.8236935021526808
+    },
+    {
+      "temperature": 2.325,
+      "log_loss": 0.825256851886111
+    },
+    {
+      "temperature": 2.35,
+      "log_loss": 0.826809369072231
+    },
+    {
+      "temperature": 2.375,
+      "log_loss": 0.8283508993860841
+    },
+    {
+      "temperature": 2.4,
+      "log_loss": 0.82988130837747
+    },
+    {
+      "temperature": 2.4250000000000003,
+      "log_loss": 0.8314004800288115
+    },
+    {
+      "temperature": 2.45,
+      "log_loss": 0.8329083154155593
+    },
+    {
+      "temperature": 2.475,
+      "log_loss": 0.8344047314613793
+    },
+    {
+      "temperature": 2.5,
+      "log_loss": 0.835889659780987
+    },
+    {
+      "temperature": 2.525,
+      "log_loss": 0.8373630456040921
+    },
+    {
+      "temperature": 2.5500000000000003,
+      "log_loss": 0.8388248467744379
+    },
+    {
+      "temperature": 2.575,
+      "log_loss": 0.8402750328184064
+    },
+    {
+      "temperature": 2.6,
+      "log_loss": 0.8417135840781033
+    },
+    {
+      "temperature": 2.625,
+      "log_loss": 0.8431404909042353
+    },
+    {
+      "temperature": 2.6500000000000004,
+      "log_loss": 0.844555752904464
+    },
+    {
+      "temperature": 2.6750000000000003,
+      "log_loss": 0.8459593782432558
+    },
+    {
+      "temperature": 2.7,
+      "log_loss": 0.847351382989554
+    },
+    {
+      "temperature": 2.725,
+      "log_loss": 0.8487317905088841
+    },
+    {
+      "temperature": 2.75,
+      "log_loss": 0.8501006308967599
+    },
+    {
+      "temperature": 2.7750000000000004,
+      "log_loss": 0.8514579404504924
+    },
+    {
+      "temperature": 2.8000000000000003,
+      "log_loss": 0.8528037611767304
+    },
+    {
+      "temperature": 2.825,
+      "log_loss": 0.8541381403322479
+    },
+    {
+      "temperature": 2.85,
+      "log_loss": 0.8554611299956902
+    },
+    {
+      "temperature": 2.875,
+      "log_loss": 0.8567727866681508
+    },
+    {
+      "temperature": 2.9000000000000004,
+      "log_loss": 0.8580731709006102
+    },
+    {
+      "temperature": 2.9250000000000003,
+      "log_loss": 0.8593623469464118
+    },
+    {
+      "temperature": 2.95,
+      "log_loss": 0.8606403824370786
+    },
+    {
+      "temperature": 2.975,
+      "log_loss": 0.8619073480798991
+    },
+    {
+      "temperature": 3.0,
+      "log_loss": 0.863163317375823
+    },
+    {
+      "temperature": 3.0250000000000004,
+      "log_loss": 0.864408366356307
+    },
+    {
+      "temperature": 3.0500000000000003,
+      "log_loss": 0.8656425733378545
+    },
+    {
+      "temperature": 3.075,
+      "log_loss": 0.8668660186930701
+    },
+    {
+      "temperature": 3.1,
+      "log_loss": 0.8680787846371448
+    },
+    {
+      "temperature": 3.125,
+      "log_loss": 0.8692809550287517
+    },
+    {
+      "temperature": 3.1500000000000004,
+      "log_loss": 0.8704726151844091
+    },
+    {
+      "temperature": 3.1750000000000003,
+      "log_loss": 0.8716538517054313
+    },
+    {
+      "temperature": 3.2,
+      "log_loss": 0.8728247523166455
+    },
+    {
+      "temperature": 3.225,
+      "log_loss": 0.8739854057161098
+    },
+    {
+      "temperature": 3.25,
+      "log_loss": 0.8751359014351231
+    },
+    {
+      "temperature": 3.2750000000000004,
+      "log_loss": 0.8762763297078566
+    },
+    {
+      "temperature": 3.3000000000000003,
+      "log_loss": 0.8774067813499911
+    },
+    {
+      "temperature": 3.325,
+      "log_loss": 0.8785273476457777
+    },
+    {
+      "temperature": 3.35,
+      "log_loss": 0.8796381202429855
+    },
+    {
+      "temperature": 3.375,
+      "log_loss": 0.8807391910552249
+    },
+    {
+      "temperature": 3.4000000000000004,
+      "log_loss": 0.8818306521711821
+    },
+    {
+      "temperature": 3.4250000000000003,
+      "log_loss": 0.8829125957703166
+    },
+    {
+      "temperature": 3.45,
+      "log_loss": 0.883985114044616
+    },
+    {
+      "temperature": 3.475,
+      "log_loss": 0.88504829912602
+    },
+    {
+      "temperature": 3.5,
+      "log_loss": 0.8861022430191497
+    },
+    {
+      "temperature": 3.5250000000000004,
+      "log_loss": 0.887147037539013
+    },
+    {
+      "temperature": 3.5500000000000003,
+      "log_loss": 0.8881827742533622
+    },
+    {
+      "temperature": 3.575,
+      "log_loss": 0.8892095444294135
+    },
+    {
+      "temperature": 3.6,
+      "log_loss": 0.8902274389846504
+    },
+    {
+      "temperature": 3.625,
+      "log_loss": 0.8912365484414525
+    },
+    {
+      "temperature": 3.6500000000000004,
+      "log_loss": 0.8922369628853052
+    },
+    {
+      "temperature": 3.6750000000000003,
+      "log_loss": 0.8932287719263651
+    },
+    {
+      "temperature": 3.7,
+      "log_loss": 0.8942120646641678
+    },
+    {
+      "temperature": 3.725,
+      "log_loss": 0.8951869296552781
+    },
+    {
+      "temperature": 3.75,
+      "log_loss": 0.8961534548836946
+    },
+    {
+      "temperature": 3.7750000000000004,
+      "log_loss": 0.8971117277338346
+    },
+    {
+      "temperature": 3.8000000000000003,
+      "log_loss": 0.898061834965935
+    },
+    {
+      "temperature": 3.825,
+      "log_loss": 0.8990038626937124
+    },
+    {
+      "temperature": 3.85,
+      "log_loss": 0.8999378963641413
+    },
+    {
+      "temperature": 3.875,
+      "log_loss": 0.900864020739212
+    },
+    {
+      "temperature": 3.9000000000000004,
+      "log_loss": 0.9017823198795397
+    },
+    {
+      "temperature": 3.9250000000000003,
+      "log_loss": 0.9026928771297098
+    },
+    {
+      "temperature": 3.95,
+      "log_loss": 0.9035957751052422
+    },
+    {
+      "temperature": 3.975,
+      "log_loss": 0.9044910956810714
+    },
+    {
+      "temperature": 4.0,
+      "log_loss": 0.9053789199814442
+    }
+  ],
+  "test_start": "2025-10-27",
+  "test_end": "2026-10-19",
+  "classes": [
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "classifier_sha256": "9654362b6bc44cc94595c1c8d37b021dbbdea86b3e020dcf126e7641294d80cf",
+  "feature_order": [
+    "p_low",
+    "p_med",
+    "p_high"
+  ],
+  "model_sha256": "48ea896333edddbcbbdf2e3794d2859f740e4ce80c0ca76881f7433c86d6d8ca",
+  "created_at_utc": "2026-12-04T03:58:18.132377+00:00",
+  "calibration_start": "2025-10-20",
+  "calibration_end": "2025-10-20",
+  "calibration_n": 817,
+  "calibration_weeks": 1,
+  "validation_predictions_sha256": "23d888e9c9ea6e18f6378832e5164af55bbfc7d93b85ab6effeb3a9d929e71b9",
+  "test_predictions_sha256": "aa8c16ff9274b1efc2c693da7a344388d9f2661059fb4eaca95a451b39512660",
+  "calibration_predictions_sha256": "e90ac58ceed87aafbcc44957b8440f46997ecfc765ce63aab3211129b0c2bddb",
+  "calibration_source": "reserved gap origins after validation and before test",
+  "caveat": "Classifier selection used the original full validation period. To avoid reusing it, temperature fits only the previously excluded post-validation/pre-test gap week. This is 817 spatially correlated cells from one week, so effective sample size and temporal representativeness are limited. No test labels select temperature; research only."
+}

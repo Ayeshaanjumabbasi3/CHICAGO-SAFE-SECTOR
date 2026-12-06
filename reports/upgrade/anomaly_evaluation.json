@@ -1,0 +1,53 @@
+{
+  "model_version": "2f95faa238a2-if150-v1",
+  "model_sha256": "25f00abada049b0523dd5c9d0e0ab76634458afcd859e30f043d6bbe1242e6cc",
+  "feature_order": [
+    "count",
+    "expected",
+    "residual",
+    "mad",
+    "change"
+  ],
+  "contract": "prior12-median-mad-count-v1",
+  "dataset_sha256": "2f95faa238a2d640b86c70c36f6b5e67ec99cdb75e98d375f05275e388e7ef46",
+  "created_at_utc": "2026-12-03T15:06:35.613701+00:00",
+  "train_end": "2024-10-07",
+  "validation_start": "2024-10-21",
+  "validation_end": "2025-10-13",
+  "threshold": 0.5478865276772883,
+  "contamination_assumption": 0.03,
+  "review_capacity_assumption": 0.03,
+  "seed": 42,
+  "n_estimators": 150,
+  "train_n": 342,
+  "validation_n": 52,
+  "test_n": 52,
+  "test_alert_rate": 0.0,
+  "test_robust_z_alert_rate": 0.038461538461538464,
+  "test_baseline_agreement": 0.9615384615384616,
+  "threshold_sensitivity": [
+    {
+      "assumed_review_rate": 0.01,
+      "threshold": 0.5541575024702715,
+      "validation_alert_rate": 0.0,
+      "test_alert_rate": 0.0
+    },
+    {
+      "assumed_review_rate": 0.03,
+      "threshold": 0.5478865276772883,
+      "validation_alert_rate": 0.019230769230769232,
+      "test_alert_rate": 0.0
+    },
+    {
+      "assumed_review_rate": 0.05,
+      "threshold": 0.5409348995213161,
+      "validation_alert_rate": 0.038461538461538464,
+      "test_alert_rate": 0.057692307692307696
+    }
+  ],
+  "synthetic_spike_alert_rate": 1.0,
+  "synthetic_zero_count_alert_rate": 1.0,
+  "observed_zero_weeks": 0,
+  "known_labeled_outages": null,
+  "limitations": "No ground-truth anomaly labels or labeled outages. Alert rates and robust-z agreement are not accuracy. Synthetic stress tests are separate from real observations. Prior-median band is descriptive, not a forecast interval. No causal or enforcement conclusions."
+}

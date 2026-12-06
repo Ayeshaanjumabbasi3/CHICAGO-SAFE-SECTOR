@@ -1,0 +1,13 @@
+Weekly classifier sensitivity to geographic snapshots
+Reproduce from the project root: python checks/check_snapshot_sensitivity.py
+Comparison predictors (11): cnt_1w, cnt_prev, sum_4w, sum_12w, trend, level_1w, nbr_cnt_1w, nbr_sum_4w, city_cnt_1w, woy_sin, woy_cos
+Train: 279,414 rows. Test: 42,484 rows across 52 weeks.
+train to validation: latest target week 2024-10-14, first following origin 2024-10-21.
+validation to test: latest target week 2025-10-20, first following origin 2025-10-27.
+Phase 5 cutoff replay passed: zero mismatches across all cells at the first train, validation, test and unlabeled origins and the last test origin.
+Fixed original validation settings: 63 leaves, learning rate 0.06, 229 rounds.
+Held-out evaluation                         Macro-F1  Accuracy
+Last-week baseline                         0.5619    57.50%
+Original classifier (24 inputs)            0.6311    65.28%
+Incident history and calendar only         0.6247    64.80%
+The comparison excludes ACS, OSM and their derived clusters. It uses the same training-selected cells, geographic boundaries and retrospective incident panel. Historical reporting revisions and the original model's snapshot timing remain limitations.

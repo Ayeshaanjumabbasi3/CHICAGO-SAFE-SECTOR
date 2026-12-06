@@ -1,0 +1,45 @@
+{
+  "results": [
+    {
+      "mode": "Custom 14 days",
+      "n": 26,
+      "mae": 417.8914699362025,
+      "rmse": 448.81322743899375,
+      "wape": 0.14283694924660187,
+      "coverage": 0.07692307692307693,
+      "baseline_mae": 331.8076923076923,
+      "mean_interval_width": 311.1870862558535
+    },
+    {
+      "mode": "Custom 30 days",
+      "n": 12,
+      "mae": 895.7883580012694,
+      "rmse": 937.0402268433477,
+      "wape": 0.14271152630690803,
+      "coverage": 0.0,
+      "baseline_mae": 683.9166666666666,
+      "mean_interval_width": 455.53125026659296
+    },
+    {
+      "mode": "Custom 7 days",
+      "n": 52,
+      "mae": 213.7881481847655,
+      "rmse": 233.25123596978642,
+      "wape": 0.14614726104102707,
+      "coverage": 0.15384615384615385,
+      "baseline_mae": 177.71153846153845,
+      "mean_interval_width": 220.0424989091971
+    },
+    {
+      "mode": "Monthly",
+      "n": 11,
+      "mae": 934.4506171849316,
+      "rmse": 980.1937479781718,
+      "wape": 0.14431467145472507,
+      "coverage": 0.0,
+      "baseline_mae": 697.7272727272727,
+      "mean_interval_width": 460.3230380796704
+    }
+  ],
+  "limitation": "One historical forecast origin; nested period groups are dependent. Aggregate bands use heuristic square-root scaling; no guaranteed joint coverage."
+}

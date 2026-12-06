@@ -1,0 +1,33 @@
+{
+  "prepared_at_utc": "2026-12-03T14:32:55.076289+00:00",
+  "calendar": {
+    "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+    "status": "available",
+    "rules": "Observed US federal holidays; Juneteenth from 2021. Season 1 winter, 2 spring, 3 summer, 4 autumn.",
+    "start": "2018-01-01",
+    "end": "2027-01-04",
+    "missing_percent": 0.0
+  },
+  "weather": {
+    "source": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/USW00094846.csv.gz",
+    "station": "USW00094846",
+    "location": "Chicago O'Hare International Airport",
+    "status": "unavailable",
+    "reason": "No local NOAA observations supplied. Import a verified NOAA file to enable descriptive weather trends; no weather values substituted.",
+    "units": "temperature Celsius; precipitation mm",
+    "downloaded_at": null,
+    "availability": "Actual download timestamp unless independently archived release timestamps are supplied. No historical release dates inferred."
+  },
+  "optional": [
+    {
+      "source": "https://data.cityofchicago.org/Service-Requests/311-Service-Requests/v6vf-nfxy",
+      "status": "not integrated",
+      "reason": "311 contains service/location records; schema, license and historical completeness require review before aggregate use."
+    },
+    {
+      "source": "https://www.chipublicsafety.org/",
+      "status": "not integrated",
+      "reason": "No validated machine-readable historical program exposure dataset; no individual or demographic fields imported."
+    }
+  ]
+}

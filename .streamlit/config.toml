@@ -1,0 +1,71 @@
+[server]
+# Serves ai/static/ (bundled fonts) at app/static/... so the demo works offline.
+enableStaticServing = true
+
+[theme]
+base = "dark"
+primaryColor = "#FFDB91"
+backgroundColor = "#101624"
+secondaryBackgroundColor = "#192334"
+textColor = "#FFF5DD"
+linkColor = "#FFDB91"
+borderColor = "#41506A"
+showWidgetBorder = true
+baseRadius = "14px"
+buttonRadius = "6px"
+font = "Inter, system-ui, 'Segoe UI', sans-serif"
+headingFont = "Sora, Inter, sans-serif"
+headingFontWeights = [700, 650, 600, 600, 600, 600]
+codeFont = "'JetBrains Mono', Consolas, monospace"
+chartCategoricalColors = ["#FFDB91", "#82A6DC", "#E9BA6A", "#51C78E", "#EE7388", "#B8C5D8"]
+showSidebarBorder = false
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/fonts/inter-400.woff2"
+weight = 400
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/fonts/inter-500.woff2"
+weight = 500
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/fonts/inter-600.woff2"
+weight = 600
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/fonts/inter-700.woff2"
+weight = 700
+
+[[theme.fontFaces]]
+family = "Sora"
+url = "app/static/fonts/sora-600.woff2"
+weight = 600
+
+[[theme.fontFaces]]
+family = "Sora"
+url = "app/static/fonts/sora-700.woff2"
+weight = 700
+
+[[theme.fontFaces]]
+family = "JetBrains Mono"
+url = "app/static/fonts/jetbrains-mono-400.woff2"
+weight = 400
+
+[[theme.fontFaces]]
+family = "JetBrains Mono"
+url = "app/static/fonts/jetbrains-mono-600.woff2"
+weight = 600
+
+[theme.sidebar]
+backgroundColor = "#101827"
+secondaryBackgroundColor = "#111C30"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

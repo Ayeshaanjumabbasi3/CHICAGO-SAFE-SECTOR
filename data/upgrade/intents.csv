@@ -1,0 +1,141 @@
+text,intent,family,split,provenance
+How accurate is the model?,model_metrics,model_metrics_0,train,original synthetic language; not crime observations
+Show the classifier accuracy score,model_metrics,model_metrics_0,train,original synthetic language; not crime observations
+What is the MAE for week five?,model_metrics,model_metrics_1,test,original synthetic language; not crime observations
+Give me horizon five forecast error,model_metrics,model_metrics_1,test,original synthetic language; not crime observations
+Show model precision and recall,model_metrics,model_metrics_2,train,original synthetic language; not crime observations
+What are the classifier precision and recall results?,model_metrics,model_metrics_2,train,original synthetic language; not crime observations
+How does forecast error compare with a baseline?,model_metrics,model_metrics_3,train,original synthetic language; not crime observations
+Did the model beat seasonal naive performance?,model_metrics,model_metrics_3,train,original synthetic language; not crime observations
+What is the model F1 score?,model_metrics,model_metrics_4,validation,original synthetic language; not crime observations
+Show macro F1 on the held out test,model_metrics,model_metrics_4,validation,original synthetic language; not crime observations
+How large is the root mean squared forecast error?,model_metrics,model_metrics_5,train,original synthetic language; not crime observations
+Report regression RMSE by horizon,model_metrics,model_metrics_5,train,original synthetic language; not crime observations
+What was the NLP classifier test performance?,model_metrics,model_metrics_6,train,original synthetic language; not crime observations
+Show the intent model evaluation metrics,model_metrics,model_metrics_6,train,original synthetic language; not crime observations
+What fraction of observations fell in the forecast intervals?,model_metrics,model_metrics_7,train,original synthetic language; not crime observations
+Show test interval coverage metrics,model_metrics,model_metrics_7,train,original synthetic language; not crime observations
+How accurate is the forecasting model?,model_metrics,model_metrics_8,test,original synthetic language; not crime observations
+Tell me the measured forecasting performance,model_metrics,model_metrics_8,test,original synthetic language; not crime observations
+Show WAPE for all forecast horizons,model_metrics,model_metrics_9,validation,original synthetic language; not crime observations
+What is the weighted absolute percentage error?,model_metrics,model_metrics_9,validation,original synthetic language; not crime observations
+What is the forecast for next week?,forecast_summary,forecast_summary_0,test,original synthetic language; not crime observations
+Predict aggregate incidents next week,forecast_summary,forecast_summary_0,test,original synthetic language; not crime observations
+What about next month?,forecast_summary,forecast_summary_1,test,original synthetic language; not crime observations
+Show the forecast for the coming month,forecast_summary,forecast_summary_1,test,original synthetic language; not crime observations
+Forecast for tomorrow please,forecast_summary,forecast_summary_2,train,original synthetic language; not crime observations
+What incident volume is expected tomorrow?,forecast_summary,forecast_summary_2,train,original synthetic language; not crime observations
+Predict the week of 2027-01-04,forecast_summary,forecast_summary_3,validation,original synthetic language; not crime observations
+Show a forecast for 2026-12-15,forecast_summary,forecast_summary_3,validation,original synthetic language; not crime observations
+What is the latest forecast origin?,forecast_summary,forecast_summary_4,train,original synthetic language; not crime observations
+From which observed week are forecasts generated?,forecast_summary,forecast_summary_4,train,original synthetic language; not crime observations
+What is the forecast uncertainty range?,forecast_summary,forecast_summary_5,train,original synthetic language; not crime observations
+Give the predicted count and interval,forecast_summary,forecast_summary_5,train,original synthetic language; not crime observations
+How many incidents are expected in two weeks?,forecast_summary,forecast_summary_6,train,original synthetic language; not crime observations
+Forecast citywide volume two weeks from today,forecast_summary,forecast_summary_6,train,original synthetic language; not crime observations
+Show the current week forecast,forecast_summary,forecast_summary_7,validation,original synthetic language; not crime observations
+What is predicted for this week?,forecast_summary,forecast_summary_7,validation,original synthetic language; not crime observations
+What horizons can the forecasting model predict?,forecast_summary,forecast_summary_8,train,original synthetic language; not crime observations
+Show the supported future prediction window,forecast_summary,forecast_summary_8,train,original synthetic language; not crime observations
+Give me the future citywide incident estimate,forecast_summary,forecast_summary_9,train,original synthetic language; not crime observations
+Summarize the latest incident volume prediction,forecast_summary,forecast_summary_9,train,original synthetic language; not crime observations
+When was the dataset last updated?,data_freshness,data_freshness_0,train,original synthetic language; not crime observations
+Show the last successful data sync,data_freshness,data_freshness_0,train,original synthetic language; not crime observations
+How old is the current dataset?,data_freshness,data_freshness_1,test,original synthetic language; not crime observations
+Give the dataset age in days,data_freshness,data_freshness_1,test,original synthetic language; not crime observations
+Is synchronization online or offline?,data_freshness,data_freshness_2,train,original synthetic language; not crime observations
+Did the latest synchronization fail?,data_freshness,data_freshness_2,train,original synthetic language; not crime observations
+What is the latest complete observed week?,data_freshness,data_freshness_3,validation,original synthetic language; not crime observations
+When does the observed crime history end?,data_freshness,data_freshness_3,validation,original synthetic language; not crime observations
+Where does the incident dataset come from?,data_freshness,data_freshness_4,train,original synthetic language; not crime observations
+Show the source of the crime records,data_freshness,data_freshness_4,train,original synthetic language; not crime observations
+Is the dataset stale?,data_freshness,data_freshness_5,validation,original synthetic language; not crime observations
+Are the observations out of date?,data_freshness,data_freshness_5,validation,original synthetic language; not crime observations
+How many new records were fetched?,data_freshness,data_freshness_6,test,original synthetic language; not crime observations
+Give the last refresh record count,data_freshness,data_freshness_6,test,original synthetic language; not crime observations
+What is the reporting delay?,data_freshness,data_freshness_7,train,original synthetic language; not crime observations
+How long do we wait for completed data?,data_freshness,data_freshness_7,train,original synthetic language; not crime observations
+What snapshot is active now?,data_freshness,data_freshness_8,train,original synthetic language; not crime observations
+Which dataset snapshot is being used?,data_freshness,data_freshness_8,train,original synthetic language; not crime observations
+Has the city data been refreshed recently?,data_freshness,data_freshness_9,train,original synthetic language; not crime observations
+Tell me about current data freshness,data_freshness,data_freshness_9,train,original synthetic language; not crime observations
+Are there any recent anomalies?,anomaly_summary,anomaly_summary_0,test,original synthetic language; not crime observations
+Show recent unusual incident counts,anomaly_summary,anomaly_summary_0,test,original synthetic language; not crime observations
+What weeks had anomalous counts?,anomaly_summary,anomaly_summary_1,train,original synthetic language; not crime observations
+List observation dates flagged as anomalies,anomaly_summary,anomaly_summary_1,train,original synthetic language; not crime observations
+Show Isolation Forest anomaly scores,anomaly_summary,anomaly_summary_2,train,original synthetic language; not crime observations
+What scores did the anomaly detector produce?,anomaly_summary,anomaly_summary_2,train,original synthetic language; not crime observations
+Were any unusual decreases detected?,anomaly_summary,anomaly_summary_3,test,original synthetic language; not crime observations
+Did the anomaly detector flag falling counts?,anomaly_summary,anomaly_summary_3,test,original synthetic language; not crime observations
+Were any unusual increases detected?,anomaly_summary,anomaly_summary_4,validation,original synthetic language; not crime observations
+Show unexpected spikes in recorded incidents,anomaly_summary,anomaly_summary_4,validation,original synthetic language; not crime observations
+Why was that week flagged as anomalous?,anomaly_summary,anomaly_summary_5,train,original synthetic language; not crime observations
+Explain the anomaly alert,anomaly_summary,anomaly_summary_5,train,original synthetic language; not crime observations
+Is anomaly detection available?,anomaly_summary,anomaly_summary_6,train,original synthetic language; not crime observations
+Has the anomaly model been implemented?,anomaly_summary,anomaly_summary_6,train,original synthetic language; not crime observations
+Summarize unusual activity in observed weeks,anomaly_summary,anomaly_summary_7,train,original synthetic language; not crime observations
+Show the anomaly review results,anomaly_summary,anomaly_summary_7,train,original synthetic language; not crime observations
+Could the anomaly be a data outage?,anomaly_summary,anomaly_summary_8,validation,original synthetic language; not crime observations
+Were anomalous observations checked for data quality?,anomaly_summary,anomaly_summary_8,validation,original synthetic language; not crime observations
+Are there anomaly alerts to review?,anomaly_summary,anomaly_summary_9,train,original synthetic language; not crime observations
+What unusual weekly observations need review?,anomaly_summary,anomaly_summary_9,train,original synthetic language; not crime observations
+How does LightGBM work?,methodology,methodology_0,test,original synthetic language; not crime observations
+Explain the gradient boosting algorithm,methodology,methodology_0,test,original synthetic language; not crime observations
+How does K Means clustering work?,methodology,methodology_1,train,original synthetic language; not crime observations
+Explain the neighborhood clustering method,methodology,methodology_1,train,original synthetic language; not crime observations
+How are lag features constructed?,methodology,methodology_2,train,original synthetic language; not crime observations
+Explain rolling means in the model,methodology,methodology_2,train,original synthetic language; not crime observations
+How does direct multi horizon forecasting work?,methodology,methodology_3,train,original synthetic language; not crime observations
+Explain the weekly forecasting method,methodology,methodology_3,train,original synthetic language; not crime observations
+What algorithms does this project use?,methodology,methodology_4,train,original synthetic language; not crime observations
+Describe the implemented AI methods,methodology,methodology_4,train,original synthetic language; not crime observations
+How is temporal data leakage prevented?,methodology,methodology_5,train,original synthetic language; not crime observations
+Explain chronological training and test splitting,methodology,methodology_5,train,original synthetic language; not crime observations
+How are prediction intervals calculated?,methodology,methodology_6,train,original synthetic language; not crime observations
+Explain the uncertainty estimation method,methodology,methodology_6,train,original synthetic language; not crime observations
+How does the intent assistant understand language?,methodology,methodology_7,test,original synthetic language; not crime observations
+Explain TF IDF and logistic regression,methodology,methodology_7,test,original synthetic language; not crime observations
+How does the resource CSP search work?,methodology,methodology_8,validation,original synthetic language; not crime observations
+Explain backtracking and pruning,methodology,methodology_8,validation,original synthetic language; not crime observations
+What graph algorithms support the original simulation?,methodology,methodology_9,validation,original synthetic language; not crime observations
+Explain shortest paths in the historical replay,methodology,methodology_9,validation,original synthetic language; not crime observations
+What are the limitations of this system?,limitations,limitations_0,train,original synthetic language; not crime observations
+Describe the main model weaknesses,limitations,limitations_0,train,original synthetic language; not crime observations
+Can forecasts guarantee future crime counts?,limitations,limitations_1,train,original synthetic language; not crime observations
+Are predictions certain to be correct?,limitations,limitations_1,train,original synthetic language; not crime observations
+Does reported crime represent all crime?,limitations,limitations_2,train,original synthetic language; not crime observations
+What bias exists in incident reporting?,limitations,limitations_2,train,original synthetic language; not crime observations
+Can historical test results guarantee future accuracy?,limitations,limitations_3,test,original synthetic language; not crime observations
+Why might future model performance change?,limitations,limitations_3,test,original synthetic language; not crime observations
+What data is missing from the contextual model?,limitations,limitations_4,test,original synthetic language; not crime observations
+What limits the contextual evidence?,limitations,limitations_4,test,original synthetic language; not crime observations
+Should we trust the daily forecast intervals?,limitations,limitations_5,train,original synthetic language; not crime observations
+What uncertainty limitations should I know?,limitations,limitations_5,train,original synthetic language; not crime observations
+Is the simulator proof of crime prevention?,limitations,limitations_6,validation,original synthetic language; not crime observations
+Can resource simulation measure crimes prevented?,limitations,limitations_6,validation,original synthetic language; not crime observations
+What ethical restrictions apply to the predictions?,limitations,limitations_7,train,original synthetic language; not crime observations
+What are the responsible use limits?,limitations,limitations_7,train,original synthetic language; not crime observations
+Are stale observations a forecasting weakness?,limitations,limitations_8,train,original synthetic language; not crime observations
+What problems does reporting delay cause?,limitations,limitations_8,train,original synthetic language; not crime observations
+What features remain unavailable?,limitations,limitations_9,validation,original synthetic language; not crime observations
+Tell me the unresolved project limitations,limitations,limitations_9,validation,original synthetic language; not crime observations
+How do I generate a forecast?,help,help_0,test,original synthetic language; not crime observations
+Where should I click to get a prediction?,help,help_0,test,original synthetic language; not crime observations
+Help me use this application,help,help_1,train,original synthetic language; not crime observations
+Show me how to use the dashboard,help,help_1,train,original synthetic language; not crime observations
+How can I refresh the dataset?,help,help_2,validation,original synthetic language; not crime observations
+Where is the refresh dataset button?,help,help_2,validation,original synthetic language; not crime observations
+Where can I see model evaluation?,help,help_3,train,original synthetic language; not crime observations
+Which page shows the evaluation tables?,help,help_3,train,original synthetic language; not crime observations
+How do I use the resource simulator?,help,help_4,train,original synthetic language; not crime observations
+Where can I change resource priorities?,help,help_4,train,original synthetic language; not crime observations
+How do I choose a forecast date?,help,help_5,test,original synthetic language; not crime observations
+Where is the date selection control?,help,help_5,test,original synthetic language; not crime observations
+What questions can I ask you?,help,help_6,validation,original synthetic language; not crime observations
+Give examples of supported questions,help,help_6,validation,original synthetic language; not crime observations
+How can I clear this conversation?,help,help_7,train,original synthetic language; not crime observations
+Where is the clear conversation button?,help,help_7,train,original synthetic language; not crime observations
+Where do I find contextual data?,help,help_8,train,original synthetic language; not crime observations
+How do I open the contextual analysis section?,help,help_8,train,original synthetic language; not crime observations
+How can I save a forecast for verification?,help,help_9,train,original synthetic language; not crime observations
+Where do I view saved forecast history?,help,help_9,train,original synthetic language; not crime observations

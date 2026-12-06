@@ -1,0 +1,9 @@
+{
+  "source": "Derived from real incident ledger; no individual records in submission",
+  "source_sha256": "1a9786854f7065ab2ee09adcf90734def360bf679176c733fb4c3eca3704a24c",
+  "start": "2018-01-01",
+  "end": "2026-11-15",
+  "rows": 3241,
+  "incidents": 731061,
+  "use": "Sanitized offline daily forecasting fallback; live working copy prefers synchronized incident ledger"
+}

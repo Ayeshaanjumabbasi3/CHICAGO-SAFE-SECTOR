@@ -1,0 +1,274 @@
+{
+  "model_version": "27716c47ea7cf221",
+  "cadence": "weekly citywide count",
+  "metrics_by_horizon": {
+    "1": {
+      "n": 52,
+      "mae": 91.76411498386484,
+      "rmse": 118.7840922084276,
+      "wape": 0.06390857803737993,
+      "last_value_baseline": {
+        "n": 52,
+        "mae": 68.3076923076923,
+        "rmse": 90.40719848807139,
+        "wape": 0.04757249045737628
+      },
+      "seasonal_naive_baseline": {
+        "n": 52,
+        "mae": 118.23076923076923,
+        "rmse": 144.4855595659197,
+        "wape": 0.08234112368579656
+      },
+      "baseline_skill_vs_seasonal": 0.22385589148325113,
+      "interval_coverage": 0.9230769230769231,
+      "mean_interval_width": 438.72979330733017,
+      "target_start": "2025-10-27",
+      "target_end": "2026-10-19"
+    },
+    "2": {
+      "n": 52,
+      "mae": 93.5565552477582,
+      "rmse": 117.52465931292625,
+      "wape": 0.06515691251434308,
+      "last_value_baseline": {
+        "n": 52,
+        "mae": 84.8076923076923,
+        "rmse": 102.02111395347383,
+        "wape": 0.05906381838880332
+      },
+      "seasonal_naive_baseline": {
+        "n": 52,
+        "mae": 118.23076923076923,
+        "rmse": 144.4855595659197,
+        "wape": 0.08234112368579656
+      },
+      "baseline_skill_vs_seasonal": 0.2086953687567621,
+      "interval_coverage": 0.8653846153846154,
+      "mean_interval_width": 390.4936890144364,
+      "target_start": "2025-10-27",
+      "target_end": "2026-10-19"
+    },
+    "3": {
+      "n": 52,
+      "mae": 93.86034871315272,
+      "rmse": 117.2144139537493,
+      "wape": 0.06536848768611721,
+      "last_value_baseline": {
+        "n": 52,
+        "mae": 86.46153846153847,
+        "rmse": 112.60396905151188,
+        "wape": 0.06021562981316547
+      },
+      "seasonal_naive_baseline": {
+        "n": 52,
+        "mae": 118.23076923076923,
+        "rmse": 144.4855595659197,
+        "wape": 0.08234112368579656
+      },
+      "baseline_skill_vs_seasonal": 0.20612587295316498,
+      "interval_coverage": 0.9423076923076923,
+      "mean_interval_width": 421.61635999882213,
+      "target_start": "2025-10-27",
+      "target_end": "2026-10-19"
+    },
+    "4": {
+      "n": 52,
+      "mae": 94.6449666511759,
+      "rmse": 118.15051052805212,
+      "wape": 0.06591493023319021,
+      "last_value_baseline": {
+        "n": 52,
+        "mae": 92.82692307692308,
+        "rmse": 118.47289530975819,
+        "wape": 0.06464876448135003
+      },
+      "seasonal_naive_baseline": {
+        "n": 52,
+        "mae": 118.23076923076923,
+        "rmse": 144.4855595659197,
+        "wape": 0.08234112368579656
+      },
+      "baseline_skill_vs_seasonal": 0.1994895468670873,
+      "interval_coverage": 0.9230769230769231,
+      "mean_interval_width": 408.82295813469193,
+      "target_start": "2025-10-27",
+      "target_end": "2026-10-19"
+    },
+    "5": {
+      "n": 52,
+      "mae": 101.78966369042473,
+      "rmse": 122.22001280766963,
+      "wape": 0.0708908124543238,
+      "last_value_baseline": {
+        "n": 52,
+        "mae": 111.59615384615384,
+        "rmse": 132.4236354687834,
+        "wape": 0.07772048483225072
+      },
+      "seasonal_naive_baseline": {
+        "n": 52,
+        "mae": 118.23076923076923,
+        "rmse": 144.4855595659197,
+        "wape": 0.08234112368579656
+      },
+      "baseline_skill_vs_seasonal": 0.13905944829178818,
+      "interval_coverage": 0.9038461538461539,
+      "mean_interval_width": 399.5106921276702,
+      "target_start": "2025-10-27",
+      "target_end": "2026-10-19"
+    },
+    "6": {
+      "n": 52,
+      "mae": 99.8715127585126,
+      "rmse": 120.05664119250767,
+      "wape": 0.06955492752216774,
+      "last_value_baseline": {
+        "n": 52,
+        "mae": 119.17307692307692,
+        "rmse": 141.37708714367676,
+        "wape": 0.08299738833456104
+      },
+      "seasonal_naive_baseline": {
+        "n": 52,
+        "mae": 118.23076923076923,
+        "rmse": 144.4855595659197,
+        "wape": 0.08234112368579656
+      },
+      "baseline_skill_vs_seasonal": 0.15528323626502027,
+      "interval_coverage": 0.8846153846153846,
+      "mean_interval_width": 373.1980735491497,
+      "target_start": "2025-10-27",
+      "target_end": "2026-10-19"
+    },
+    "7": {
+      "n": 52,
+      "mae": 96.02026275577045,
+      "rmse": 116.64039670105372,
+      "wape": 0.06687274711444537,
+      "last_value_baseline": {
+        "n": 52,
+        "mae": 118.17307692307692,
+        "rmse": 143.01929670771435,
+        "wape": 0.08230094421750485
+      },
+      "seasonal_naive_baseline": {
+        "n": 52,
+        "mae": 118.23076923076923,
+        "rmse": 144.4855595659197,
+        "wape": 0.08234112368579656
+      },
+      "baseline_skill_vs_seasonal": 0.18785724409563054,
+      "interval_coverage": 0.9230769230769231,
+      "mean_interval_width": 413.97296934644135,
+      "target_start": "2025-10-27",
+      "target_end": "2026-10-19"
+    },
+    "8": {
+      "n": 52,
+      "mae": 98.09866682261129,
+      "rmse": 118.9046062466198,
+      "wape": 0.06832023939966232,
+      "last_value_baseline": {
+        "n": 52,
+        "mae": 134.5,
+        "rmse": 167.98843824684894,
+        "wape": 0.09367173374405678
+      },
+      "seasonal_naive_baseline": {
+        "n": 52,
+        "mae": 118.23076923076923,
+        "rmse": 144.4855595659197,
+        "wape": 0.08234112368579656
+      },
+      "baseline_skill_vs_seasonal": 0.1702780294769376,
+      "interval_coverage": 0.9807692307692307,
+      "mean_interval_width": 432.30279933965915,
+      "target_start": "2025-10-27",
+      "target_end": "2026-10-19"
+    }
+  },
+  "selected_params": {
+    "num_leaves": 7,
+    "learning_rate": 0.05,
+    "n_estimators": 300,
+    "min_child_samples": 15
+  },
+  "validation_grid_mae": [
+    {
+      "mae": 108.32503125733362,
+      "params": {
+        "num_leaves": 7,
+        "learning_rate": 0.05,
+        "n_estimators": 300,
+        "min_child_samples": 15
+      }
+    },
+    {
+      "mae": 108.77493132814085,
+      "params": {
+        "num_leaves": 7,
+        "learning_rate": 0.05,
+        "n_estimators": 100,
+        "min_child_samples": 15
+      }
+    },
+    {
+      "mae": 108.84809829233599,
+      "params": {
+        "num_leaves": 15,
+        "learning_rate": 0.05,
+        "n_estimators": 100,
+        "min_child_samples": 15
+      }
+    },
+    {
+      "mae": 109.30438491636495,
+      "params": {
+        "num_leaves": 7,
+        "learning_rate": 0.03,
+        "n_estimators": 300,
+        "min_child_samples": 15
+      }
+    },
+    {
+      "mae": 109.64154513595055,
+      "params": {
+        "num_leaves": 15,
+        "learning_rate": 0.03,
+        "n_estimators": 300,
+        "min_child_samples": 15
+      }
+    },
+    {
+      "mae": 109.70562808202088,
+      "params": {
+        "num_leaves": 7,
+        "learning_rate": 0.03,
+        "n_estimators": 100,
+        "min_child_samples": 15
+      }
+    },
+    {
+      "mae": 111.19160066869905,
+      "params": {
+        "num_leaves": 15,
+        "learning_rate": 0.03,
+        "n_estimators": 100,
+        "min_child_samples": 15
+      }
+    },
+    {
+      "mae": 111.19776337980842,
+      "params": {
+        "num_leaves": 15,
+        "learning_rate": 0.05,
+        "n_estimators": 300,
+        "min_child_samples": 15
+      }
+    }
+  ],
+  "interval_method": "horizon-specific finite-sample 90th percentile absolute validation residual",
+  "interval_nominal_level": 0.9,
+  "interpretation": "Empirical uncertainty interval; coverage can shift under drift.",
+  "split_note": "Chronological split boundaries; origins whose targets cross a boundary are excluded."
+}

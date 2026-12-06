@@ -1,0 +1,254 @@
+{
+  "status": "experimental; not approved for production",
+  "generated_at_utc": "2026-12-04T03:51:29.348262+00:00",
+  "production_model_version": "de1347cc73bbdc9d",
+  "params": {
+    "num_leaves": 7,
+    "learning_rate": 0.05,
+    "n_estimators": 300,
+    "min_child_samples": 15
+  },
+  "seed": 42,
+  "dataset_sha256": "2f95faa238a2d640b86c70c36f6b5e67ec99cdb75e98d375f05275e388e7ef46",
+  "context_sha256": "23fc02ec305b4057a787c035c4f9c80f5fee5309e9ac0af1dc0d567abef13f3c",
+  "artifacts": {
+    "existing": {
+      "path": "models/upgrade/context_experiment_existing.joblib",
+      "sha256": "4993650939ba555c90a8f5ef191ceb8dd2b9ae01563c48e468f1a938be6bed3a",
+      "features": [
+        "origin_count",
+        "lag_1",
+        "lag_4",
+        "lag_12",
+        "mean_4",
+        "std_4",
+        "mean_12",
+        "std_12",
+        "trend_4_minus_12",
+        "horizon",
+        "target_week_sin",
+        "target_week_cos"
+      ]
+    },
+    "calendar": {
+      "path": "models/upgrade/context_experiment_calendar.joblib",
+      "sha256": "f1e2e033dd48dabef785fb28e4426e662801434d462f90cd711c45f74e5f8dbc",
+      "features": [
+        "origin_count",
+        "lag_1",
+        "lag_4",
+        "lag_12",
+        "mean_4",
+        "std_4",
+        "mean_12",
+        "std_12",
+        "trend_4_minus_12",
+        "horizon",
+        "target_week_sin",
+        "target_week_cos",
+        "month",
+        "season",
+        "iso_week",
+        "holiday_count"
+      ]
+    }
+  },
+  "versions": {
+    "python": "3.12.3",
+    "sklearn": "1.9.1"
+  },
+  "splits": {
+    "train": {
+      "start": "2018-03-26",
+      "end": "2024-10-07"
+    },
+    "val": {
+      "start": "2024-10-21",
+      "end": "2025-10-13"
+    },
+    "test": {
+      "start": "2025-10-27",
+      "end": "2026-10-19"
+    }
+  },
+  "method": "Production-selected parameters held fixed, fit train+validation; identical held-out rolling origins for every variant. Historical incident availability assumed as in Phase 1; no test tuning.",
+  "weather_experiment": "unavailable: no weather with verified availability at training origins",
+  "results": [
+    {
+      "variant": "existing",
+      "horizon": 1,
+      "n": 51,
+      "mae": 89.77954315350695,
+      "rmse": 117.24719069632411,
+      "wape": 0.06260006700338863,
+      "mae_change": 0.0,
+      "improvement_percent": 0.0,
+      "missing_context_percent": 0.0
+    },
+    {
+      "variant": "existing",
+      "horizon": 2,
+      "n": 50,
+      "mae": 94.53222354213591,
+      "rmse": 117.95320264056853,
+      "wape": 0.06589723781988366,
+      "mae_change": 0.0,
+      "improvement_percent": 0.0,
+      "missing_context_percent": 0.0
+    },
+    {
+      "variant": "existing",
+      "horizon": 3,
+      "n": 49,
+      "mae": 97.72359360461839,
+      "rmse": 121.17518906601204,
+      "wape": 0.06805457614374663,
+      "mae_change": 0.0,
+      "improvement_percent": 0.0,
+      "missing_context_percent": 0.0
+    },
+    {
+      "variant": "existing",
+      "horizon": 4,
+      "n": 48,
+      "mae": 99.57783413184832,
+      "rmse": 123.16729715123034,
+      "wape": 0.06940733374469933,
+      "mae_change": 0.0,
+      "improvement_percent": 0.0,
+      "missing_context_percent": 0.0
+    },
+    {
+      "variant": "existing",
+      "horizon": 5,
+      "n": 47,
+      "mae": 104.19983359637273,
+      "rmse": 125.63902517302093,
+      "wape": 0.07238987449232877,
+      "mae_change": 0.0,
+      "improvement_percent": 0.0,
+      "missing_context_percent": 0.0
+    },
+    {
+      "variant": "existing",
+      "horizon": 6,
+      "n": 46,
+      "mae": 101.214502002934,
+      "rmse": 122.43336982555243,
+      "wape": 0.0701026438626058,
+      "mae_change": 0.0,
+      "improvement_percent": 0.0,
+      "missing_context_percent": 0.0
+    },
+    {
+      "variant": "existing",
+      "horizon": 7,
+      "n": 45,
+      "mae": 95.50662361834766,
+      "rmse": 117.02702191512617,
+      "wape": 0.06592624845186675,
+      "mae_change": 0.0,
+      "improvement_percent": 0.0,
+      "missing_context_percent": 0.0
+    },
+    {
+      "variant": "existing",
+      "horizon": 8,
+      "n": 44,
+      "mae": 97.94231403863564,
+      "rmse": 119.4444981215812,
+      "wape": 0.06737850525649194,
+      "mae_change": 0.0,
+      "improvement_percent": 0.0,
+      "missing_context_percent": 0.0
+    },
+    {
+      "variant": "calendar",
+      "horizon": 1,
+      "n": 51,
+      "mae": 97.23071615171604,
+      "rmse": 124.54375266531285,
+      "wape": 0.0677955036536308,
+      "mae_change": 7.451172998209088,
+      "improvement_percent": -8.299410685871855,
+      "missing_context_percent": 0.0
+    },
+    {
+      "variant": "calendar",
+      "horizon": 2,
+      "n": 50,
+      "mae": 100.54801912099855,
+      "rmse": 124.64303465299463,
+      "wape": 0.07009077413038224,
+      "mae_change": 6.015795578862637,
+      "improvement_percent": -6.363751272793472,
+      "missing_context_percent": 0.0
+    },
+    {
+      "variant": "calendar",
+      "horizon": 3,
+      "n": 49,
+      "mae": 101.5328094298121,
+      "rmse": 124.43063314248126,
+      "wape": 0.0707073088039111,
+      "mae_change": 3.809215825193718,
+      "improvement_percent": -3.897948985181099,
+      "missing_context_percent": 0.0
+    },
+    {
+      "variant": "calendar",
+      "horizon": 4,
+      "n": 48,
+      "mae": 104.38611838688739,
+      "rmse": 127.78162554504893,
+      "wape": 0.07275878432542793,
+      "mae_change": 4.808284255039069,
+      "improvement_percent": -4.828669248492146,
+      "missing_context_percent": 0.0
+    },
+    {
+      "variant": "calendar",
+      "horizon": 5,
+      "n": 47,
+      "mae": 111.22702399819738,
+      "rmse": 131.91457491230415,
+      "wape": 0.07727181540974201,
+      "mae_change": 7.0271904018246545,
+      "improvement_percent": -6.743955493292919,
+      "missing_context_percent": 0.0
+    },
+    {
+      "variant": "calendar",
+      "horizon": 6,
+      "n": 46,
+      "mae": 110.15471139850732,
+      "rmse": 131.41955392343093,
+      "wape": 0.0762947635975508,
+      "mae_change": 8.94020939557332,
+      "improvement_percent": -8.832933244402241,
+      "missing_context_percent": 0.0
+    },
+    {
+      "variant": "calendar",
+      "horizon": 7,
+      "n": 45,
+      "mae": 104.26810463684564,
+      "rmse": 126.13416418152532,
+      "wape": 0.07197411772572984,
+      "mae_change": 8.761481018497975,
+      "improvement_percent": -9.17368941185648,
+      "missing_context_percent": 0.0
+    },
+    {
+      "variant": "calendar",
+      "horizon": 8,
+      "n": 44,
+      "mae": 105.11833263273019,
+      "rmse": 127.90911095821852,
+      "wape": 0.07231518059757232,
+      "mae_change": 7.176018594094543,
+      "improvement_percent": -7.326780732650229,
+      "missing_context_percent": 0.0
+    }
+  ]
+}

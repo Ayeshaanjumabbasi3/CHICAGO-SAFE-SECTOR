@@ -1,0 +1,38 @@
+{
+  "1": {
+    "mandatory": 63,
+    "pass": 63,
+    "percent": 100.0
+  },
+  "2": {
+    "mandatory": 62,
+    "pass": 61,
+    "percent": 98.38709677419355
+  },
+  "3": {
+    "mandatory": 47,
+    "pass": 47,
+    "percent": 100.0
+  },
+  "4": {
+    "mandatory": 61,
+    "pass": 61,
+    "percent": 100.0
+  },
+  "overall": {
+    "mandatory": 233,
+    "pass": 232,
+    "percent": 99.57081545064378
+  },
+  "Backend": {
+    "mandatory": 208,
+    "pass": 207,
+    "percent": 99.51923076923077
+  },
+  "UI": {
+    "mandatory": 25,
+    "pass": 25,
+    "percent": 100.0
+  },
+  "total_entries": 273
+}

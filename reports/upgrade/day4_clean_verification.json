@@ -1,0 +1,9 @@
+{
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "app_exceptions": [],
+  "app_start_seconds": 11.077369175000058,
+  "pdf_bytes": 75482,
+  "target": "2026-12-07",
+  "snapshot": "c7db6ea9bebf4847",
+  "offline_daily_observations": 3241
+}

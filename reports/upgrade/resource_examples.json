@@ -1,0 +1,116 @@
+{
+  "equal": {
+    "feasible": true,
+    "allocation": [
+      20,
+      20,
+      20
+    ],
+    "total_allocated": 60,
+    "remaining": 0,
+    "objective": 9.13356731317027,
+    "equal_baseline": {
+      "allocation": [
+        20,
+        20,
+        20
+      ],
+      "feasible": true,
+      "objective": 9.13356731317027,
+      "violations": []
+    },
+    "constraints": [
+      {
+        "Constraint": "Total allocation within budget",
+        "Satisfied": true
+      },
+      {
+        "Constraint": "Community outreach: minimum / maximum / workload",
+        "Satisfied": true
+      },
+      {
+        "Constraint": "Emergency readiness: minimum / maximum / workload",
+        "Satisfied": true
+      },
+      {
+        "Constraint": "Infrastructure support: minimum / maximum / workload",
+        "Satisfied": true
+      }
+    ],
+    "violations": [],
+    "explored_nodes": 5984,
+    "pruned_nodes": 20945,
+    "runtime_seconds": 0.05171643299991047
+  },
+  "priority": {
+    "feasible": true,
+    "allocation": [
+      22,
+      19,
+      19
+    ],
+    "total_allocated": 60,
+    "remaining": 0,
+    "objective": 18.41344141082458,
+    "equal_baseline": {
+      "allocation": [
+        20,
+        20,
+        20
+      ],
+      "feasible": true,
+      "objective": 18.26713462634054,
+      "violations": []
+    },
+    "constraints": [
+      {
+        "Constraint": "Total allocation within budget",
+        "Satisfied": true
+      },
+      {
+        "Constraint": "Community outreach: minimum / maximum / workload",
+        "Satisfied": true
+      },
+      {
+        "Constraint": "Emergency readiness: minimum / maximum / workload",
+        "Satisfied": true
+      },
+      {
+        "Constraint": "Infrastructure support: minimum / maximum / workload",
+        "Satisfied": true
+      }
+    ],
+    "violations": [],
+    "explored_nodes": 5984,
+    "pruned_nodes": 20945,
+    "runtime_seconds": 0.05453394099981779
+  },
+  "infeasible": {
+    "feasible": false,
+    "allocation": null,
+    "total_allocated": null,
+    "remaining": null,
+    "objective": null,
+    "equal_baseline": {
+      "allocation": [
+        17,
+        17,
+        16
+      ],
+      "feasible": false,
+      "objective": null,
+      "violations": [
+        "Community outreach: minimum / maximum / workload",
+        "Emergency readiness: minimum / maximum / workload",
+        "Infrastructure support: minimum / maximum / workload"
+      ]
+    },
+    "constraints": [],
+    "violations": [
+      "Minimum allocations total 60, exceeding budget 50."
+    ],
+    "explored_nodes": 0,
+    "pruned_nodes": 0,
+    "runtime_seconds": 0.00012324199997237884
+  }
+}

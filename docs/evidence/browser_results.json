@@ -1,0 +1,36 @@
+[
+  {
+    "startup_seconds": 16.137031636000756
+  },
+  {
+    "downloads": "PDF, JSON, forecast CSV saved through browser"
+  },
+  {
+    "mobile_document_width": 390,
+    "viewport": 390
+  },
+  {
+    "page": "Risk Map",
+    "exceptions": 0
+  },
+  {
+    "page": "Predict a Cell",
+    "exceptions": 0
+  },
+  {
+    "page": "Patrol Allocation",
+    "exceptions": 0
+  },
+  {
+    "page": "Simulation",
+    "exceptions": 0
+  },
+  {
+    "page": "Model Evaluation",
+    "exceptions": 0
+  },
+  {
+    "page": "How It Works",
+    "exceptions": 0
+  }
+]

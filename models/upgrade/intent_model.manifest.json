@@ -1,0 +1,27 @@
+{
+  "model_version": "431277e5f80af819",
+  "model_sha256": "236fc064c63205a9087c5883c36a42145eb155029977e2006254dd8e07e4d225",
+  "dataset_sha256": "431277e5f80af81974b8e1746da3736bfcf77ed6f1421f2a9aa76a162834b84b",
+  "seed": 42,
+  "sklearn_version": "1.9.1",
+  "trained_at_utc": "2026-12-03T14:29:52.495400+00:00",
+  "settings": {
+    "C": 1.0,
+    "class_weight": null,
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "l1_ratio": 0.0,
+    "max_iter": 1000,
+    "n_jobs": null,
+    "penalty": "deprecated",
+    "random_state": 42,
+    "solver": "lbfgs",
+    "tol": 0.0001,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "feature_order": "serialized TF-IDF vocabulary",
+  "training_scope": "original language examples only; no incident records",
+  "threshold": 0.28000000000000014
+}

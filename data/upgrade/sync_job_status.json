@@ -1,0 +1,41 @@
+{
+  "started_at_utc": "2026-12-06T05:16:27.872381+00:00",
+  "status": "successful",
+  "steps": {
+    "verification": "successful",
+    "anomaly": "successful",
+    "drift": "successful"
+  },
+  "snapshot_id": "31caca0cafc80689",
+  "sync": {
+    "source": "City of Chicago Socrata ijzp-q8t2",
+    "source_mode": "socrata_incremental",
+    "latest_observation_date": "2026-11-15",
+    "latest_week_start": "2026-11-09",
+    "forecast_origin_week": "2026-11-09",
+    "fetched_at_utc": "2026-12-06T05:16:27.872542+00:00",
+    "reporting_delay_days_assumption": 14,
+    "incoming_rows": 12880,
+    "valid_violent_records": 4153,
+    "inserted_records": 2,
+    "updated_records": 2,
+    "duplicate_records": 4149,
+    "outside_fixed_grid": 0,
+    "fixed_cell_universe": 817,
+    "coverage_version": "fixed_h3_r8_817_v1",
+    "snapshot_id": "31caca0cafc80689",
+    "last_successful_sync_utc": "2026-12-06T05:16:27.872542+00:00",
+    "target_definition": "weekly counts of geocoded violent incidents in fixed H3 r8 cell universe",
+    "incident_categories": [
+      "ASSAULT",
+      "BATTERY",
+      "CRIM SEXUAL ASSAULT",
+      "CRIMINAL SEXUAL ASSAULT",
+      "HOMICIDE",
+      "ROBBERY",
+      "WEAPONS VIOLATION"
+    ],
+    "notes": "Only complete Monday-Sunday weeks are eligible. A zero is used only for a complete successfully queried week with no included incidents."
+  },
+  "finished_at_utc": "2026-12-06T05:17:03.696733+00:00"
+}

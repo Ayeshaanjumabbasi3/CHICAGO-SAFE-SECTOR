@@ -1,0 +1,14 @@
+{
+  "source": "City of Chicago Socrata ijzp-q8t2",
+  "source_mode": "offline_panel",
+  "latest_observation_date": "2026-11-01",
+  "latest_week_start": "2026-10-26",
+  "forecast_origin_week": "2026-10-26",
+  "fetched_at_utc": "2026-12-03T05:20:00.710467+00:00",
+  "reporting_delay_days_assumption": 14,
+  "incoming_rows": null,
+  "fixed_cell_universe": 817,
+  "coverage_version": "fixed_h3_r8_817_v1",
+  "snapshot_id": "ef83bf0a7f08d698",
+  "notes": "Only complete Monday-Sunday weeks are eligible; missed or unavailable weeks are not zero-filled."
+}

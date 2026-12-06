@@ -1,0 +1,26 @@
+{
+  "source_latest_observation": "2026-11-01",
+  "daily": {
+    "cadence": "daily",
+    "origin": "2025-01-24",
+    "holdout_periods": 646,
+    "model_mae": 32.34007305925098,
+    "model_rmse": 38.81156230883653,
+    "seasonal_baseline_mae": 25.86687306501548,
+    "seasonal_baseline_rmse": 35.50999510450517,
+    "calibrated_error_band_coverage": 0.7538699690402477
+  },
+  "weekly": {
+    "cadence": "weekly",
+    "origin": "2025-01-13",
+    "holdout_periods": 93,
+    "model_mae": 237.84591556448984,
+    "model_rmse": 254.66766749855302,
+    "seasonal_baseline_mae": 164.79569892473117,
+    "seasonal_baseline_rmse": 200.16777908780983,
+    "calibrated_error_band_coverage": 0.27956989247311825
+  },
+  "daily_max_horizon_days": 365,
+  "weekly_max_horizon_weeks": 52,
+  "notes": "Chronological split: first 70% fit, next 10% calibrate, final 20% recursive holdout. Seasonal baseline is 7 days earlier (daily) or 52 weeks earlier (weekly). Error band is based on the 90th percentile of calibration residuals; reported coverage is measured on the final holdout."
+}

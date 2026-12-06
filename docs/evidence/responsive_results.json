@@ -1,0 +1,44 @@
+[
+  {
+    "page": "Overview",
+    "width": 390,
+    "viewport": 390,
+    "exceptions": 0
+  },
+  {
+    "page": "Risk Map",
+    "width": 390,
+    "viewport": 390,
+    "exceptions": 0
+  },
+  {
+    "page": "Predict a Cell",
+    "width": 390,
+    "viewport": 390,
+    "exceptions": 0
+  },
+  {
+    "page": "Patrol Allocation",
+    "width": 390,
+    "viewport": 390,
+    "exceptions": 0
+  },
+  {
+    "page": "Simulation",
+    "width": 390,
+    "viewport": 390,
+    "exceptions": 0
+  },
+  {
+    "page": "Model Evaluation",
+    "width": 390,
+    "viewport": 390,
+    "exceptions": 0
+  },
+  {
+    "page": "How It Works",
+    "width": 390,
+    "viewport": 390,
+    "exceptions": 0
+  }
+]

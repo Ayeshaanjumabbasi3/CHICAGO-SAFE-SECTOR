@@ -1,0 +1,27 @@
+{
+  "archive": "/home/ayesha/Downloads/3171_Project/CityMind_SafeSector_Final_Submission.zip",
+  "archive_bytes": 28494124,
+  "archive_sha256": "ec5bf7c3a1c01d7b8963c9826e06ca1e2d242fecd03886887a6724fe8a6e086b",
+  "file_count": 367,
+  "zip_integrity": "PASS",
+  "all_manifest_hashes": "PASS",
+  "extracted_root": "/tmp/citymind-extracted-ohjye5g6/CityMind_SafeSector",
+  "extracted_execution": {
+    "pages": {
+      "Overview": 0,
+      "Risk Map": 0,
+      "Predict a Cell": 0,
+      "Patrol Allocation": 0,
+      "Simulation": 0,
+      "Model Evaluation": 0,
+      "How It Works": 0
+    },
+    "pdf_bytes": 75553,
+    "target": "2026-12-07",
+    "snapshot": "31caca0cafc80689",
+    "daily_rows": 3241,
+    "seconds": 13.295899916000053,
+    "runtime_python": "/home/ayesha/Downloads/3171_Project/ai/.venv/bin/python"
+  },
+  "environment": "Existing validated project environment; earlier separate fresh dependency installation documented independently."
+}

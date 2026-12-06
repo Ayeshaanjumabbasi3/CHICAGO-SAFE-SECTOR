@@ -1,0 +1,13 @@
+{
+  "contract": "recursive-seasonal-consistent-v2",
+  "cadence": "weekly",
+  "trained_through": "2026-11-09",
+  "model_sha256": "066ab222328d8186ccd8d89c2c1f28ecf4b2ed94ef1047e60a1ccd8271254c71",
+  "dataset_sha256": "1a9786854f7065ab2ee09adcf90734def360bf679176c733fb4c3eca3704a24c",
+  "created_at_utc": "2026-12-03T15:15:41.242414+00:00",
+  "model_version": "066ab222328d8186",
+  "feature_count": 11,
+  "target": "next aggregate observed period count",
+  "n_observations": 463,
+  "note": "Legacy recursive research model; aggregate interval sqrt scaling is heuristic, not calibrated joint coverage."
+}
