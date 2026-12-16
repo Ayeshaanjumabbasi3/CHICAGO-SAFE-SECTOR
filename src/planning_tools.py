@@ -37,9 +37,14 @@ def digest(path):
 
 @st.cache_data(show_spinner=False)
 def geometry(cells):
-    return [dict(type='Feature', geometry=dict(type='Polygon', coordinates=[
-        [[lng,lat] for lat,lng in [*h3.cell_to_boundary(cell),h3.cell_to_boundary(cell)[0]]]]),
-        properties=dict(cell=cell)) for cell in cells]
+    # Vega's spherical projection expects clockwise exterior rings.
+    features = []
+    for cell in cells:
+        ring = [[lng, lat] for lat, lng in reversed(h3.cell_to_boundary(cell))]
+        ring.append(ring[0])
+        features.append(dict(type="Feature", geometry=dict(type="Polygon", coordinates=[ring]),
+                             properties=dict(cell=cell)))
+    return features
 
 
 def manifest(origin, settings):
@@ -71,10 +76,19 @@ def calibration(_assets, revision):
     return temperature, result
 
 
+@st.cache_data(show_spinner=False, max_entries=2)
+def training_reference(path, features, revision):
+    """The compact app table omits train rows. Load only training features."""
+    train = pd.read_parquet(path, columns=list(features), filters=[("split", "==", "train")])
+    if train.empty:
+        raise ValueError("The training reference is empty.")
+    return train.mean(), train.std().replace(0, np.nan)
+
+
 def map_export(frame, heading, settings, mode='Risk'):
     image = Image.new('RGB', (1400, 1400), '#101624')
     draw = ImageDraw.Draw(image)
-    font = ImageFont.truetype('C:/Windows/Fonts/arial.ttf', 23) if (ROOT.drive == 'C:') else ImageFont.load_default()
+    font = ImageFont.truetype(str(ROOT / 'assets/report_fonts/DejaVuSans.ttf'), 23)
     draw.text((35, 25), heading, fill='#fff5dd', font=font)
     draw.text((35, 65), settings[:115], fill='#b8c5d8', font=font)
     bounds = [h3.cell_to_boundary(c) for c in frame.index]
@@ -142,7 +156,7 @@ def render(cg, assets, origin):
             if mode=='Uncertainty': frame['color'] = np.where(frame.uncertain,'#ffdb91','#41506a')
             if mode=='Coverage gaps': frame['color'] = np.where((new==2)&~frame.covered,'#ee7388','#41506a')
             st.write(f'Target {origin+WEEK:%d %b %Y} versus {baseline+WEEK:%d %b %Y} · {len(frame)} cells · {mode} · {frame.uncertain.sum()} uncertain')
-            st.caption(f'Data observation window ends {assets.table.week_start.max():%d %b %Y}. Model file updated {datetime.fromtimestamp((MODELS/"lgbm.joblib").stat().st_mtime,timezone.utc):%d %b %Y %H:%M UTC}. Forecast generated from the selected origin.')
+            st.caption(f'Data observation window ends {assets.table.week_start.max() + pd.Timedelta(days=6):%d %b %Y}. Model file updated {datetime.fromtimestamp((MODELS/"lgbm.joblib").stat().st_mtime,timezone.utc):%d %b %Y %H:%M UTC}. Forecast generated from the selected origin.')
             coords = geometry(tuple(frame.index))
             for feature,(cell,row) in zip(coords,frame.iterrows()):
                 feature['properties'].update(community=row.community,color=row.color,confidence=row.confidence,change=row.change)
@@ -171,7 +185,7 @@ def render(cg, assets, origin):
             image,png=map_export(frame,f'FORECAST · target {origin+WEEK:%d %b %Y}',f'{mode}; baseline target {baseline+WEEK:%d %b %Y}; uncertain < {threshold:.0%}',mode)
             st.download_button('Export map PNG',png,'forecast-map.png','image/png')
             brief=Image.new('RGB',(1400,1400),'#101624');bd=ImageDraw.Draw(brief)
-            bf=ImageFont.truetype('C:/Windows/Fonts/arial.ttf',25) if ROOT.drive=='C:' else ImageFont.load_default()
+            bf=ImageFont.truetype(str(ROOT / 'assets/report_fonts/DejaVuSans.ttf'), 23)
             lines=['SAFE SECTOR | Planning brief',f'Origin: {origin:%d %b %Y} | Target: {origin+WEEK:%d %b %Y}',
                    f'Baseline target: {baseline+WEEK:%d %b %Y}',f'Mode: {mode} | Uncertainty threshold: {threshold:.0%}',
                    f'Cells: {len(frame)} | Uncertain: {int(frame.uncertain.sum())}',
@@ -199,10 +213,15 @@ def render(cg, assets, origin):
             locked=st.multiselect('Locked patrol cells',frame.index)
             excluded=st.multiselect('Excluded patrol cells',frame.index)
             max_moves=st.slider('Maximum relocations from current plan',0,20,20)
+            old_plan = cg.patrol_cells()
+            inputs = (origin, revision, st.session_state.get("city_revision"), units, hops,
+                      tuple(locked), tuple(excluded), max_moves, tuple(sorted(old_plan)))
+            if st.session_state.get("planner_scenario", {}).get("inputs") != inputs:
+                st.session_state.pop("planner_scenario", None)
             if st.button('Compare constrained scenarios',type='primary'):
+                st.session_state.pop("planner_scenario", None)
                 if set(locked)&set(excluded) or len(locked)>units:st.error('Locked and excluded cells must differ; locked cells cannot exceed units.')
                 else:
-                    old_plan=cg.patrol_cells()
                     if old_plan and len(old_plan)!=units:st.error('Use the current unit count when limiting relocations, or clear the current plan first.')
                     else:
                         plan=list(dict.fromkeys(locked))
@@ -216,9 +235,16 @@ def render(cg, assets, origin):
                             base=top_k_cells(assets.history,units)
                             random_plan=np.random.default_rng(42).choice(frame.index,size=units,replace=False).tolist()
                             result=pd.DataFrame([dict(strategy=name,expected_risk=objective(cg,p,hops),covered_cells=len(covered_cells(cg,p,hops))) for name,p in [('Constrained model',plan),('Historical hotspots',base),('Random (seed 42)',random_plan)]])
-                            st.dataframe(result);st.session_state['planner_scenario']=dict(cells=plan,radius=hops)
+                            st.session_state['planner_scenario'] = dict(cells=plan, radius=hops, inputs=inputs, result=result)
+            if 'planner_scenario' in st.session_state:
+                st.dataframe(st.session_state['planner_scenario']['result'])
             if st.button('Apply scenario',disabled='planner_scenario' not in st.session_state):
-                plan=st.session_state.planner_scenario;cg.set_patrols(plan['cells'],radius=plan['radius']);st.success('Scenario applied to the shared deployment map.')
+                plan = st.session_state.pop("planner_scenario")
+                cg.set_patrols(plan["cells"], radius=plan["radius"])
+                st.session_state["planner_applied"] = True
+                st.rerun()
+            if st.session_state.pop("planner_applied", False):
+                st.success("Scenario applied to the shared deployment map.")
         with tabs[2]:
             if st.button('Evaluate calibration and uncertainty'):
                 with st.spinner('Evaluating validation and held-out test predictions…'):
@@ -235,10 +261,15 @@ def render(cg, assets, origin):
                 reliability=audit.groupby('bin',observed=True).agg(confidence=('confidence','mean'),accuracy=('correct','mean'),samples=('correct','size')).reset_index();reliability['bin']=reliability.bin.astype(str)
                 st.dataframe(reliability)
                 for group in ['week','cluster','risk']:st.dataframe(audit.groupby(group).agg(samples=('correct','size'),accuracy=('correct','mean'),confidence=('confidence','mean')))
-            training=assets.table.loc[assets.table.split.eq('train'),assets.features]
-            latest=assets.table.loc[assets.table.week_start.eq(origin),assets.features]
-            drift=((latest.mean()-training.mean()).abs()/training.std().replace(0,np.nan)).rename('mean_shift_in_training_std').sort_values(ascending=False)
-            st.dataframe(drift.head(12));st.caption('A mean shift above 1 training standard deviation deserves review; this is a diagnostic, not a retraining rule.')
+            source = PROC / "model_table.parquet"
+            try:
+                mean, std = training_reference(source, tuple(assets.features), source.stat().st_mtime_ns)
+            except (OSError, ValueError, KeyError) as exc:
+                st.info(f"Training reference unavailable: {exc}")
+            else:
+                latest=assets.table.loc[assets.table.week_start.eq(origin),assets.features]
+                drift=((latest.mean()-mean).abs()/std).rename('mean_shift_in_training_std').sort_values(ascending=False)
+                st.dataframe(drift.dropna().head(12));st.caption('A mean shift above 1 training standard deviation deserves review; this is a diagnostic, not a retraining rule.')
         with tabs[3]:
             rationale=st.text_area('Planner rationale for this forecast or plan')
             if st.button('Save forecast and decision record'):

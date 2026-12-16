@@ -104,7 +104,11 @@ def fetch_range(start: date, end_exclusive: date, page_size: int = 50000) -> pd.
 def _clean_to_cells(incoming: pd.DataFrame, cell_ids: set[str], boundary_path: Path) -> pd.DataFrame:
     """Apply the project's documented date/type/location rules and fixed H3 universe."""
     if incoming.empty:
-        return pd.DataFrame(columns=["id", "date", "cell", "week_start"])
+        return pd.DataFrame({
+            "id": pd.Series(dtype="int64"), "date": pd.Series(dtype="datetime64[ns]"),
+            "cell": pd.Series(dtype="object"), "primary_type": pd.Series(dtype="object"),
+            "week_start": pd.Series(dtype="datetime64[ns]"),
+        })
     frame = incoming.copy()
     frame["id"] = pd.to_numeric(frame["id"], errors="coerce")
     parsed = pd.to_datetime(frame["date"], errors="coerce", format="mixed")
@@ -260,8 +264,13 @@ def _sync_once(*, offline: bool, start: str | None, end: str | None, dry_run: bo
         total_new_cell_records = int(len(cleaned))
 
         # Replace the re-fetched window, preserving the rest of the incident ledger.
-        ledger = pd.concat([old_ledger[~((old_ledger.week_start >= lo) & (old_ledger.week_start < hi))],
-                            cleaned], ignore_index=True).drop_duplicates("id", keep="last")
+        retained = old_ledger.loc[~old_ledger.week_start.between(lo, hi, inclusive="left")]
+        if retained.empty:
+            ledger = cleaned.copy()
+        elif cleaned.empty:
+            ledger = retained.copy()
+        else:
+            ledger = pd.concat([retained, cleaned], ignore_index=True).drop_duplicates("id", keep="last")
         # A successful complete source query establishes real zero-count weeks too.
         window_weeks = pd.DataFrame({"week_start": pd.date_range(start_date, end_date - timedelta(days=7), freq="W-MON")})
         rebuilt = ledger[(ledger.week_start >= lo) & (ledger.week_start < hi)].groupby("week_start").size().rename("count").reset_index()

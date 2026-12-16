@@ -17,7 +17,8 @@ def context(series,bundle,now=None):
 def reconcile(state,ctx):
     """Only repair absent/expired selections; never change an observed origin."""
     if not ctx['available']:
-        state.pop('upgrade_selected_forecast',None)
+        for key in ("upgrade_selected_forecast", "upgrade_report_output", "upgrade_target_date", "upgrade_forecast_target"):
+            state.pop(key, None)
         return None
     value=state.get('upgrade_forecast_target',state.get('upgrade_target_date'))
     try:chosen=pd.Timestamp(value).date().isoformat() if value is not None else None

@@ -203,12 +203,15 @@ def map_spec(cg, assets, shading="Risk", roads=False, coverage=False, height=520
             fill="#101624", fillOpacity=0.10, stroke="#41506A", strokeWidth=1.4),
     ]
     tooltip = [alt.Tooltip("properties.area:N", title="Community"), alt.Tooltip("properties.cell:N", title="Cell"),
-               alt.Tooltip("properties.expected_incidents:Q", title="Estimated incidents", format=".1f"),
                alt.Tooltip("properties.risk:N", title="Forecast"),
                alt.Tooltip("properties.high_probability:Q", title="High probability", format=".1%"),
                alt.Tooltip("properties.medium_probability:Q", title="Medium probability", format=".1%"),
                alt.Tooltip("properties.low_probability:Q", title="Low probability", format=".1%"),
                alt.Tooltip("properties.cluster:N", title="Cluster")]
+    if forecast_volumes is not None:
+        # Do not mix historical shares with a different week's classification probabilities.
+        tooltip = tooltip[:2] + [alt.Tooltip("properties.expected_incidents:Q",
+                                            title="Historical-share estimate", format=".1f")]
     if shading != "None":
         datasets["cells"] = list(features.values())
         hover = alt.selection_point(name="hover", fields=["id"], on="pointerover", clear="pointerout",
@@ -370,6 +373,7 @@ def show_map(cg, assets, shading="Risk", roads=False, coverage=False, key="city-
             if not detail_beside:
                 selected_cell_card(cg, assets, key)
     if shading == "Neighborhood clusters":
+        st.caption(f"Colors show {len(assets.cluster_names)} neighborhood groups based on local features. They do not indicate risk levels.")
         with st.expander("Neighborhood group profiles"):
             st.dataframe(pd.DataFrame([{"Cluster": n, "Profile": name}
                                        for n, name in sorted(assets.cluster_names.items())]), hide_index=True)
@@ -818,19 +822,19 @@ def render_upgrade_forecast(classification_origin=None):
             st.warning("Saved evaluation metrics belong to a different model version and are hidden. "
                        "Retrain/evaluate the aggregate model to refresh matching reports.")
         st.caption("Blue: observed · Gold: forecast · Shading: prediction interval")
-        st.altair_chart(_forecast_history_chart(series, bundle, result["horizon"], target_week), use_container_width=True,
+        st.altair_chart(_forecast_history_chart(series, bundle, result["horizon"], target_week), width="stretch",
                         theme=None, key="upgrade_forecast_history_chart")
         if metrics_match:
             with st.expander("Historical test performance by horizon"):
                 table = _horizon_metrics_table(metrics["metrics_by_horizon"])
                 weak = table.loc[(table["Model vs last-value"] == "Worse") |
                                  (table["Model vs seasonal-naive"] == "Worse"), "Horizon (weeks)"].tolist()
-                st.altair_chart(_horizon_mae_chart(metrics["metrics_by_horizon"]), use_container_width=True,
+                st.altair_chart(_horizon_mae_chart(metrics["metrics_by_horizon"]), width="stretch",
                                 theme=None, key="upgrade_horizon_mae_chart")
                 if weak:
                     st.warning("The trained model has higher MAE than at least one baseline at horizon(s): "
                                + ", ".join(map(str, weak)) + ". Review the table and comparison chart.")
-                st.dataframe(table, use_container_width=True, hide_index=True,
+                st.dataframe(table, width="stretch", hide_index=True,
                              column_config={
                                  "Test target range": st.column_config.TextColumn(help="First and last held-out target weeks."),
                                  "MAE": st.column_config.NumberColumn(format="%.2f", help="Mean absolute count error; lower is better."),
@@ -1028,6 +1032,16 @@ def _volume_forecast_bounds(latest_observation, today):
 def cell_prediction(cg, assets, origin):
     header("Predict a Cell", origin=origin)
     rows = forecast(cg, assets, origin)
+    try:
+        render_volume_forecast(cg, assets)
+    except (OSError, ValueError) as exc:
+        st.session_state.pop("volume_forecast_result", None)
+        st.warning(f"Citywide volume forecast unavailable: {exc}")
+    render_cell_inspector(cg, assets, origin, rows)
+
+
+def render_volume_forecast(cg, assets):
+    """An expired citywide window must leave historical cell inspection available."""
     latest_observation = historical_series().index[-1]
     today = pd.Timestamp.now(tz="America/Chicago").date()
     bounds = _volume_forecast_bounds(latest_observation, today)
@@ -1037,6 +1051,7 @@ def cell_prediction(cg, assets, origin):
                            horizontal=True, key="volume_forecast_cadence")
         if cadence == "Custom range":
             if bounds["custom_start"] > bounds["custom_end"]:
+                st.session_state.pop("volume_forecast_result", None)
                 st.info("No future dates remain inside the daily model's supported horizon.")
                 return
             d1, d2 = st.columns(2)
@@ -1049,6 +1064,7 @@ def cell_prediction(cg, assets, origin):
             mode = "custom"
         elif cadence == "Weekly":
             if bounds["weekly_start"] > bounds["weekly_end"]:
+                st.session_state.pop("volume_forecast_result", None)
                 st.info("No complete future week remains inside the weekly model's supported horizon.")
                 return
             start = pd.Timestamp(st.date_input("Week containing", value=bounds["weekly_start"].date(),
@@ -1058,6 +1074,7 @@ def cell_prediction(cg, assets, origin):
             end, mode = start + pd.Timedelta(days=6), "weekly"
         elif cadence == "Monthly":
             if bounds["monthly_start"] > bounds["monthly_end"]:
+                st.session_state.pop("volume_forecast_result", None)
                 st.info("No complete future month remains inside the daily model's supported horizon.")
                 return
             selected = pd.Timestamp(st.date_input("Month", value=bounds["monthly_start"].date(),
@@ -1067,13 +1084,22 @@ def cell_prediction(cg, assets, origin):
             end, mode = start + pd.offsets.MonthEnd(0), "monthly"
         else:
             if bounds["daily_start"] > bounds["daily_end"]:
+                st.session_state.pop("volume_forecast_result", None)
                 st.info("No future dates remain inside the daily model's supported horizon.")
                 return
             start = pd.Timestamp(st.date_input("Forecast date", value=bounds["daily_start"].date(),
                                                min_value=bounds["daily_start"].date(), max_value=bounds["daily_end"].date(),
                                                key="volume_forecast_day"))
             end, mode = start, "daily"
+        selection = (latest_observation, mode, start, end)
+        if st.session_state.get("volume_forecast_selection") != selection:
+            st.session_state.pop("volume_forecast_result", None)
+        st.session_state["volume_forecast_selection"] = selection
+        if end < start:
+            st.warning("Choose an end date on or after the start date.")
+            return
         if st.button("Generate forecast", key="generate_volume_forecast", type="primary"):
+            st.session_state.pop("volume_forecast_result", None)
             try:
                 result = forecast_period(start, end, mode)
                 result["issued_at_utc"] = pd.Timestamp.now(tz="UTC").isoformat()
@@ -1112,7 +1138,7 @@ def cell_prediction(cg, assets, origin):
                                       "Model RMSE": round(scores["model_rmse"], 1),
                                       "Seasonal baseline RMSE": round(scores["seasonal_baseline_rmse"], 1),
                                       "Error-band coverage": f"{scores['calibrated_error_band_coverage']:.1%}"})
-                st.dataframe(pd.DataFrame(rows_eval), hide_index=True, use_container_width=True)
+                st.dataframe(pd.DataFrame(rows_eval), hide_index=True, width="stretch")
                 st.caption(f"Final recursive holdout contains {evaluation['daily']['holdout_periods']} days and "
                            f"{evaluation['weekly']['holdout_periods']} weeks. Lower errors are better; the "
                            "model and baseline are compared over identical fixed-origin recursive paths. "
@@ -1125,7 +1151,7 @@ def cell_prediction(cg, assets, origin):
                         "wape": "WAPE (%)", "coverage": "Coverage (%)",
                         "baseline_mae": "Seasonal baseline MAE", "mean_interval_width": "Mean band width"})
                     table[["WAPE (%)", "Coverage (%)"]] *= 100
-                    st.dataframe(table.round(2), hide_index=True, use_container_width=True)
+                    st.dataframe(table.round(2), hide_index=True, width="stretch")
                     st.caption(aggregate["limitation"])
                     st.warning("Monthly/custom aggregate bands have poor historical coverage. "
                                "Treat these as exploratory estimates; the seasonal baseline also "
@@ -1147,7 +1173,10 @@ def cell_prediction(cg, assets, origin):
                 st.dataframe(pd.DataFrame({"H3 cell": projected.index,
                                            "Historical mean / week": cell_demand.reindex(projected.index).values,
                                            "Estimated incidents in selected period": projected.values}),
-                             hide_index=True, use_container_width=True)
+                             hide_index=True, width="stretch")
+
+
+def render_cell_inspector(cg, assets, origin, rows):
     areas = sorted({node["community_area"] for _, node in cg.G.nodes(data=True)}, key=lambda n: area_name(assets, n))
     with st.container(key="glass_cell_select"):
         area_col, cell_col, info_col = st.columns([1, 1, 1.1], vertical_alignment="bottom")
@@ -1743,6 +1772,8 @@ def render_aggregate_sidebar(side, mode):
                 if fresh['stale']:
                     side.warning(fresh['warning'])
     except (OSError, ValueError, KeyError, TypeError) as exc:
+        st.session_state.pop('upgrade_target_date', None)
+        st.session_state.pop('upgrade_report_output', None)
         st.session_state.pop('upgrade_selected_forecast', None)
         side.warning(f"Aggregate forecasting unavailable: {exc}")
 
@@ -1846,6 +1877,7 @@ def main():
     with st.container(key=f"page_{page.lower().replace(' ', '_')}"):
         render_page(cg, assets, page, origin, weeks)
     if st.toggle("Open planning workspace", key="planning_workspace_open"):
+        forecast(cg, assets, origin)
         from src.planning_tools import render
         with st.container(key="planning_workspace"):
             render(cg, assets, origin)
