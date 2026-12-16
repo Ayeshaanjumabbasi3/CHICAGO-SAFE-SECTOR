@@ -4,6 +4,8 @@ Safe Sector is a Streamlit dashboard for weekly H3 risk forecasts and patrol cov
 
 The app has seven pages: **Overview**, **Risk Map**, **Predict a Cell**, **Patrol Allocation**, **Simulation**, **Model Evaluation** and **How It Works** (a visual walk through every algorithm: labels, time split, features, K-Means, LightGBM, the shared graph, patrol allocation, TreeSHAP, and limitations).
 
+The [Chicago city boundary](data/raw/chicago_city_boundary.geojson) used for sync validation is bundled from the [City of Chicago Data Portal](https://data.cityofchicago.org/resource/qqq8-j68g.geojson). To update only this file, run `python fetch_data.py --boundary-only`. Incident-level source records remain excluded.
+
 ## Run locally
 
 From the extracted project directory containing `app.py`, use Linux with Python 3.12. On a Windows demo laptop, use a WSL2 Linux terminal because the dataset synchronization modules depend on POSIX file locks.
@@ -38,7 +40,7 @@ python -m pip install -r requirements-dev.txt
 python -m pytest -v
 ```
 
-See the [test run](reports/upgrade/original_objective_pytest.log), [project report](submission/Safe_Sector_Report.pdf), [slides](submission/Safe_Sector_Slides.pptx), and [demo and viva guide](docs/FINAL_DEMO_AND_VIVA_GUIDE.md).
+See the [automated tests](tests/), [project report](submission/Safe_Sector_Report.pdf), [slides](submission/Safe_Sector_Slides.pptx), and [demo and viva guide](docs/FINAL_DEMO_AND_VIVA_GUIDE.md).
 
 See [the phase guide](docs/README_Phases.md) for source data, preprocessing and evaluation.
 

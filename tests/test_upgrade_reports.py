@@ -103,7 +103,7 @@ def test_unsupported_target_rejected():
     with pytest.raises(ValueError):r.capture('2030-01-01',now=NOW)
 
 
-def test_report_ui_generate_and_invalidation():
+def test_report_ui_generate_and_invalidation(snapshot_clock):
     from streamlit.testing.v1 import AppTest
     app=AppTest.from_file(f.ROOT/'app.py',default_timeout=90).run()
     assert not app.exception
@@ -118,7 +118,7 @@ def test_report_ui_generate_and_invalidation():
     assert any('Generate a new report' in info.value for info in app.info)
 
 
-def test_report_ui_failure_does_not_keep_stale_download(monkeypatch):
+def test_report_ui_failure_does_not_keep_stale_download(monkeypatch, snapshot_clock):
     from streamlit.testing.v1 import AppTest
     def fail(*a,**kw):raise ValueError('controlled PDF failure')
     monkeypatch.setattr(r,'pdf_bytes',fail)

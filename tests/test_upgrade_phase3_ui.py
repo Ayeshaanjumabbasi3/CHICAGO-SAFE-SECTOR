@@ -2,7 +2,7 @@ from streamlit.testing.v1 import AppTest
 from src.upgrade import forecast as f
 
 
-def test_new_panels_and_chat_session(monkeypatch):
+def test_new_panels_and_chat_session(monkeypatch, snapshot_clock):
     from src.upgrade import assistant, context
     def forbidden(*args, **kwargs):
         raise AssertionError('Training/experiment called on a UI rerun')

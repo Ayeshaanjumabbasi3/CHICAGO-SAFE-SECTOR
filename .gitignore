@@ -1,6 +1,7 @@
 .venv/
 venv/
-data/raw/
+data/raw/*
+!data/raw/chicago_city_boundary.geojson
 data/processed/crimes_clean.parquet
 __pycache__/
 *.pyc

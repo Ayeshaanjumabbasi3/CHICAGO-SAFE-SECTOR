@@ -4,7 +4,8 @@ import pytest
 from streamlit.testing.v1 import AppTest
 from src.upgrade import forecast as f
 
-NOW=datetime(2026,12,5,12,tzinfo=timezone.utc)
+# After the bundled snapshot was published, before the first target week.
+NOW=datetime(2026,12,6,12,tzinfo=timezone.utc)
 
 @pytest.fixture(autouse=True)
 def controlled_clock(monkeypatch):
